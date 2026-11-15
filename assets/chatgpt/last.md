@@ -2,7 +2,7 @@
 
 ## Ultimo backup
 
-* Fuente tamaño incorrecto CSS
+* Estilos para dispositivos pantalla
 
 ## Charlas descargadas listas
 
@@ -253,14 +253,14 @@
 - [x] **Archivos HTML y EJS**
 - [x] **Deshacer commit antes push.**
 - [x] **Fuente tamaño incorrecto CSS**
+- [x] **Estilos para dispositivos pantalla.**
+- [x] **Cambiar color con CSS.**
+- [x] **Ocultar triángulo etiqueta detalles**
+- [x] **Slick Carousel recomendado.**
+- [x] **Embla Carousel Setup Tutorial**
+- [x] **Archivos HTML, CSS, JS.**
 
 ## Pendientes
-- [ ] Estilos para dispositivos pantalla.
-- [ ] Cambiar color con CSS.
-- [ ] Ocultar triángulo etiqueta detalles
-- [ ] Slick Carousel recomendado.
-- [ ] Embla Carousel Setup Tutorial
-- [ ] Archivos HTML, CSS, JS.
 - [ ] Embla Carousel Conocimiento Cor
 - [ ] Crear Carrusel de Imágenes
 - [ ] Parcel-Bundle Empaquetamiento V
