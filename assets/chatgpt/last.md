@@ -2,7 +2,7 @@
 
 ## Ultimo backup
 
-* Productos Categorías Estados
+* Fuente tamaño incorrecto CSS
 
 ## Charlas descargadas listas
 
@@ -247,14 +247,14 @@
 - [x] **Estirar imagen al contenedor**
 - [x] **Productos en Línea: Resumen**
 - [x] **Productos Categorías Estados**
+- [x] **Efecto sombra con CSS.**
+- [x] **Corrección clase icono JavaScript.**
+- [x] **Git Ignora Cambios Específicos**
+- [x] **Archivos HTML y EJS**
+- [x] **Deshacer commit antes push.**
+- [x] **Fuente tamaño incorrecto CSS**
 
 ## Pendientes
-- [ ] Efecto sombra con CSS.
-- [ ] Corrección clase icono JavaScript.
-- [ ] Git Ignora Cambios Específicos
-- [ ] Archivos HTML y EJS
-- [ ] Deshacer commit antes push.
-- [ ] Fuente tamaño incorrecto CSS
 - [ ] Estilos para dispositivos pantalla.
 - [ ] Cambiar color con CSS.
 - [ ] Ocultar triángulo etiqueta detalles
