@@ -2,7 +2,7 @@
 
 ## Ultimo backup
 
-* Estilos para dispositivos pantalla
+* Parcel-Bundle Empaquetamiento
 
 ## Charlas descargadas listas
 
@@ -259,11 +259,11 @@
 - [x] **Slick Carousel recomendado.**
 - [x] **Embla Carousel Setup Tutorial**
 - [x] **Archivos HTML, CSS, JS.**
+- [x] **Embla Carousel Conocimiento Cor**
+- [x] **Crear Carrusel de Imágenes**
+- [x] **Parcel-Bundle Empaquetamiento V**
 
 ## Pendientes
-- [ ] Embla Carousel Conocimiento Cor
-- [ ] Crear Carrusel de Imágenes
-- [ ] Parcel-Bundle Empaquetamiento V
 - [ ] Modo en contexto
 - [ ] Embla Carousel Overview
 - [ ] Error EROFS: Sistema de archivos s
