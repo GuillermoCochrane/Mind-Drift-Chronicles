@@ -2,7 +2,7 @@
 
 ## Ultimo backup
 
-* Parcel-Bundle Empaquetamiento
+* Modo en contexto
 
 ## Charlas descargadas listas
 
@@ -262,9 +262,9 @@
 - [x] **Embla Carousel Conocimiento Cor**
 - [x] **Crear Carrusel de Imágenes**
 - [x] **Parcel-Bundle Empaquetamiento V**
+- [x] **Modo en contexto**
 
 ## Pendientes
-- [ ] Modo en contexto
 - [ ] Embla Carousel Overview
 - [ ] Error EROFS: Sistema de archivos s
 - [ ] Estilos no cargan correctamente
