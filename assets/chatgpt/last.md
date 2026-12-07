@@ -2,7 +2,7 @@
 
 ## Ultimo backup
 
-* Modo en contexto
+* Despliegue de proyectos en Netlify
 
 ## Charlas descargadas listas
 
@@ -263,14 +263,14 @@
 - [x] **Crear Carrusel de Imágenes**
 - [x] **Parcel-Bundle Empaquetamiento V**
 - [x] **Modo en contexto**
+- [x] **Embla Carousel Overview**
+- [x] **Error EROFS: Sistema de archivos s**
+- [x] **Estilos no cargan correctamente**
+- [x] **Servidor no muestra mensaje.**
+- [x] **Desplegar Proyecto en Glitch**
+- [x] **Despliegue de proyectos en Netlify**
 
 ## Pendientes
-- [ ] Embla Carousel Overview
-- [ ] Error EROFS: Sistema de archivos s
-- [ ] Estilos no cargan correctamente
-- [ ] Servidor no muestra mensaje.
-- [ ] Desplegar Proyecto en Glitch
-- [ ] Despliegue de proyectos en Netlify
 - [ ] Renderizar archivo EJS modificado
 - [ ] Renderizar página en Express
 - [ ] Viaje emocional y descubrimientos
