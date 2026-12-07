@@ -1,0 +1,312 @@
+[
+  {
+    "url": "https://chatgpt.com/backend-api/conversations/7c14ffa5-bdce-4bfd-a5d3-3a132c43a506?num_turns=10&include_has_versions=true",
+    "data": {
+      "title": "Embla Carousel Overview",
+      "create_time": 1715070956.501222,
+      "update_time": 1715071328.152412,
+      "moderation_results": [],
+      "plugin_ids": null,
+      "conversation_id": "7c14ffa5-bdce-4bfd-a5d3-3a132c43a506",
+      "conversation_template_id": null,
+      "gizmo_id": null,
+      "gizmo_type": null,
+      "is_archived": false,
+      "is_starred": null,
+      "safe_urls": [],
+      "blocked_urls": [],
+      "default_model_slug": "text-davinci-002-render-sha",
+      "atlas_mode_enabled": null,
+      "conversation_origin": null,
+      "is_read_only": null,
+      "voice": null,
+      "async_status": null,
+      "disabled_tool_ids": [],
+      "is_temporary_chat": false,
+      "is_do_not_remember": null,
+      "memory_scope": "global_enabled",
+      "context_scopes": [],
+      "sugar_item_id": null,
+      "sugar_item_visible": false,
+      "pinned_time": null,
+      "is_study_mode": false,
+      "owner": null,
+      "sectioned_conversation": null,
+      "messages": [
+        {
+          "id": "0935a551-5380-4b81-b479-07469dbd1e64",
+          "author": {
+            "role": "system",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": null,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              ""
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 0,
+          "metadata": {
+            "is_visually_hidden_from_conversation": true,
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "aaa2eee2-3a5a-4967-b817-bb4ddd62aa1a",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1715070956.814451,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "que es embla carousel?"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1,
+          "metadata": {
+            "request_id": "87ffe1240b810dd5-SCL",
+            "timestamp_": "absolute",
+            "message_type": null,
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "a161c11a-1432-4bc4-ae15-c5d1396fbe3f",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1715070959.904006,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Embla Carousel es una biblioteca de JavaScript que permite crear carruseles de imágenes y contenido desplazable de forma sencilla y personalizable en sitios web. Permite crear carruseles responsivos y con funcionalidades avanzadas como el desplazamiento automático, la navegación por teclado, el desplazamiento infinito y más. Es una herramienta útil para diseñadores y desarrolladores web que desean agregar elementos interactivos y atractivos a sus sitios."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "stop",
+              "stop_tokens": [
+                100260
+              ]
+            },
+            "citations": [],
+            "gizmo_id": null,
+            "is_complete": true,
+            "message_type": null,
+            "model_slug": "text-davinci-002-render-sha",
+            "default_model_slug": "text-davinci-002-render-sha",
+            "pad": "AAAAAAAAAAAAAAAAAA",
+            "parent_id": "aaa2eee2-3a5a-4967-b817-bb4ddd62aa1a",
+            "request_id": "87ffe1240b810dd5-SCL",
+            "timestamp_": "absolute",
+            "model_switcher_deny": [],
+            "can_save": true
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "aaa2de40-1f84-4a5b-9de0-9725dacb22e8",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1715070993.871727,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "podrias hacerme una guia de como se usa?"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1,
+          "metadata": {
+            "request_id": "87ffe20e4e460de0-SCL",
+            "timestamp_": "absolute",
+            "message_type": null,
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "c113e7f6-8cd9-491f-a7ca-b17b76b2ed0c",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1715071009.312852,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "¡Claro! Aquí tienes una guía básica para empezar a usar Embla Carousel en tu sitio web:\n\n### 1. Instalación:\n\nPuedes instalar Embla Carousel a través de npm o descargar los archivos directamente desde su sitio web oficial.\n\n```bash\nnpm install embla-carousel\n```\n\n### 2. Configuración inicial:\n\nPrimero, importa Embla Carousel en tu archivo JavaScript:\n\n```javascript\nimport EmblaCarousel from 'embla-carousel';\n```\n\n### 3. HTML:\n\nAgrega la estructura HTML básica para tu carrusel. Por ejemplo:\n\n```html\n<div class=\"embla\">\n  <div class=\"embla__container\">\n    <div class=\"embla__slide\">Slide 1</div>\n    <div class=\"embla__slide\">Slide 2</div>\n    <div class=\"embla__slide\">Slide 3</div>\n    <!-- Agrega más slides según sea necesario -->\n  </div>\n</div>\n```\n\n### 4. CSS:\n\nEstiliza tu carrusel según tus preferencias. Asegúrate de que los elementos `.embla`, `.embla__container`, y `.embla__slide` tengan los estilos adecuados para el diseño que deseas.\n\n### 5. JavaScript:\n\nInicializa Embla Carousel en tu archivo JavaScript:\n\n```javascript\ndocument.addEventListener('DOMContentLoaded', function () {\n  const emblaNode = document.querySelector('.embla');\n  const embla = EmblaCarousel(emblaNode);\n});\n```\n\n### 6. Personalización:\n\nPuedes personalizar tu carrusel según tus necesidades añadiendo opciones durante la inicialización. Por ejemplo:\n\n```javascript\nconst embla = EmblaCarousel(emblaNode, {\n  loop: true, // Habilita el desplazamiento infinito\n  containScroll: 'trimSnaps', // Ajusta el desplazamiento para que se ajuste al tamaño de los elementos\n  dragFree: true, // Permite el desplazamiento libre con el mouse\n});\n```\n\n### 7. Funcionalidades adicionales:\n\nEmbla Carousel ofrece muchas funcionalidades adicionales, como navegación por teclado, desplazamiento automático, eventos personalizados, etc. Puedes explorar la documentación oficial para aprender más sobre estas funcionalidades y cómo implementarlas en tu carrusel.\n\n¡Eso es básicamente todo! Con estos pasos, deberías poder empezar a usar Embla Carousel para crear carruseles interactivos en tu sitio web. Recuerda siempre revisar la documentación oficial para obtener información más detallada y actualizada sobre cómo usar esta biblioteca."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "stop",
+              "stop_tokens": [
+                100260
+              ]
+            },
+            "citations": [],
+            "gizmo_id": null,
+            "message_type": null,
+            "model_slug": "text-davinci-002-render-sha",
+            "default_model_slug": "text-davinci-002-render-sha",
+            "pad": "AAAAAAAAAAAAA",
+            "parent_id": "aaa2de40-1f84-4a5b-9de0-9725dacb22e8",
+            "is_complete": true,
+            "request_id": "87ffe20e4e460de0-SCL",
+            "timestamp_": "absolute",
+            "model_switcher_deny": [],
+            "can_save": true
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "bbb21b10-8707-4884-97e7-da05130d8e6d",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1715071317.190219,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Podría poner 2 carrusel en una misma página "
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "unknown"
+            },
+            "citations": [],
+            "request_id": "87ffe9f32df80dd7-SCL",
+            "timestamp_": "absolute",
+            "message_type": null,
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "852be779-ef74-45e0-8a71-766c4aea016c",
+          "author": {
+            "role": "system",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1715071327.972664,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              ""
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 0,
+          "metadata": {
+            "rebase_system_message": true,
+            "message_type": null,
+            "model_slug": "text-davinci-002-render-sha",
+            "default_model_slug": "text-davinci-002-render-sha",
+            "parent_id": "bbb21b10-8707-4884-97e7-da05130d8e6d",
+            "request_id": "87ffe9f32df80dd7-SCL",
+            "timestamp_": "absolute",
+            "is_visually_hidden_from_conversation": true,
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "a804a844-db90-4aac-90cb-38c2d5226603",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1715071327.97301,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Sí, puedes tener múltiples carruseles en una misma página. Solo necesitas repetir los pasos de configuración para cada uno, asegurándote de que tengan clases o identificadores únicos para distinguirlos en el HTML y en el JavaScript. Aquí te muestro cómo podrías hacerlo:\n\n### HTML:\n\n```html\n<div class=\"embla embla1\">\n  <div class=\"embla__container\">\n    <div class=\"embla__slide\">Slide 1 - Carrusel 1</div>\n    <div class=\"embla__slide\">Slide 2 - Carrusel 1</div>\n    <div class=\"embla__slide\">Slide 3 - Carrusel 1</div>\n    <!-- Agrega más slides según sea necesario para el primer carrusel -->\n  </div>\n</div>\n\n<div class=\"embla embla2\">\n  <div class=\"embla__container\">\n    <div class=\"embla__slide\">Slide 1 - Carrusel 2</div>\n    <div class=\"embla__slide\">Slide 2 - Carrusel 2</div>\n    <div class=\"embla__slide\">Slide 3 - Carrusel 2</div>\n    <!-- Agrega más slides según sea necesario para el segundo carrusel -->\n  </div>\n</div>\n```\n\n### JavaScript:\n\n```javascript\ndocument.addEventListener('DOMContentLoaded', function () {\n  const emblaNodes = document.querySelectorAll('.embla');\n\n  emblaNodes.forEach(function(emblaNode) {\n    EmblaCarousel(emblaNode);\n  });\n});\n```\n\nCon este enfoque, cada carrusel funcionará de forma independiente en la misma página. Asegúrate de asignar clases o identificadores únicos para cada carrusel para evitar conflictos y garantizar un funcionamiento correcto."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "stop",
+              "stop_tokens": [
+                100260
+              ]
+            },
+            "citations": [],
+            "gizmo_id": null,
+            "is_complete": true,
+            "message_type": null,
+            "model_slug": "text-davinci-002-render-sha",
+            "default_model_slug": "text-davinci-002-render-sha",
+            "pad": "AAAAAAAAAAAAAAAAAAAAAAAAAAA",
+            "parent_id": "852be779-ef74-45e0-8a71-766c4aea016c",
+            "request_id": "87ffe9f32df80dd7-SCL",
+            "timestamp_": "absolute",
+            "model_switcher_deny": [],
+            "can_save": true
+          },
+          "recipient": "all",
+          "channel": null
+        }
+      ],
+      "current_node": "a804a844-db90-4aac-90cb-38c2d5226603",
+      "page_info": {
+        "start_cursor": "0935a551-5380-4b81-b479-07469dbd1e64",
+        "end_cursor": "a804a844-db90-4aac-90cb-38c2d5226603",
+        "has_previous_page": false,
+        "has_next_page": false
+      },
+      "context_truncation_continuation": null
+    }
+  }
+]
