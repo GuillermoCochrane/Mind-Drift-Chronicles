@@ -1,0 +1,718 @@
+[
+  {
+    "url": "https://chatgpt.com/backend-api/conversations/b87505b5-e076-478b-84a6-70f2a2597f2d?num_turns=10&include_has_versions=true",
+    "data": {
+      "title": "Ñoquis de Espinaca Recipe",
+      "create_time": 1714611526.201176,
+      "update_time": 1714611716.191259,
+      "moderation_results": [],
+      "plugin_ids": null,
+      "conversation_id": "b87505b5-e076-478b-84a6-70f2a2597f2d",
+      "conversation_template_id": null,
+      "gizmo_id": null,
+      "gizmo_type": null,
+      "is_archived": false,
+      "is_starred": null,
+      "safe_urls": [],
+      "blocked_urls": [],
+      "default_model_slug": "text-davinci-002-render-sha",
+      "atlas_mode_enabled": null,
+      "conversation_origin": null,
+      "is_read_only": null,
+      "voice": null,
+      "async_status": null,
+      "disabled_tool_ids": [],
+      "is_temporary_chat": false,
+      "is_do_not_remember": null,
+      "memory_scope": "global_enabled",
+      "context_scopes": [],
+      "sugar_item_id": null,
+      "sugar_item_visible": false,
+      "pinned_time": null,
+      "is_study_mode": false,
+      "owner": null,
+      "sectioned_conversation": null,
+      "messages": [
+        {
+          "id": "2ce0a825-b4c2-4598-80bc-c559aea3b2d8",
+          "author": {
+            "role": "system",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": null,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              ""
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 0,
+          "metadata": {
+            "is_visually_hidden_from_conversation": true,
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "bbb21001-9e08-4535-aa67-deef984ef0f6",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1714611526.203466,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Podes pasarme receta de ñoquis de espinaca?"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "unknown"
+            },
+            "citations": [],
+            "request_id": "87d4109509309b1d-EZE",
+            "timestamp_": "absolute",
+            "message_type": null,
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "b58757bc-606e-4abf-b857-8a675be77ec2",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1714611532.38438,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "¡Claro! Aquí tienes una receta simple para hacer ñoquis de espinaca:\n\nIngredientes:\n- 500g de espinacas frescas\n- 400g de papas (aproximadamente 2 medianas)\n- 200g de harina\n- 1 huevo\n- Sal al gusto\n- Pimienta al gusto\n- Nuez moscada al gusto (opcional)\n\nInstrucciones:\n1. Lava las espinacas y cocínalas al vapor hasta que estén tiernas. Escúrrelas y pícalas finamente.\n2. Cocina las papas en agua hirviendo hasta que estén suaves. Pélalas y haz un puré.\n3. En un bowl grande, mezcla el puré de papas, las espinacas picadas, la harina, el huevo y sazona con sal, pimienta y nuez moscada si lo deseas. Amasa hasta obtener una masa homogénea.\n4. Sobre una superficie enharinada, forma rollos largos con la masa y córtalos en trozos pequeños para formar los ñoquis.\n5. Para darles la forma clásica, pasa cada ñoqui por un tenedor enharinado y presiona ligeramente.\n6. Cocina los ñoquis en agua hirviendo con sal hasta que floten en la superficie (aproximadamente 2-3 minutos).\n7. Retira los ñoquis con una espumadera y sírvelos con tu salsa favorita.\n\n¡Espero que disfrutes de tus ñoquis de espinaca!"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "stop",
+              "stop_tokens": [
+                100260
+              ]
+            },
+            "citations": [],
+            "gizmo_id": null,
+            "is_complete": true,
+            "message_type": null,
+            "model_slug": "text-davinci-002-render-sha",
+            "default_model_slug": "text-davinci-002-render-sha",
+            "pad": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+            "parent_id": "bbb21001-9e08-4535-aa67-deef984ef0f6",
+            "request_id": "87d4109509309b1d-EZE",
+            "timestamp_": "absolute",
+            "model_switcher_deny": [],
+            "can_save": true
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "bbb21ee1-fa2c-4c40-a823-598215ff0bce",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1714611586.227516,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Y cual sería la salsa más adecuada para acompañarlos?"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "unknown"
+            },
+            "citations": [],
+            "request_id": "87d4120c9f329b1d-EZE",
+            "timestamp_": "absolute",
+            "message_type": null,
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "a766d303-86c4-4a62-ae0e-1f4cf1e46e2e",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1714611590.721138,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Para los ñoquis de espinaca, una salsa simple pero deliciosa es la salsa de tomate casera. Aquí tienes una receta básica:\n\nIngredientes:\n- 500g de tomates maduros\n- 2 dientes de ajo, picados\n- 2 cucharadas de aceite de oliva\n- Sal y pimienta al gusto\n- Hojas de albahaca fresca (opcional)\n\nInstrucciones:\n1. Escalda los tomates en agua hirviendo durante unos minutos, luego pélalos y córtalos en trozos.\n2. En una sartén grande, calienta el aceite de oliva a fuego medio y añade el ajo picado. Cocina hasta que esté fragante pero no dorado.\n3. Agrega los tomates a la sartén y cocina a fuego medio-bajo durante unos 20-30 minutos, o hasta que los tomates se deshagan y la salsa espese.\n4. Condimenta con sal y pimienta al gusto. Si lo deseas, puedes agregar hojas de albahaca fresca picada justo antes de servir.\n\nEsta salsa de tomate casera complementará muy bien los ñoquis de espinaca, ¡disfrútalos!"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "stop",
+              "stop_tokens": [
+                100260
+              ]
+            },
+            "citations": [],
+            "gizmo_id": null,
+            "is_complete": true,
+            "message_type": null,
+            "model_slug": "text-davinci-002-render-sha",
+            "default_model_slug": "text-davinci-002-render-sha",
+            "pad": "AAAAAAA",
+            "parent_id": "bbb21ee1-fa2c-4c40-a823-598215ff0bce",
+            "request_id": "87d4120c9f329b1d-EZE",
+            "timestamp_": "absolute",
+            "model_switcher_deny": [],
+            "can_save": true
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "bbb2142d-5e57-438e-8631-4b07fa29b6ec",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1714611666.526547,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Y con que variedad de quesos puedo acompañar "
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "unknown"
+            },
+            "citations": [],
+            "request_id": "87d414023d5c9b1d-EZE",
+            "timestamp_": "absolute",
+            "message_type": null,
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "59d5d8d0-448b-47d3-abf1-b74b447ce85c",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1714611672.990206,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "¡Claro! Aquí tienes algunas variedades de queso que pueden acompañar muy bien tus ñoquis de espinaca:\n\n1. **Queso Parmesano:** Este es un clásico para acompañar ñoquis. Su sabor fuerte y salado combina perfectamente con la suavidad de los ñoquis.\n\n2. **Queso Gorgonzola:** Si te gusta un toque más audaz, el queso gorgonzola puede ser una excelente opción. Su sabor distintivo y ligeramente picante agrega un toque de complejidad a tus ñoquis.\n\n3. **Queso Mozzarella:** La mozzarella fresca o la burrata son opciones más suaves que complementarán bien la espinaca de los ñoquis. Su textura cremosa se mezclará deliciosamente con la salsa de tomate.\n\n4. **Queso Ricotta:** La ricotta es un queso suave y cremoso que se puede esparcir sobre los ñoquis o mezclar con la salsa para darle un toque extra de cremosidad.\n\n5. **Queso Gruyère:** Este queso suizo tiene un sabor dulce y ligeramente nuez que puede agregar un toque de sofisticación a tus ñoquis.\n\nElige el queso que más te guste o incluso experimenta combinando varios para encontrar la combinación perfecta para tus ñoquis de espinaca. ¡Disfruta de tu comida!"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "stop",
+              "stop_tokens": [
+                100260
+              ]
+            },
+            "citations": [],
+            "gizmo_id": null,
+            "is_complete": true,
+            "message_type": null,
+            "model_slug": "text-davinci-002-render-sha",
+            "default_model_slug": "text-davinci-002-render-sha",
+            "pad": "AAAAAAAAAAAAAAAAAAAA",
+            "parent_id": "bbb2142d-5e57-438e-8631-4b07fa29b6ec",
+            "request_id": "87d414023d5c9b1d-EZE",
+            "timestamp_": "absolute",
+            "model_switcher_deny": [],
+            "can_save": true
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "bbb216bd-7e4a-4fef-b816-52e8d9c69c86",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1714611708.404719,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Y con que bebida puedeo maridarlo"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "unknown"
+            },
+            "citations": [],
+            "request_id": "87d41507fbdb9b1d-EZE",
+            "timestamp_": "absolute",
+            "message_type": null,
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "14150314-817f-463d-afb5-fbdad8d5b6f3",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1714611715.16375,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Para maridar tus ñoquis de espinaca, puedes considerar varias opciones de bebidas que complementen su sabor y textura. Aquí tienes algunas sugerencias:\n\n1. **Vino tinto:** Un vino tinto ligero o de cuerpo medio, como un Pinot Noir o un Chianti, puede ser una excelente opción. Su acidez y notas frutales pueden equilibrar la cremosidad de los ñoquis y la salsa de tomate.\n\n2. **Vino blanco:** Un vino blanco seco y ligero, como un Sauvignon Blanc o un Pinot Grigio, puede resaltar los sabores frescos de la espinaca y complementar la suavidad de la salsa de tomate.\n\n3. **Cerveza:** Una cerveza tipo pilsner o una cerveza de trigo pueden ser buenas opciones para acompañar los ñoquis. Su frescura y efervescencia pueden limpiar el paladar entre bocados y realzar los sabores de la comida.\n\n4. **Agua con gas:** Si prefieres una opción sin alcohol, el agua con gas puede ser una excelente elección. Su ligereza y burbujas pueden refrescar el paladar y resaltar los sabores de los ñoquis.\n\n5. **Jugo de frutas:** Un jugo de frutas natural, como jugo de tomate o de naranja recién exprimido, puede ser una opción refrescante y sabrosa para acompañar tus ñoquis de espinaca.\n\nElige la bebida que más te guste o experimenta con diferentes opciones para encontrar la combinación perfecta. ¡Salud!"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "stop",
+              "stop_tokens": [
+                100260
+              ]
+            },
+            "citations": [],
+            "gizmo_id": null,
+            "is_complete": true,
+            "message_type": null,
+            "model_slug": "text-davinci-002-render-sha",
+            "default_model_slug": "text-davinci-002-render-sha",
+            "pad": "AAAAAA",
+            "parent_id": "bbb216bd-7e4a-4fef-b816-52e8d9c69c86",
+            "request_id": "87d41507fbdb9b1d-EZE",
+            "timestamp_": "absolute",
+            "model_switcher_deny": [],
+            "can_save": true
+          },
+          "recipient": "all",
+          "channel": null
+        }
+      ],
+      "current_node": "14150314-817f-463d-afb5-fbdad8d5b6f3",
+      "page_info": {
+        "start_cursor": "2ce0a825-b4c2-4598-80bc-c559aea3b2d8",
+        "end_cursor": "14150314-817f-463d-afb5-fbdad8d5b6f3",
+        "has_previous_page": false,
+        "has_next_page": false
+      },
+      "context_truncation_continuation": null
+    }
+  },
+  {
+    "url": "https://chatgpt.com/backend-api/conversations/b87505b5-e076-478b-84a6-70f2a2597f2d?num_turns=10&include_has_versions=true",
+    "data": {
+      "title": "Ñoquis de Espinaca Recipe",
+      "create_time": 1714611526.201176,
+      "update_time": 1714611716.191259,
+      "moderation_results": [],
+      "plugin_ids": null,
+      "conversation_id": "b87505b5-e076-478b-84a6-70f2a2597f2d",
+      "conversation_template_id": null,
+      "gizmo_id": null,
+      "gizmo_type": null,
+      "is_archived": false,
+      "is_starred": null,
+      "safe_urls": [],
+      "blocked_urls": [],
+      "default_model_slug": "text-davinci-002-render-sha",
+      "atlas_mode_enabled": null,
+      "conversation_origin": null,
+      "is_read_only": null,
+      "voice": null,
+      "async_status": null,
+      "disabled_tool_ids": [],
+      "is_temporary_chat": false,
+      "is_do_not_remember": null,
+      "memory_scope": "global_enabled",
+      "context_scopes": [],
+      "sugar_item_id": null,
+      "sugar_item_visible": false,
+      "pinned_time": null,
+      "is_study_mode": false,
+      "owner": null,
+      "sectioned_conversation": null,
+      "messages": [
+        {
+          "id": "2ce0a825-b4c2-4598-80bc-c559aea3b2d8",
+          "author": {
+            "role": "system",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": null,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              ""
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 0,
+          "metadata": {
+            "is_visually_hidden_from_conversation": true,
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "bbb21001-9e08-4535-aa67-deef984ef0f6",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1714611526.203466,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Podes pasarme receta de ñoquis de espinaca?"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "unknown"
+            },
+            "citations": [],
+            "request_id": "87d4109509309b1d-EZE",
+            "timestamp_": "absolute",
+            "message_type": null,
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "b58757bc-606e-4abf-b857-8a675be77ec2",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1714611532.38438,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "¡Claro! Aquí tienes una receta simple para hacer ñoquis de espinaca:\n\nIngredientes:\n- 500g de espinacas frescas\n- 400g de papas (aproximadamente 2 medianas)\n- 200g de harina\n- 1 huevo\n- Sal al gusto\n- Pimienta al gusto\n- Nuez moscada al gusto (opcional)\n\nInstrucciones:\n1. Lava las espinacas y cocínalas al vapor hasta que estén tiernas. Escúrrelas y pícalas finamente.\n2. Cocina las papas en agua hirviendo hasta que estén suaves. Pélalas y haz un puré.\n3. En un bowl grande, mezcla el puré de papas, las espinacas picadas, la harina, el huevo y sazona con sal, pimienta y nuez moscada si lo deseas. Amasa hasta obtener una masa homogénea.\n4. Sobre una superficie enharinada, forma rollos largos con la masa y córtalos en trozos pequeños para formar los ñoquis.\n5. Para darles la forma clásica, pasa cada ñoqui por un tenedor enharinado y presiona ligeramente.\n6. Cocina los ñoquis en agua hirviendo con sal hasta que floten en la superficie (aproximadamente 2-3 minutos).\n7. Retira los ñoquis con una espumadera y sírvelos con tu salsa favorita.\n\n¡Espero que disfrutes de tus ñoquis de espinaca!"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "stop",
+              "stop_tokens": [
+                100260
+              ]
+            },
+            "citations": [],
+            "gizmo_id": null,
+            "is_complete": true,
+            "message_type": null,
+            "model_slug": "text-davinci-002-render-sha",
+            "default_model_slug": "text-davinci-002-render-sha",
+            "pad": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+            "parent_id": "bbb21001-9e08-4535-aa67-deef984ef0f6",
+            "request_id": "87d4109509309b1d-EZE",
+            "timestamp_": "absolute",
+            "model_switcher_deny": [],
+            "can_save": true
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "bbb21ee1-fa2c-4c40-a823-598215ff0bce",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1714611586.227516,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Y cual sería la salsa más adecuada para acompañarlos?"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "unknown"
+            },
+            "citations": [],
+            "request_id": "87d4120c9f329b1d-EZE",
+            "timestamp_": "absolute",
+            "message_type": null,
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "a766d303-86c4-4a62-ae0e-1f4cf1e46e2e",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1714611590.721138,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Para los ñoquis de espinaca, una salsa simple pero deliciosa es la salsa de tomate casera. Aquí tienes una receta básica:\n\nIngredientes:\n- 500g de tomates maduros\n- 2 dientes de ajo, picados\n- 2 cucharadas de aceite de oliva\n- Sal y pimienta al gusto\n- Hojas de albahaca fresca (opcional)\n\nInstrucciones:\n1. Escalda los tomates en agua hirviendo durante unos minutos, luego pélalos y córtalos en trozos.\n2. En una sartén grande, calienta el aceite de oliva a fuego medio y añade el ajo picado. Cocina hasta que esté fragante pero no dorado.\n3. Agrega los tomates a la sartén y cocina a fuego medio-bajo durante unos 20-30 minutos, o hasta que los tomates se deshagan y la salsa espese.\n4. Condimenta con sal y pimienta al gusto. Si lo deseas, puedes agregar hojas de albahaca fresca picada justo antes de servir.\n\nEsta salsa de tomate casera complementará muy bien los ñoquis de espinaca, ¡disfrútalos!"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "stop",
+              "stop_tokens": [
+                100260
+              ]
+            },
+            "citations": [],
+            "gizmo_id": null,
+            "is_complete": true,
+            "message_type": null,
+            "model_slug": "text-davinci-002-render-sha",
+            "default_model_slug": "text-davinci-002-render-sha",
+            "pad": "AAAAAAA",
+            "parent_id": "bbb21ee1-fa2c-4c40-a823-598215ff0bce",
+            "request_id": "87d4120c9f329b1d-EZE",
+            "timestamp_": "absolute",
+            "model_switcher_deny": [],
+            "can_save": true
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "bbb2142d-5e57-438e-8631-4b07fa29b6ec",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1714611666.526547,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Y con que variedad de quesos puedo acompañar "
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "unknown"
+            },
+            "citations": [],
+            "request_id": "87d414023d5c9b1d-EZE",
+            "timestamp_": "absolute",
+            "message_type": null,
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "59d5d8d0-448b-47d3-abf1-b74b447ce85c",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1714611672.990206,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "¡Claro! Aquí tienes algunas variedades de queso que pueden acompañar muy bien tus ñoquis de espinaca:\n\n1. **Queso Parmesano:** Este es un clásico para acompañar ñoquis. Su sabor fuerte y salado combina perfectamente con la suavidad de los ñoquis.\n\n2. **Queso Gorgonzola:** Si te gusta un toque más audaz, el queso gorgonzola puede ser una excelente opción. Su sabor distintivo y ligeramente picante agrega un toque de complejidad a tus ñoquis.\n\n3. **Queso Mozzarella:** La mozzarella fresca o la burrata son opciones más suaves que complementarán bien la espinaca de los ñoquis. Su textura cremosa se mezclará deliciosamente con la salsa de tomate.\n\n4. **Queso Ricotta:** La ricotta es un queso suave y cremoso que se puede esparcir sobre los ñoquis o mezclar con la salsa para darle un toque extra de cremosidad.\n\n5. **Queso Gruyère:** Este queso suizo tiene un sabor dulce y ligeramente nuez que puede agregar un toque de sofisticación a tus ñoquis.\n\nElige el queso que más te guste o incluso experimenta combinando varios para encontrar la combinación perfecta para tus ñoquis de espinaca. ¡Disfruta de tu comida!"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "stop",
+              "stop_tokens": [
+                100260
+              ]
+            },
+            "citations": [],
+            "gizmo_id": null,
+            "is_complete": true,
+            "message_type": null,
+            "model_slug": "text-davinci-002-render-sha",
+            "default_model_slug": "text-davinci-002-render-sha",
+            "pad": "AAAAAAAAAAAAAAAAAAAA",
+            "parent_id": "bbb2142d-5e57-438e-8631-4b07fa29b6ec",
+            "request_id": "87d414023d5c9b1d-EZE",
+            "timestamp_": "absolute",
+            "model_switcher_deny": [],
+            "can_save": true
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "bbb216bd-7e4a-4fef-b816-52e8d9c69c86",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1714611708.404719,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Y con que bebida puedeo maridarlo"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "unknown"
+            },
+            "citations": [],
+            "request_id": "87d41507fbdb9b1d-EZE",
+            "timestamp_": "absolute",
+            "message_type": null,
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "14150314-817f-463d-afb5-fbdad8d5b6f3",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1714611715.16375,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Para maridar tus ñoquis de espinaca, puedes considerar varias opciones de bebidas que complementen su sabor y textura. Aquí tienes algunas sugerencias:\n\n1. **Vino tinto:** Un vino tinto ligero o de cuerpo medio, como un Pinot Noir o un Chianti, puede ser una excelente opción. Su acidez y notas frutales pueden equilibrar la cremosidad de los ñoquis y la salsa de tomate.\n\n2. **Vino blanco:** Un vino blanco seco y ligero, como un Sauvignon Blanc o un Pinot Grigio, puede resaltar los sabores frescos de la espinaca y complementar la suavidad de la salsa de tomate.\n\n3. **Cerveza:** Una cerveza tipo pilsner o una cerveza de trigo pueden ser buenas opciones para acompañar los ñoquis. Su frescura y efervescencia pueden limpiar el paladar entre bocados y realzar los sabores de la comida.\n\n4. **Agua con gas:** Si prefieres una opción sin alcohol, el agua con gas puede ser una excelente elección. Su ligereza y burbujas pueden refrescar el paladar y resaltar los sabores de los ñoquis.\n\n5. **Jugo de frutas:** Un jugo de frutas natural, como jugo de tomate o de naranja recién exprimido, puede ser una opción refrescante y sabrosa para acompañar tus ñoquis de espinaca.\n\nElige la bebida que más te guste o experimenta con diferentes opciones para encontrar la combinación perfecta. ¡Salud!"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "stop",
+              "stop_tokens": [
+                100260
+              ]
+            },
+            "citations": [],
+            "gizmo_id": null,
+            "is_complete": true,
+            "message_type": null,
+            "model_slug": "text-davinci-002-render-sha",
+            "default_model_slug": "text-davinci-002-render-sha",
+            "pad": "AAAAAA",
+            "parent_id": "bbb216bd-7e4a-4fef-b816-52e8d9c69c86",
+            "request_id": "87d41507fbdb9b1d-EZE",
+            "timestamp_": "absolute",
+            "model_switcher_deny": [],
+            "can_save": true
+          },
+          "recipient": "all",
+          "channel": null
+        }
+      ],
+      "current_node": "14150314-817f-463d-afb5-fbdad8d5b6f3",
+      "page_info": {
+        "start_cursor": "2ce0a825-b4c2-4598-80bc-c559aea3b2d8",
+        "end_cursor": "14150314-817f-463d-afb5-fbdad8d5b6f3",
+        "has_previous_page": false,
+        "has_next_page": false
+      },
+      "context_truncation_continuation": null
+    }
+  }
+]
