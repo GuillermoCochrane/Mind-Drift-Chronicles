@@ -1,0 +1,284 @@
+[
+  {
+    "url": "https://chatgpt.com/backend-api/conversations/4a5714b2-68e0-4860-b751-87d292dc7521?num_turns=10&include_has_versions=true",
+    "data": {
+      "title": "Renderizar página en Express",
+      "create_time": 1714690056.317419,
+      "update_time": 1714690062.569595,
+      "moderation_results": [],
+      "plugin_ids": null,
+      "conversation_id": "4a5714b2-68e0-4860-b751-87d292dc7521",
+      "conversation_template_id": null,
+      "gizmo_id": null,
+      "gizmo_type": null,
+      "is_archived": false,
+      "is_starred": null,
+      "safe_urls": [],
+      "blocked_urls": [],
+      "default_model_slug": "text-davinci-002-render-sha",
+      "atlas_mode_enabled": null,
+      "conversation_origin": null,
+      "is_read_only": null,
+      "voice": null,
+      "async_status": null,
+      "disabled_tool_ids": [],
+      "is_temporary_chat": false,
+      "is_do_not_remember": null,
+      "memory_scope": "global_enabled",
+      "context_scopes": [],
+      "sugar_item_id": null,
+      "sugar_item_visible": false,
+      "pinned_time": null,
+      "is_study_mode": false,
+      "owner": null,
+      "sectioned_conversation": null,
+      "messages": [
+        {
+          "id": "60be40bf-ef2d-4ce6-966a-607971cd3533",
+          "author": {
+            "role": "system",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": null,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              ""
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 0,
+          "metadata": {
+            "is_visually_hidden_from_conversation": true,
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "bbb21c03-9721-47a6-bf7c-79228bbbd117",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1714690056.334883,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Cómo hago para renderizadar con Express una página que se encuentra en una subcarpeta de views, por ejemplo views/users"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "unknown"
+            },
+            "citations": [],
+            "request_id": "87db8dcb8cc21ebd-EZE",
+            "timestamp_": "absolute",
+            "message_type": null,
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "0249aa43-3307-421d-bd7b-ce1206d143d7",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1714690060.417917,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Para renderizar una página que se encuentra en una subcarpeta dentro del directorio \"views\" en Express, simplemente necesitas especificar la ruta relativa al directorio \"views\" cuando uses la función `render`. Por ejemplo, si tienes una página llamada \"profile.ejs\" dentro de la subcarpeta \"users\", puedes hacerlo así:\n\n```javascript\napp.get('/profile', function(req, res) {\n    res.render('users/profile');\n});\n```\n\nEsto buscará el archivo \"profile.ejs\" dentro de la carpeta \"views/users\" y lo renderizará como la respuesta a la solicitud. Asegúrate de haber configurado correctamente Express para usar EJS u otro motor de plantillas que estés utilizando."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "stop",
+              "stop_tokens": [
+                100260
+              ]
+            },
+            "citations": [],
+            "gizmo_id": null,
+            "is_complete": true,
+            "message_type": null,
+            "model_slug": "text-davinci-002-render-sha",
+            "default_model_slug": "text-davinci-002-render-sha",
+            "parent_id": "bbb21c03-9721-47a6-bf7c-79228bbbd117",
+            "request_id": "87db8dcb8cc21ebd-EZE",
+            "timestamp_": "absolute",
+            "model_switcher_deny": [],
+            "can_save": true
+          },
+          "recipient": "all",
+          "channel": null
+        }
+      ],
+      "current_node": "0249aa43-3307-421d-bd7b-ce1206d143d7",
+      "page_info": {
+        "start_cursor": "60be40bf-ef2d-4ce6-966a-607971cd3533",
+        "end_cursor": "0249aa43-3307-421d-bd7b-ce1206d143d7",
+        "has_previous_page": false,
+        "has_next_page": false
+      },
+      "context_truncation_continuation": null
+    }
+  },
+  {
+    "url": "https://chatgpt.com/backend-api/conversations/4a5714b2-68e0-4860-b751-87d292dc7521?num_turns=10&include_has_versions=true",
+    "data": {
+      "title": "Renderizar página en Express",
+      "create_time": 1714690056.317419,
+      "update_time": 1714690062.569595,
+      "moderation_results": [],
+      "plugin_ids": null,
+      "conversation_id": "4a5714b2-68e0-4860-b751-87d292dc7521",
+      "conversation_template_id": null,
+      "gizmo_id": null,
+      "gizmo_type": null,
+      "is_archived": false,
+      "is_starred": null,
+      "safe_urls": [],
+      "blocked_urls": [],
+      "default_model_slug": "text-davinci-002-render-sha",
+      "atlas_mode_enabled": null,
+      "conversation_origin": null,
+      "is_read_only": null,
+      "voice": null,
+      "async_status": null,
+      "disabled_tool_ids": [],
+      "is_temporary_chat": false,
+      "is_do_not_remember": null,
+      "memory_scope": "global_enabled",
+      "context_scopes": [],
+      "sugar_item_id": null,
+      "sugar_item_visible": false,
+      "pinned_time": null,
+      "is_study_mode": false,
+      "owner": null,
+      "sectioned_conversation": null,
+      "messages": [
+        {
+          "id": "60be40bf-ef2d-4ce6-966a-607971cd3533",
+          "author": {
+            "role": "system",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": null,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              ""
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 0,
+          "metadata": {
+            "is_visually_hidden_from_conversation": true,
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "bbb21c03-9721-47a6-bf7c-79228bbbd117",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1714690056.334883,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Cómo hago para renderizadar con Express una página que se encuentra en una subcarpeta de views, por ejemplo views/users"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "unknown"
+            },
+            "citations": [],
+            "request_id": "87db8dcb8cc21ebd-EZE",
+            "timestamp_": "absolute",
+            "message_type": null,
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "0249aa43-3307-421d-bd7b-ce1206d143d7",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1714690060.417917,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Para renderizar una página que se encuentra en una subcarpeta dentro del directorio \"views\" en Express, simplemente necesitas especificar la ruta relativa al directorio \"views\" cuando uses la función `render`. Por ejemplo, si tienes una página llamada \"profile.ejs\" dentro de la subcarpeta \"users\", puedes hacerlo así:\n\n```javascript\napp.get('/profile', function(req, res) {\n    res.render('users/profile');\n});\n```\n\nEsto buscará el archivo \"profile.ejs\" dentro de la carpeta \"views/users\" y lo renderizará como la respuesta a la solicitud. Asegúrate de haber configurado correctamente Express para usar EJS u otro motor de plantillas que estés utilizando."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "stop",
+              "stop_tokens": [
+                100260
+              ]
+            },
+            "citations": [],
+            "gizmo_id": null,
+            "is_complete": true,
+            "message_type": null,
+            "model_slug": "text-davinci-002-render-sha",
+            "default_model_slug": "text-davinci-002-render-sha",
+            "parent_id": "bbb21c03-9721-47a6-bf7c-79228bbbd117",
+            "request_id": "87db8dcb8cc21ebd-EZE",
+            "timestamp_": "absolute",
+            "model_switcher_deny": [],
+            "can_save": true
+          },
+          "recipient": "all",
+          "channel": null
+        }
+      ],
+      "current_node": "0249aa43-3307-421d-bd7b-ce1206d143d7",
+      "page_info": {
+        "start_cursor": "60be40bf-ef2d-4ce6-966a-607971cd3533",
+        "end_cursor": "0249aa43-3307-421d-bd7b-ce1206d143d7",
+        "has_previous_page": false,
+        "has_next_page": false
+      },
+      "context_truncation_continuation": null
+    }
+  }
+]
