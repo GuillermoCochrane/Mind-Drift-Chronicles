@@ -2,7 +2,7 @@
 
 ## Ultimo backup
 
-* Despliegue de proyectos en Netlify
+* Verificación de userData
 
 ## Charlas descargadas listas
 
@@ -269,14 +269,14 @@
 - [x] **Servidor no muestra mensaje.**
 - [x] **Desplegar Proyecto en Glitch**
 - [x] **Despliegue de proyectos en Netlify**
+- [x] **Renderizar archivo EJS modificado** (ver xq sale desordenado)
+- [x] **Renderizar página en Express**
+- [x] **Viaje emocional y descubrimientos**
+- [x] **Ñoquis de Espinaca Recipe**
+- [x] **Styling Input Fields: CSS**
+- [x] **Verificación de userData.**
 
 ## Pendientes
-- [ ] Renderizar archivo EJS modificado
-- [ ] Renderizar página en Express
-- [ ] Viaje emocional y descubrimientos
-- [ ] Ñoquis de Espinaca Recipe
-- [ ] Styling Input Fields: CSS
-- [ ] Verificación de userData.
 - [ ] Middleware de Validación de Usua
 - [ ] Bordes Transparentes CSS
 - [ ] Validación de Formulario de Regist
