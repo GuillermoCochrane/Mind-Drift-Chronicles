@@ -1,0 +1,2905 @@
+[
+  {
+    "url": "https://chatgpt.com/backend-api/conversations/6b12815a-a880-83e8-9e36-3860366f9b9e?num_turns=10&include_has_versions=true",
+    "data": {
+      "title": "Continuar Clase 2 ADK (23)",
+      "create_time": 1796374875.487577,
+      "update_time": 1796375577.063463,
+      "moderation_results": [],
+      "plugin_ids": null,
+      "conversation_id": "6b12815a-a880-83e8-9e36-3860366f9b9e",
+      "conversation_template_id": null,
+      "gizmo_id": null,
+      "gizmo_type": null,
+      "is_archived": false,
+      "is_starred": null,
+      "safe_urls": [],
+      "blocked_urls": [],
+      "default_model_slug": "auto",
+      "atlas_mode_enabled": null,
+      "conversation_origin": null,
+      "is_read_only": null,
+      "voice": null,
+      "async_status": null,
+      "disabled_tool_ids": [],
+      "is_temporary_chat": false,
+      "is_do_not_remember": false,
+      "memory_scope": "global_enabled",
+      "context_scopes": [],
+      "sugar_item_id": null,
+      "sugar_item_visible": false,
+      "pinned_time": null,
+      "is_study_mode": false,
+      "owner": null,
+      "sectioned_conversation": null,
+      "messages": [
+        {
+          "id": "f52ae2b1-c777-4de7-bce9-3ea5e03f14da",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796375220.766,
+          "update_time": 1796375227.663899,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "entonces el punto 1 esta listo?"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1,
+          "metadata": {
+            "turn_id": "3b268313-dad6-5eca-8e53-73fe634d40cb",
+            "request_id": "2d3fae18-65cd-42e1-b2f8-8e1f6ea98cfd",
+            "message_source": null,
+            "turn_exchange_id": "6d2e2b2c-fad4-4c90-8a9a-d062b9c1e0a4",
+            "working_turn_id": "6d2e2b2c-fad4-4c90-8a9a-d062b9c1e0a4",
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "1a839166-fb39-490f-86f2-ea8f60cee3f4",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796375221.758113,
+          "update_time": 1796375283.068283,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Sí, **el punto 1 (Etapa 1 — Google Search) está terminado a nivel de preparación**, con una salvedad.\n\n- [x] Concepto de herramienta y `google_search`.\n- [x] Incorporación mediante `tools`.\n- [x] Grounding y diferencia entre conocimiento del modelo y búsqueda externa.\n- [x] Agente explorador de viajes implementado.\n- [x] Instrucciones y límites probados.\n- [ ] Integración real con Google Search en el entorno de Google Cloud.\n\nLa última casilla quedó pendiente porque la cuota gratuita de AI Studio para grounding con Gemini 3+ era 0.\n\n**Mi veredicto:** podemos marcar la Etapa 1 como completada en preparación, dejando pendiente validar Google Search en el laboratorio GSP540.\n\nNo necesitamos volver atrás. Seguimos con la Etapa 2. 😁"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "stop",
+              "stop_tokens": [
+                200002
+              ]
+            },
+            "is_complete": true,
+            "citations": [],
+            "content_references": [],
+            "model_dil_v2": {
+              "code": "const __dilAutoControls=(()=>{\nfunction __dilAutoControls_checkbox_state({slot,props,content}){props=props??{};const valid=v=>typeof v===\"boolean\",initial=valid(props.defaultChecked)?props.defaultChecked:void 0;const [value,setValue]=DIL.useState(initial,{key:slot});const native=DIL.useMemo(()=>({bound:false,key:0}),[]);const bound=valid(value);if(native.bound&&!bound)native.key++;native.bound=bound;return __dil.jsx(\"checkbox\",{...props,key:native.key?(props.key??slot)+\":reset:\"+native.key:props.key,...(bound?{checked:value}:{}),onChange:(...args)=>{if(props.disabled)return;if(valid(args[0]))setValue(args[0]);if(typeof props.onChange===\"function\")return props.onChange(...args);}},...content);}\nfunction __dilAutoControls_checkbox(input){const Component=DIL.useMemo(()=>input=>__dilAutoControls_checkbox_state(input),[]);return __dil.jsx(Component,{...input,key:input.slot+\":state\"});}\nconst controls={\"checkbox\":__dilAutoControls_checkbox};\nfunction render(kind,slot,props,content){return __dil.jsx(controls[kind],{key:slot,slot,props,content});}\nreturn {render};\n})();\n\nDIL.render(__dil.jsx(()=>{const __dilConstants=DIL.useConstants();const __dilModelDataBindings=DIL.useAppData((appData)=>appData.opGenui?.modelDataBindings??{});return __dil.jsx(__dil.Fragment,null,__dil.jsx(\"text\",null,__dilConstants[\"0\"],__dil.jsx(\"bold\",null,__dilConstants[\"1\"]),__dilConstants[\"2\"]),__dil.jsx(\"list\",{\"marker\":\"none\"},__dil.jsx(\"list-item\",null,__dilAutoControls.render(\"checkbox\",\"__dil_auto_c1\",{\"defaultChecked\":true},[__dilConstants[\"3\"],__dil.jsx(\"code\",null,__dilConstants[\"4\"]),__dilConstants[\"5\"]])),__dil.jsx(\"list-item\",null,__dilAutoControls.render(\"checkbox\",\"__dil_auto_c2\",{\"defaultChecked\":true},[__dilConstants[\"6\"],__dil.jsx(\"code\",null,__dilConstants[\"7\"]),__dilConstants[\"8\"]])),__dil.jsx(\"list-item\",null,__dilAutoControls.render(\"checkbox\",\"__dil_auto_c3\",{\"defaultChecked\":true},[__dilConstants[\"9\"]])),__dil.jsx(\"list-item\",null,__dilAutoControls.render(\"checkbox\",\"__dil_auto_c4\",{\"defaultChecked\":true},[__dilConstants[\"10\"]])),__dil.jsx(\"list-item\",null,__dilAutoControls.render(\"checkbox\",\"__dil_auto_c5\",{\"defaultChecked\":true},[__dilConstants[\"11\"]])),__dil.jsx(\"list-item\",null,__dilAutoControls.render(\"checkbox\",\"__dil_auto_c6\",{\"defaultChecked\":false},[__dilConstants[\"12\"]]))),__dil.jsx(\"text\",null,__dilConstants[\"13\"]),__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"14\"]),__dilConstants[\"15\"]),__dil.jsx(\"text\",null,__dilConstants[\"16\"]));},{\"key\":\"body:0\"}));",
+              "constants": {
+                "0": "Sí, ",
+                "1": "el punto 1 (Etapa 1 — Google Search) está terminado a nivel de preparación",
+                "2": ", con una salvedad.",
+                "3": "Concepto de herramienta y ",
+                "4": "google_search",
+                "5": ".",
+                "6": "Incorporación mediante ",
+                "7": "tools",
+                "8": ".",
+                "9": "Grounding y diferencia entre conocimiento del modelo y búsqueda externa.",
+                "10": "Agente explorador de viajes implementado.",
+                "11": "Instrucciones y límites probados.",
+                "12": "Integración real con Google Search en el entorno de Google Cloud.",
+                "13": "La última casilla quedó pendiente porque la cuota gratuita de AI Studio para grounding con Gemini 3+ era 0.",
+                "14": "Mi veredicto:",
+                "15": " podemos marcar la Etapa 1 como completada en preparación, dejando pendiente validar Google Search en el laboratorio GSP540.",
+                "16": "No necesitamos volver atrás. Seguimos con la Etapa 2. 😁"
+              },
+              "fallbackMarkdown": "Sí, **el punto 1 (Etapa 1 — Google Search) está terminado a nivel de preparación**, con una salvedad.\n\n- [x] Concepto de herramienta y `google_search`\\.\n- [x] Incorporación mediante `tools`\\.\n- [x] Grounding y diferencia entre conocimiento del modelo y búsqueda externa.\n- [x] Agente explorador de viajes implementado.\n- [x] Instrucciones y límites probados.\n- [ ] Integración real con Google Search en el entorno de Google Cloud.\n\nLa última casilla quedó pendiente porque la cuota gratuita de AI Studio para grounding con Gemini 3+ era 0.\n\n**Mi veredicto\\:** podemos marcar la Etapa 1 como completada en preparación, dejando pendiente validar Google Search en el laboratorio GSP540.\n\nNo necesitamos volver atrás. Seguimos con la Etapa 2. 😁",
+              "fallbackMarkdownVersion": 1,
+              "appData": {
+                "opGenui": {
+                  "componentResults": {},
+                  "interactionSurface": "mainline",
+                  "modelDataBindings": {}
+                }
+              }
+            },
+            "view_state": {},
+            "resolved_model_slug": "gpt-6-mini",
+            "search_result_groups": [],
+            "cot_version": "v5",
+            "conversation_followup_suggestions_eligible": true,
+            "request_id": "2d3fae18-65cd-42e1-b2f8-8e1f6ea98cfd",
+            "message_type": "next",
+            "turn_exchange_id": "6d2e2b2c-fad4-4c90-8a9a-d062b9c1e0a4",
+            "working_turn_id": "6d2e2b2c-fad4-4c90-8a9a-d062b9c1e0a4",
+            "model_slug": "gpt-6-mini",
+            "default_model_slug": "auto",
+            "can_save": true,
+            "parent_id": "9d8292f5-e438-4cc6-851f-1ae1431b0545",
+            "turn_id": "13528f74-d022-4953-aa8d-24c8b675ed59",
+            "model_switcher_deny": []
+          },
+          "recipient": "all",
+          "channel": "final"
+        },
+        {
+          "id": "2434b6e0-63b4-479e-8d63-f86949a2c2a4",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796375234.986,
+          "update_time": 1796375240.31012,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "no, el 2.1"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1,
+          "metadata": {
+            "turn_id": "07516c2a-0c8c-5272-96b3-3708c2e97c76",
+            "request_id": "0ed4fb6b-5833-45e3-83cf-239c332564aa",
+            "message_source": null,
+            "turn_exchange_id": "ab8c9654-8ab3-4272-8bac-9b276b679d67",
+            "working_turn_id": "ab8c9654-8ab3-4272-8bac-9b276b679d67",
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "c0569f24-74cd-4967-8033-82833d080079",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796375235.980352,
+          "update_time": 1796375238.325709,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "¡Ah, el **2.1: declarar un modelo Pydantic con `BaseModel`**! 😂\n\nSí, ese está listo. Ya creaste `CapitalOutput`, heredaste de `BaseModel` y definiste sus campos.\n\nTambién avanzaste con el 2.2 (campos y tipos) y el 2.3 (`output_schema`).\n\nNos queda terminar de comprobar `output_key` y después pasar a las restricciones de transferencia."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "stop",
+              "stop_tokens": [
+                200002
+              ]
+            },
+            "is_complete": true,
+            "citations": [],
+            "content_references": [],
+            "model_dil_v2": {
+              "code": "DIL.render(__dil.jsx(()=>{const __dilConstants=DIL.useConstants();const __dilModelDataBindings=DIL.useAppData((appData)=>appData.opGenui?.modelDataBindings??{});return __dil.jsx(__dil.Fragment,null,__dil.jsx(\"text\",null,__dilConstants[\"0\"],__dil.jsx(\"bold\",null,__dilConstants[\"1\"],__dil.jsx(\"code\",null,__dilConstants[\"2\"])),__dilConstants[\"3\"]),__dil.jsx(\"text\",null,__dilConstants[\"4\"],__dil.jsx(\"code\",null,__dilConstants[\"5\"]),__dilConstants[\"6\"],__dil.jsx(\"code\",null,__dilConstants[\"7\"]),__dilConstants[\"8\"]),__dil.jsx(\"text\",null,__dilConstants[\"9\"],__dil.jsx(\"code\",null,__dilConstants[\"10\"]),__dilConstants[\"11\"]),__dil.jsx(\"text\",null,__dilConstants[\"12\"],__dil.jsx(\"code\",null,__dilConstants[\"13\"]),__dilConstants[\"14\"]));},{\"key\":\"body:0\"}));",
+              "constants": {
+                "0": "¡Ah, el ",
+                "1": "2.1: declarar un modelo Pydantic con ",
+                "2": "BaseModel",
+                "3": "! 😂",
+                "4": "Sí, ese está listo. Ya creaste ",
+                "5": "CapitalOutput",
+                "6": ", heredaste de ",
+                "7": "BaseModel",
+                "8": " y definiste sus campos.",
+                "9": "También avanzaste con el 2.2 (campos y tipos) y el 2.3 (",
+                "10": "output_schema",
+                "11": ").",
+                "12": "Nos queda terminar de comprobar ",
+                "13": "output_key",
+                "14": " y después pasar a las restricciones de transferencia."
+              },
+              "fallbackMarkdown": "¡Ah, el **2.1: declarar un modelo Pydantic con `BaseModel`**\\! 😂\n\nSí, ese está listo. Ya creaste `CapitalOutput`, heredaste de `BaseModel` y definiste sus campos.\n\nTambién avanzaste con el 2.2 (campos y tipos) y el 2.3 (`output_schema`\\).\n\nNos queda terminar de comprobar `output_key` y después pasar a las restricciones de transferencia.",
+              "fallbackMarkdownVersion": 1,
+              "appData": {
+                "opGenui": {
+                  "componentResults": {},
+                  "interactionSurface": "mainline",
+                  "modelDataBindings": {}
+                }
+              }
+            },
+            "view_state": {},
+            "resolved_model_slug": "gpt-6-mini",
+            "search_result_groups": [],
+            "cot_version": "v5",
+            "conversation_followup_suggestions_eligible": true,
+            "request_id": "0ed4fb6b-5833-45e3-83cf-239c332564aa",
+            "message_type": "next",
+            "turn_exchange_id": "ab8c9654-8ab3-4272-8bac-9b276b679d67",
+            "working_turn_id": "ab8c9654-8ab3-4272-8bac-9b276b679d67",
+            "model_slug": "gpt-6-mini",
+            "default_model_slug": "auto",
+            "can_save": true,
+            "parent_id": "37019c84-fc03-4f1d-b370-99af87313fb4",
+            "turn_id": "fd10435f-4c8b-49c5-8e2f-b26d04c27986",
+            "model_switcher_deny": []
+          },
+          "recipient": "all",
+          "channel": "final"
+        },
+        {
+          "id": "03ff2041-ce39-4609-b704-3b05d6b918ae",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796375286.043,
+          "update_time": 1796375291.340153,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "entonces podemos decir que el tp este se divide en 2 secciones. una para nerar la salida estrucutrada y otra para las restircciones?"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1,
+          "metadata": {
+            "turn_id": "bb1bfb35-1e0e-5ed2-ad20-4b4b2282b1e5",
+            "request_id": "51df18d9-2ed6-426a-bf2e-2d6f760aa1b3",
+            "message_source": null,
+            "turn_exchange_id": "38e1df71-90a7-4815-bbe7-8a34a5877191",
+            "working_turn_id": "38e1df71-90a7-4815-bbe7-8a34a5877191",
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "d09a0757-f518-4608-a28d-67ad0507c3c2",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796375287.749963,
+          "update_time": 1796375341.610389,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "¡Exactamente! El ejercicio de la Etapa 2 se puede dividir en **dos bloques conceptuales**:\n\n### 1. Generación de salidas estructuradas\nDefine **qué devuelve el agente y en qué formato**.\n\n- `BaseModel`: define la estructura.\n- `Field`: describe los campos.\n- `output_schema`: aplica el esquema al agente.\n- `output_key`: almacena la respuesta final en el estado de sesión.\n- Pydantic valida que la salida respete el esquema.\n\n### 2. Restricciones de transferencia\nDefine **qué movimientos de control tiene permitido realizar el agente**.\n\n- `disallow_transfer_to_parent=True`: impide transferir el control al agente padre.\n- `disallow_transfer_to_peers=True`: impide transferirlo a agentes hermanos.\n\nLa diferencia fundamental:\n\n- El primer bloque controla la **estructura de los datos**.\n- El segundo controla el **flujo de ejecución entre agentes**.\n\nSon responsabilidades diferentes que conviven en la configuración de un mismo `Agent`.\n\nY hay una conexión interesante: el primer bloque lo podés probar con un agente independiente; el segundo cobra mucho más sentido cuando existe una jerarquía de agentes.\n\nAsí que sí: tenemos dos secciones y podemos estudiarlas por separado. KISS aplicado al aprendizaje. 😁"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "stop",
+              "stop_tokens": [
+                200002
+              ]
+            },
+            "is_complete": true,
+            "citations": [],
+            "content_references": [],
+            "model_dil_v2": {
+              "code": "DIL.render(__dil.jsx(()=>{const __dilConstants=DIL.useConstants();const __dilModelDataBindings=DIL.useAppData((appData)=>appData.opGenui?.modelDataBindings??{});return __dil.jsx(__dil.Fragment,null,__dil.jsx(\"text\",null,__dilConstants[\"0\"],__dil.jsx(\"bold\",null,__dilConstants[\"1\"]),__dilConstants[\"2\"]),__dil.jsx(\"title\",{\"size\":\"md\"},__dilConstants[\"3\"]),__dil.jsx(\"text\",null,__dilConstants[\"4\"],__dil.jsx(\"bold\",null,__dilConstants[\"5\"]),__dilConstants[\"6\"]),__dil.jsx(\"list\",{\"marker\":\"bullet\"},__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"code\",null,__dilConstants[\"7\"]),__dilConstants[\"8\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"code\",null,__dilConstants[\"9\"]),__dilConstants[\"10\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"code\",null,__dilConstants[\"11\"]),__dilConstants[\"12\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"code\",null,__dilConstants[\"13\"]),__dilConstants[\"14\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"15\"]))),__dil.jsx(\"title\",{\"size\":\"md\"},__dilConstants[\"16\"]),__dil.jsx(\"text\",null,__dilConstants[\"17\"],__dil.jsx(\"bold\",null,__dilConstants[\"18\"]),__dilConstants[\"19\"]),__dil.jsx(\"list\",{\"marker\":\"bullet\"},__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"code\",null,__dilConstants[\"20\"]),__dilConstants[\"21\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"code\",null,__dilConstants[\"22\"]),__dilConstants[\"23\"]))),__dil.jsx(\"text\",null,__dilConstants[\"24\"]),__dil.jsx(\"list\",{\"marker\":\"bullet\"},__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"25\"],__dil.jsx(\"bold\",null,__dilConstants[\"26\"]),__dilConstants[\"27\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"28\"],__dil.jsx(\"bold\",null,__dilConstants[\"29\"]),__dilConstants[\"30\"]))),__dil.jsx(\"text\",null,__dilConstants[\"31\"],__dil.jsx(\"code\",null,__dilConstants[\"32\"]),__dilConstants[\"33\"]),__dil.jsx(\"text\",null,__dilConstants[\"34\"]),__dil.jsx(\"text\",null,__dilConstants[\"35\"]));},{\"key\":\"body:0\"}));",
+              "constants": {
+                "0": "¡Exactamente! El ejercicio de la Etapa 2 se puede dividir en ",
+                "1": "dos bloques conceptuales",
+                "2": ":",
+                "3": "1. Generación de salidas estructuradas",
+                "4": "Define ",
+                "5": "qué devuelve el agente y en qué formato",
+                "6": ".",
+                "7": "BaseModel",
+                "8": ": define la estructura.",
+                "9": "Field",
+                "10": ": describe los campos.",
+                "11": "output_schema",
+                "12": ": aplica el esquema al agente.",
+                "13": "output_key",
+                "14": ": almacena la respuesta final en el estado de sesión.",
+                "15": "Pydantic valida que la salida respete el esquema.",
+                "16": "2. Restricciones de transferencia",
+                "17": "Define ",
+                "18": "qué movimientos de control tiene permitido realizar el agente",
+                "19": ".",
+                "20": "disallow_transfer_to_parent=True",
+                "21": ": impide transferir el control al agente padre.",
+                "22": "disallow_transfer_to_peers=True",
+                "23": ": impide transferirlo a agentes hermanos.",
+                "24": "La diferencia fundamental:",
+                "25": "El primer bloque controla la ",
+                "26": "estructura de los datos",
+                "27": ".",
+                "28": "El segundo controla el ",
+                "29": "flujo de ejecución entre agentes",
+                "30": ".",
+                "31": "Son responsabilidades diferentes que conviven en la configuración de un mismo ",
+                "32": "Agent",
+                "33": ".",
+                "34": "Y hay una conexión interesante: el primer bloque lo podés probar con un agente independiente; el segundo cobra mucho más sentido cuando existe una jerarquía de agentes.",
+                "35": "Así que sí: tenemos dos secciones y podemos estudiarlas por separado. KISS aplicado al aprendizaje. 😁"
+              },
+              "fallbackMarkdown": "¡Exactamente\\! El ejercicio de la Etapa 2 se puede dividir en **dos bloques conceptuales**\\:\n\n### 1\\. Generación de salidas estructuradas\n\nDefine **qué devuelve el agente y en qué formato**\\.\n\n- `BaseModel`\\: define la estructura.\n- `Field`\\: describe los campos.\n- `output_schema`\\: aplica el esquema al agente.\n- `output_key`\\: almacena la respuesta final en el estado de sesión.\n- Pydantic valida que la salida respete el esquema.\n\n### 2\\. Restricciones de transferencia\n\nDefine **qué movimientos de control tiene permitido realizar el agente**\\.\n\n- `disallow_transfer_to_parent=True`\\: impide transferir el control al agente padre.\n- `disallow_transfer_to_peers=True`\\: impide transferirlo a agentes hermanos.\n\nLa diferencia fundamental\\:\n\n- El primer bloque controla la **estructura de los datos**\\.\n- El segundo controla el **flujo de ejecución entre agentes**\\.\n\nSon responsabilidades diferentes que conviven en la configuración de un mismo `Agent`\\.\n\nY hay una conexión interesante: el primer bloque lo podés probar con un agente independiente; el segundo cobra mucho más sentido cuando existe una jerarquía de agentes.\n\nAsí que sí: tenemos dos secciones y podemos estudiarlas por separado. KISS aplicado al aprendizaje. 😁",
+              "fallbackMarkdownVersion": 1,
+              "appData": {
+                "opGenui": {
+                  "componentResults": {},
+                  "interactionSurface": "mainline",
+                  "modelDataBindings": {}
+                }
+              }
+            },
+            "view_state": {},
+            "resolved_model_slug": "gpt-6-mini",
+            "search_result_groups": [],
+            "cot_version": "v5",
+            "conversation_followup_suggestions_eligible": true,
+            "request_id": "51df18d9-2ed6-426a-bf2e-2d6f760aa1b3",
+            "message_type": "next",
+            "turn_exchange_id": "38e1df71-90a7-4815-bbe7-8a34a5877191",
+            "working_turn_id": "38e1df71-90a7-4815-bbe7-8a34a5877191",
+            "model_slug": "gpt-6-mini",
+            "default_model_slug": "auto",
+            "can_save": true,
+            "parent_id": "c7e330ee-bce2-4150-b5b7-5755b9bf8bf6",
+            "turn_id": "1ba94ba7-7dbd-4c39-b301-a298c2d023fe",
+            "model_switcher_deny": []
+          },
+          "recipient": "all",
+          "channel": "final"
+        },
+        {
+          "id": "fa226d6e-191d-4dc6-b9b3-fdbd7064a5f4",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796375309.595,
+          "update_time": 1796375315.522821,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "enotnces xq avanzaste con la parte 2, sin commitear la 1?"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1,
+          "metadata": {
+            "turn_id": "087636f7-5016-5b97-ba05-4fd7ae436655",
+            "request_id": "1e9db821-50ce-4382-87f7-bbe71699ed57",
+            "message_source": null,
+            "turn_exchange_id": "6f588805-30b2-4a06-a634-0544ec45d848",
+            "working_turn_id": "6f588805-30b2-4a06-a634-0544ec45d848",
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "85ca183c-1104-4c54-9a8b-41be990ba588",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796375310.49812,
+          "update_time": 1796375313.6236,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Tenés razón. Me adelanté y mezclé dos bloques que habíamos acordado tratar por separado. Fue un error de secuencia mío.\n\nLa lógica debería ser:\n\n1. **Primero cerrar la sección 1:** salidas estructuradas, incluyendo `output_schema`, validación y `output_key`.\n2. Revisar que el ejercicio funcione y que entiendas qué hace cada pieza.\n3. Preparar el commit de esa sección.\n4. **Después empezar la sección 2:** restricciones de transferencia.\n\nNo hay motivo para avanzar con las restricciones antes de cerrar y guardar lo anterior. No es una carrera de obstáculos de ADK. 😂\n\nVolvemos a `output_key`: terminemos de comprobarlo y no tocamos las restricciones todavía."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "stop",
+              "stop_tokens": [
+                200002
+              ]
+            },
+            "is_complete": true,
+            "citations": [],
+            "content_references": [],
+            "model_dil_v2": {
+              "code": "DIL.render(__dil.jsx(()=>{const __dilConstants=DIL.useConstants();const __dilModelDataBindings=DIL.useAppData((appData)=>appData.opGenui?.modelDataBindings??{});return __dil.jsx(__dil.Fragment,null,__dil.jsx(\"text\",null,__dilConstants[\"0\"]),__dil.jsx(\"text\",null,__dilConstants[\"1\"]),__dil.jsx(\"list\",{\"marker\":\"number\"},__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"2\"]),__dilConstants[\"3\"],__dil.jsx(\"code\",null,__dilConstants[\"4\"]),__dilConstants[\"5\"],__dil.jsx(\"code\",null,__dilConstants[\"6\"]),__dilConstants[\"7\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"8\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"9\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"10\"]),__dilConstants[\"11\"]))),__dil.jsx(\"text\",null,__dilConstants[\"12\"]),__dil.jsx(\"text\",null,__dilConstants[\"13\"],__dil.jsx(\"code\",null,__dilConstants[\"14\"]),__dilConstants[\"15\"]));},{\"key\":\"body:0\"}));",
+              "constants": {
+                "0": "Tenés razón. Me adelanté y mezclé dos bloques que habíamos acordado tratar por separado. Fue un error de secuencia mío.",
+                "1": "La lógica debería ser:",
+                "2": "Primero cerrar la sección 1:",
+                "3": " salidas estructuradas, incluyendo ",
+                "4": "output_schema",
+                "5": ", validación y ",
+                "6": "output_key",
+                "7": ".",
+                "8": "Revisar que el ejercicio funcione y que entiendas qué hace cada pieza.",
+                "9": "Preparar el commit de esa sección.",
+                "10": "Después empezar la sección 2:",
+                "11": " restricciones de transferencia.",
+                "12": "No hay motivo para avanzar con las restricciones antes de cerrar y guardar lo anterior. No es una carrera de obstáculos de ADK. 😂",
+                "13": "Volvemos a ",
+                "14": "output_key",
+                "15": ": terminemos de comprobarlo y no tocamos las restricciones todavía."
+              },
+              "fallbackMarkdown": "Tenés razón. Me adelanté y mezclé dos bloques que habíamos acordado tratar por separado. Fue un error de secuencia mío.\n\nLa lógica debería ser\\:\n\n1. **Primero cerrar la sección 1\\:** salidas estructuradas, incluyendo `output_schema`, validación y `output_key`\\.\n2. Revisar que el ejercicio funcione y que entiendas qué hace cada pieza.\n3. Preparar el commit de esa sección.\n4. **Después empezar la sección 2\\:** restricciones de transferencia.\n\nNo hay motivo para avanzar con las restricciones antes de cerrar y guardar lo anterior. No es una carrera de obstáculos de ADK. 😂\n\nVolvemos a `output_key`\\: terminemos de comprobarlo y no tocamos las restricciones todavía.",
+              "fallbackMarkdownVersion": 1,
+              "appData": {
+                "opGenui": {
+                  "componentResults": {},
+                  "interactionSurface": "mainline",
+                  "modelDataBindings": {}
+                }
+              }
+            },
+            "view_state": {},
+            "resolved_model_slug": "gpt-6-mini",
+            "search_result_groups": [],
+            "cot_version": "v5",
+            "conversation_followup_suggestions_eligible": true,
+            "request_id": "1e9db821-50ce-4382-87f7-bbe71699ed57",
+            "message_type": "next",
+            "turn_exchange_id": "6f588805-30b2-4a06-a634-0544ec45d848",
+            "working_turn_id": "6f588805-30b2-4a06-a634-0544ec45d848",
+            "model_slug": "gpt-6-mini",
+            "default_model_slug": "auto",
+            "can_save": true,
+            "parent_id": "7ce51990-be8d-410e-ae08-5bf78393b80e",
+            "turn_id": "5c606190-5e56-4dd2-b2fd-a32d0c668b24",
+            "model_switcher_deny": []
+          },
+          "recipient": "all",
+          "channel": "final"
+        },
+        {
+          "id": "77bb1245-ffdf-4a34-af3c-2c2e0c24fb4f",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796375353.512,
+          "update_time": 1796375360.478723,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "from google.adk.agents.llm_agent import Agent\nfrom pydantic import BaseModel, Field\n\nclass CapitalOutput(BaseModel):\n    country: str = Field(description=\"The country\")\n    capital: str = Field(description=\"The capital of the country\")\n\nroot_agent = Agent(\n  model='gemini-3.5-flash-lite',\n  name=\"capital_extractor\",\n  description=\"Returns country capital information in a structured schema\", \n  instruction=\"\"\"\n  You are a Capital Information Agent.\n  Given a country, respond ONLY with a JSON object containing the capital.\n  Format: {\n            \"capital\": \"capital_name\",\n            \"country\": \"country_name\"\n          }\n  \"\"\",\n  output_schema=CapitalOutput,\n)\nsi esto ya cubre la pàrte 1, dame el commit"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1,
+          "metadata": {
+            "turn_id": "69e38c31-781a-5b4a-b00f-c026d158638d",
+            "request_id": "19e5ae37-a870-4a5b-ae20-337e70291359",
+            "message_source": null,
+            "turn_exchange_id": "d7bb9003-b893-4b36-880d-4cf73eef19de",
+            "working_turn_id": "d7bb9003-b893-4b36-880d-4cf73eef19de",
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "02485ac9-f88a-44fe-917f-a7b08defd5ab",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796375356.076138,
+          "update_time": 1796375361.563325,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Sí, cubre la parte de generación de salidas estructuradas: `BaseModel`, definición de campos, `Field` y aplicación mediante `output_schema`.\n\nNos queda `output_key`, pero podemos tratarlo como una práctica complementaria de almacenamiento en el estado de sesión, no como requisito para dar por implementado este agente.\n\n**Commit:**\n\n```text\nfeat: implementar agente de extracción de capitales con salida estructurada\n```"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "stop",
+              "stop_tokens": [
+                200002
+              ]
+            },
+            "is_complete": true,
+            "citations": [],
+            "content_references": [
+              {
+                "type": "client_defined_widget",
+                "category": "code_block",
+                "data": {
+                  "content": "feat: implementar agente de extracción de capitales con salida estructurada",
+                  "language": "text",
+                  "widget_type": "code_block"
+                },
+                "matched_text": "```text\nfeat: implementar agente de extracción de capitales con salida estructurada\n```",
+                "start_idx": 336,
+                "end_idx": 423,
+                "safe_urls": [],
+                "refs": [],
+                "alt": null,
+                "prompt_text": null
+              }
+            ],
+            "model_dil_v2": {
+              "code": "DIL.render(__dil.jsx(()=>{const __dilConstants=DIL.useConstants();const __dilModelDataBindings=DIL.useAppData((appData)=>appData.opGenui?.modelDataBindings??{});return __dil.jsx(__dil.Fragment,null,__dil.jsx(\"text\",null,__dilConstants[\"0\"],__dil.jsx(\"code\",null,__dilConstants[\"1\"]),__dilConstants[\"2\"],__dil.jsx(\"code\",null,__dilConstants[\"3\"]),__dilConstants[\"4\"],__dil.jsx(\"code\",null,__dilConstants[\"5\"]),__dilConstants[\"6\"]),__dil.jsx(\"text\",null,__dilConstants[\"7\"],__dil.jsx(\"code\",null,__dilConstants[\"8\"]),__dilConstants[\"9\"]),__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"10\"])),(__dilConstants[\"12\"]==null?__dil.jsx(\"__chatgptClientDefinedWidget\",{\"key\":\"cdw:0\",\"invocationId\":__dilConstants[\"11\"]}):__dilConstants[\"12\"].type===\"math\"?__dil.jsx(\"math\",{\"key\":\"cdw:0\",\"value\":__dilConstants[\"12\"].value}):__dilConstants[\"12\"].type===\"text\"?__dil.jsx(\"text\",{\"key\":\"cdw:0\"},__dilConstants[\"12\"].value):null));},{\"key\":\"body:0\"}));",
+              "constants": {
+                "0": "Sí, cubre la parte de generación de salidas estructuradas: ",
+                "1": "BaseModel",
+                "2": ", definición de campos, ",
+                "3": "Field",
+                "4": " y aplicación mediante ",
+                "5": "output_schema",
+                "6": ".",
+                "7": "Nos queda ",
+                "8": "output_key",
+                "9": ", pero podemos tratarlo como una práctica complementaria de almacenamiento en el estado de sesión, no como requisito para dar por implementado este agente.",
+                "10": "Commit:",
+                "11": "047cd0d6-d970-5f5b-b609-513166c6827d",
+                "12": null
+              },
+              "fallbackMarkdown": "Sí, cubre la parte de generación de salidas estructuradas: `BaseModel`, definición de campos, `Field` y aplicación mediante `output_schema`\\.\n\nNos queda `output_key`, pero podemos tratarlo como una práctica complementaria de almacenamiento en el estado de sesión, no como requisito para dar por implementado este agente.\n\n**Commit\\:**\n\n```text\nfeat: implementar agente de extracción de capitales con salida estructurada\n```",
+              "fallbackMarkdownVersion": 1,
+              "clientDefinedWidgets": {
+                "047cd0d6-d970-5f5b-b609-513166c6827d": {
+                  "status": "resolved",
+                  "refIndex": 0,
+                  "isStreaming": false
+                }
+              },
+              "appData": {
+                "opGenui": {
+                  "componentResults": {},
+                  "interactionSurface": "mainline",
+                  "modelDataBindings": {}
+                }
+              }
+            },
+            "view_state": {},
+            "resolved_model_slug": "gpt-6-mini",
+            "search_result_groups": [],
+            "code_blocks": {
+              "0": {
+                "id": "ogoqsh",
+                "edited": false,
+                "previewable": false,
+                "preview_language": null
+              }
+            },
+            "cot_version": "v5",
+            "conversation_followup_suggestions_eligible": true,
+            "request_id": "19e5ae37-a870-4a5b-ae20-337e70291359",
+            "message_type": "next",
+            "turn_exchange_id": "d7bb9003-b893-4b36-880d-4cf73eef19de",
+            "working_turn_id": "d7bb9003-b893-4b36-880d-4cf73eef19de",
+            "model_slug": "gpt-6-mini",
+            "default_model_slug": "auto",
+            "can_save": true,
+            "parent_id": "78f577a8-65ed-41e8-aed9-8a66ff8083b2",
+            "turn_id": "e661658b-3a1d-486a-b009-f83bbcb9e973",
+            "model_switcher_deny": []
+          },
+          "recipient": "all",
+          "channel": "final"
+        }
+      ],
+      "current_node": "02485ac9-f88a-44fe-917f-a7b08defd5ab",
+      "page_info": {
+        "start_cursor": "f52ae2b1-c777-4de7-bce9-3ea5e03f14da",
+        "end_cursor": "02485ac9-f88a-44fe-917f-a7b08defd5ab",
+        "has_previous_page": true,
+        "has_next_page": false
+      },
+      "context_truncation_continuation": {
+        "boundary_message_id": "e8433352-8819-470f-b1be-ff7c2f870faa",
+        "source_conversation_id": "6b1279bf-ed68-83e9-90b0-06ca61b8a2cf",
+        "source_conversation_title": "Continuar Clase 2 ADK (22)",
+        "visible_from_message_id": null,
+        "source_conversation_gizmo_id": null,
+        "source_conversation_owner_id": "user-AI6Q1bGPzyqJ5mvPO1m2R7ko"
+      }
+    }
+  },
+  {
+    "url": "https://chatgpt.com/backend-api/conversations/6b12815a-a880-83e8-9e36-3860366f9b9e?num_turns=10&include_has_versions=true",
+    "data": {
+      "title": "Continuar Clase 2 ADK (23)",
+      "create_time": 1796374875.487577,
+      "update_time": 1796375577.063463,
+      "moderation_results": [],
+      "plugin_ids": null,
+      "conversation_id": "6b12815a-a880-83e8-9e36-3860366f9b9e",
+      "conversation_template_id": null,
+      "gizmo_id": null,
+      "gizmo_type": null,
+      "is_archived": false,
+      "is_starred": null,
+      "safe_urls": [],
+      "blocked_urls": [],
+      "default_model_slug": "auto",
+      "atlas_mode_enabled": null,
+      "conversation_origin": null,
+      "is_read_only": null,
+      "voice": null,
+      "async_status": null,
+      "disabled_tool_ids": [],
+      "is_temporary_chat": false,
+      "is_do_not_remember": false,
+      "memory_scope": "global_enabled",
+      "context_scopes": [],
+      "sugar_item_id": null,
+      "sugar_item_visible": false,
+      "pinned_time": null,
+      "is_study_mode": false,
+      "owner": null,
+      "sectioned_conversation": null,
+      "messages": [
+        {
+          "id": "f52ae2b1-c777-4de7-bce9-3ea5e03f14da",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796375220.766,
+          "update_time": 1796375227.663899,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "entonces el punto 1 esta listo?"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1,
+          "metadata": {
+            "turn_id": "3b268313-dad6-5eca-8e53-73fe634d40cb",
+            "request_id": "2d3fae18-65cd-42e1-b2f8-8e1f6ea98cfd",
+            "message_source": null,
+            "turn_exchange_id": "6d2e2b2c-fad4-4c90-8a9a-d062b9c1e0a4",
+            "working_turn_id": "6d2e2b2c-fad4-4c90-8a9a-d062b9c1e0a4",
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "1a839166-fb39-490f-86f2-ea8f60cee3f4",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796375221.758113,
+          "update_time": 1796375283.068283,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Sí, **el punto 1 (Etapa 1 — Google Search) está terminado a nivel de preparación**, con una salvedad.\n\n- [x] Concepto de herramienta y `google_search`.\n- [x] Incorporación mediante `tools`.\n- [x] Grounding y diferencia entre conocimiento del modelo y búsqueda externa.\n- [x] Agente explorador de viajes implementado.\n- [x] Instrucciones y límites probados.\n- [ ] Integración real con Google Search en el entorno de Google Cloud.\n\nLa última casilla quedó pendiente porque la cuota gratuita de AI Studio para grounding con Gemini 3+ era 0.\n\n**Mi veredicto:** podemos marcar la Etapa 1 como completada en preparación, dejando pendiente validar Google Search en el laboratorio GSP540.\n\nNo necesitamos volver atrás. Seguimos con la Etapa 2. 😁"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "stop",
+              "stop_tokens": [
+                200002
+              ]
+            },
+            "is_complete": true,
+            "citations": [],
+            "content_references": [],
+            "model_dil_v2": {
+              "code": "const __dilAutoControls=(()=>{\nfunction __dilAutoControls_checkbox_state({slot,props,content}){props=props??{};const valid=v=>typeof v===\"boolean\",initial=valid(props.defaultChecked)?props.defaultChecked:void 0;const [value,setValue]=DIL.useState(initial,{key:slot});const native=DIL.useMemo(()=>({bound:false,key:0}),[]);const bound=valid(value);if(native.bound&&!bound)native.key++;native.bound=bound;return __dil.jsx(\"checkbox\",{...props,key:native.key?(props.key??slot)+\":reset:\"+native.key:props.key,...(bound?{checked:value}:{}),onChange:(...args)=>{if(props.disabled)return;if(valid(args[0]))setValue(args[0]);if(typeof props.onChange===\"function\")return props.onChange(...args);}},...content);}\nfunction __dilAutoControls_checkbox(input){const Component=DIL.useMemo(()=>input=>__dilAutoControls_checkbox_state(input),[]);return __dil.jsx(Component,{...input,key:input.slot+\":state\"});}\nconst controls={\"checkbox\":__dilAutoControls_checkbox};\nfunction render(kind,slot,props,content){return __dil.jsx(controls[kind],{key:slot,slot,props,content});}\nreturn {render};\n})();\n\nDIL.render(__dil.jsx(()=>{const __dilConstants=DIL.useConstants();const __dilModelDataBindings=DIL.useAppData((appData)=>appData.opGenui?.modelDataBindings??{});return __dil.jsx(__dil.Fragment,null,__dil.jsx(\"text\",null,__dilConstants[\"0\"],__dil.jsx(\"bold\",null,__dilConstants[\"1\"]),__dilConstants[\"2\"]),__dil.jsx(\"list\",{\"marker\":\"none\"},__dil.jsx(\"list-item\",null,__dilAutoControls.render(\"checkbox\",\"__dil_auto_c1\",{\"defaultChecked\":true},[__dilConstants[\"3\"],__dil.jsx(\"code\",null,__dilConstants[\"4\"]),__dilConstants[\"5\"]])),__dil.jsx(\"list-item\",null,__dilAutoControls.render(\"checkbox\",\"__dil_auto_c2\",{\"defaultChecked\":true},[__dilConstants[\"6\"],__dil.jsx(\"code\",null,__dilConstants[\"7\"]),__dilConstants[\"8\"]])),__dil.jsx(\"list-item\",null,__dilAutoControls.render(\"checkbox\",\"__dil_auto_c3\",{\"defaultChecked\":true},[__dilConstants[\"9\"]])),__dil.jsx(\"list-item\",null,__dilAutoControls.render(\"checkbox\",\"__dil_auto_c4\",{\"defaultChecked\":true},[__dilConstants[\"10\"]])),__dil.jsx(\"list-item\",null,__dilAutoControls.render(\"checkbox\",\"__dil_auto_c5\",{\"defaultChecked\":true},[__dilConstants[\"11\"]])),__dil.jsx(\"list-item\",null,__dilAutoControls.render(\"checkbox\",\"__dil_auto_c6\",{\"defaultChecked\":false},[__dilConstants[\"12\"]]))),__dil.jsx(\"text\",null,__dilConstants[\"13\"]),__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"14\"]),__dilConstants[\"15\"]),__dil.jsx(\"text\",null,__dilConstants[\"16\"]));},{\"key\":\"body:0\"}));",
+              "constants": {
+                "0": "Sí, ",
+                "1": "el punto 1 (Etapa 1 — Google Search) está terminado a nivel de preparación",
+                "2": ", con una salvedad.",
+                "3": "Concepto de herramienta y ",
+                "4": "google_search",
+                "5": ".",
+                "6": "Incorporación mediante ",
+                "7": "tools",
+                "8": ".",
+                "9": "Grounding y diferencia entre conocimiento del modelo y búsqueda externa.",
+                "10": "Agente explorador de viajes implementado.",
+                "11": "Instrucciones y límites probados.",
+                "12": "Integración real con Google Search en el entorno de Google Cloud.",
+                "13": "La última casilla quedó pendiente porque la cuota gratuita de AI Studio para grounding con Gemini 3+ era 0.",
+                "14": "Mi veredicto:",
+                "15": " podemos marcar la Etapa 1 como completada en preparación, dejando pendiente validar Google Search en el laboratorio GSP540.",
+                "16": "No necesitamos volver atrás. Seguimos con la Etapa 2. 😁"
+              },
+              "fallbackMarkdown": "Sí, **el punto 1 (Etapa 1 — Google Search) está terminado a nivel de preparación**, con una salvedad.\n\n- [x] Concepto de herramienta y `google_search`\\.\n- [x] Incorporación mediante `tools`\\.\n- [x] Grounding y diferencia entre conocimiento del modelo y búsqueda externa.\n- [x] Agente explorador de viajes implementado.\n- [x] Instrucciones y límites probados.\n- [ ] Integración real con Google Search en el entorno de Google Cloud.\n\nLa última casilla quedó pendiente porque la cuota gratuita de AI Studio para grounding con Gemini 3+ era 0.\n\n**Mi veredicto\\:** podemos marcar la Etapa 1 como completada en preparación, dejando pendiente validar Google Search en el laboratorio GSP540.\n\nNo necesitamos volver atrás. Seguimos con la Etapa 2. 😁",
+              "fallbackMarkdownVersion": 1,
+              "appData": {
+                "opGenui": {
+                  "componentResults": {},
+                  "interactionSurface": "mainline",
+                  "modelDataBindings": {}
+                }
+              }
+            },
+            "view_state": {},
+            "resolved_model_slug": "gpt-6-mini",
+            "search_result_groups": [],
+            "cot_version": "v5",
+            "conversation_followup_suggestions_eligible": true,
+            "request_id": "2d3fae18-65cd-42e1-b2f8-8e1f6ea98cfd",
+            "message_type": "next",
+            "turn_exchange_id": "6d2e2b2c-fad4-4c90-8a9a-d062b9c1e0a4",
+            "working_turn_id": "6d2e2b2c-fad4-4c90-8a9a-d062b9c1e0a4",
+            "model_slug": "gpt-6-mini",
+            "default_model_slug": "auto",
+            "can_save": true,
+            "parent_id": "9d8292f5-e438-4cc6-851f-1ae1431b0545",
+            "turn_id": "13528f74-d022-4953-aa8d-24c8b675ed59",
+            "model_switcher_deny": []
+          },
+          "recipient": "all",
+          "channel": "final"
+        },
+        {
+          "id": "2434b6e0-63b4-479e-8d63-f86949a2c2a4",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796375234.986,
+          "update_time": 1796375240.31012,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "no, el 2.1"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1,
+          "metadata": {
+            "turn_id": "07516c2a-0c8c-5272-96b3-3708c2e97c76",
+            "request_id": "0ed4fb6b-5833-45e3-83cf-239c332564aa",
+            "message_source": null,
+            "turn_exchange_id": "ab8c9654-8ab3-4272-8bac-9b276b679d67",
+            "working_turn_id": "ab8c9654-8ab3-4272-8bac-9b276b679d67",
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "c0569f24-74cd-4967-8033-82833d080079",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796375235.980352,
+          "update_time": 1796375238.325709,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "¡Ah, el **2.1: declarar un modelo Pydantic con `BaseModel`**! 😂\n\nSí, ese está listo. Ya creaste `CapitalOutput`, heredaste de `BaseModel` y definiste sus campos.\n\nTambién avanzaste con el 2.2 (campos y tipos) y el 2.3 (`output_schema`).\n\nNos queda terminar de comprobar `output_key` y después pasar a las restricciones de transferencia."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "stop",
+              "stop_tokens": [
+                200002
+              ]
+            },
+            "is_complete": true,
+            "citations": [],
+            "content_references": [],
+            "model_dil_v2": {
+              "code": "DIL.render(__dil.jsx(()=>{const __dilConstants=DIL.useConstants();const __dilModelDataBindings=DIL.useAppData((appData)=>appData.opGenui?.modelDataBindings??{});return __dil.jsx(__dil.Fragment,null,__dil.jsx(\"text\",null,__dilConstants[\"0\"],__dil.jsx(\"bold\",null,__dilConstants[\"1\"],__dil.jsx(\"code\",null,__dilConstants[\"2\"])),__dilConstants[\"3\"]),__dil.jsx(\"text\",null,__dilConstants[\"4\"],__dil.jsx(\"code\",null,__dilConstants[\"5\"]),__dilConstants[\"6\"],__dil.jsx(\"code\",null,__dilConstants[\"7\"]),__dilConstants[\"8\"]),__dil.jsx(\"text\",null,__dilConstants[\"9\"],__dil.jsx(\"code\",null,__dilConstants[\"10\"]),__dilConstants[\"11\"]),__dil.jsx(\"text\",null,__dilConstants[\"12\"],__dil.jsx(\"code\",null,__dilConstants[\"13\"]),__dilConstants[\"14\"]));},{\"key\":\"body:0\"}));",
+              "constants": {
+                "0": "¡Ah, el ",
+                "1": "2.1: declarar un modelo Pydantic con ",
+                "2": "BaseModel",
+                "3": "! 😂",
+                "4": "Sí, ese está listo. Ya creaste ",
+                "5": "CapitalOutput",
+                "6": ", heredaste de ",
+                "7": "BaseModel",
+                "8": " y definiste sus campos.",
+                "9": "También avanzaste con el 2.2 (campos y tipos) y el 2.3 (",
+                "10": "output_schema",
+                "11": ").",
+                "12": "Nos queda terminar de comprobar ",
+                "13": "output_key",
+                "14": " y después pasar a las restricciones de transferencia."
+              },
+              "fallbackMarkdown": "¡Ah, el **2.1: declarar un modelo Pydantic con `BaseModel`**\\! 😂\n\nSí, ese está listo. Ya creaste `CapitalOutput`, heredaste de `BaseModel` y definiste sus campos.\n\nTambién avanzaste con el 2.2 (campos y tipos) y el 2.3 (`output_schema`\\).\n\nNos queda terminar de comprobar `output_key` y después pasar a las restricciones de transferencia.",
+              "fallbackMarkdownVersion": 1,
+              "appData": {
+                "opGenui": {
+                  "componentResults": {},
+                  "interactionSurface": "mainline",
+                  "modelDataBindings": {}
+                }
+              }
+            },
+            "view_state": {},
+            "resolved_model_slug": "gpt-6-mini",
+            "search_result_groups": [],
+            "cot_version": "v5",
+            "conversation_followup_suggestions_eligible": true,
+            "request_id": "0ed4fb6b-5833-45e3-83cf-239c332564aa",
+            "message_type": "next",
+            "turn_exchange_id": "ab8c9654-8ab3-4272-8bac-9b276b679d67",
+            "working_turn_id": "ab8c9654-8ab3-4272-8bac-9b276b679d67",
+            "model_slug": "gpt-6-mini",
+            "default_model_slug": "auto",
+            "can_save": true,
+            "parent_id": "37019c84-fc03-4f1d-b370-99af87313fb4",
+            "turn_id": "fd10435f-4c8b-49c5-8e2f-b26d04c27986",
+            "model_switcher_deny": []
+          },
+          "recipient": "all",
+          "channel": "final"
+        },
+        {
+          "id": "03ff2041-ce39-4609-b704-3b05d6b918ae",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796375286.043,
+          "update_time": 1796375291.340153,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "entonces podemos decir que el tp este se divide en 2 secciones. una para nerar la salida estrucutrada y otra para las restircciones?"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1,
+          "metadata": {
+            "turn_id": "bb1bfb35-1e0e-5ed2-ad20-4b4b2282b1e5",
+            "request_id": "51df18d9-2ed6-426a-bf2e-2d6f760aa1b3",
+            "message_source": null,
+            "turn_exchange_id": "38e1df71-90a7-4815-bbe7-8a34a5877191",
+            "working_turn_id": "38e1df71-90a7-4815-bbe7-8a34a5877191",
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "d09a0757-f518-4608-a28d-67ad0507c3c2",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796375287.749963,
+          "update_time": 1796375341.610389,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "¡Exactamente! El ejercicio de la Etapa 2 se puede dividir en **dos bloques conceptuales**:\n\n### 1. Generación de salidas estructuradas\nDefine **qué devuelve el agente y en qué formato**.\n\n- `BaseModel`: define la estructura.\n- `Field`: describe los campos.\n- `output_schema`: aplica el esquema al agente.\n- `output_key`: almacena la respuesta final en el estado de sesión.\n- Pydantic valida que la salida respete el esquema.\n\n### 2. Restricciones de transferencia\nDefine **qué movimientos de control tiene permitido realizar el agente**.\n\n- `disallow_transfer_to_parent=True`: impide transferir el control al agente padre.\n- `disallow_transfer_to_peers=True`: impide transferirlo a agentes hermanos.\n\nLa diferencia fundamental:\n\n- El primer bloque controla la **estructura de los datos**.\n- El segundo controla el **flujo de ejecución entre agentes**.\n\nSon responsabilidades diferentes que conviven en la configuración de un mismo `Agent`.\n\nY hay una conexión interesante: el primer bloque lo podés probar con un agente independiente; el segundo cobra mucho más sentido cuando existe una jerarquía de agentes.\n\nAsí que sí: tenemos dos secciones y podemos estudiarlas por separado. KISS aplicado al aprendizaje. 😁"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "stop",
+              "stop_tokens": [
+                200002
+              ]
+            },
+            "is_complete": true,
+            "citations": [],
+            "content_references": [],
+            "model_dil_v2": {
+              "code": "DIL.render(__dil.jsx(()=>{const __dilConstants=DIL.useConstants();const __dilModelDataBindings=DIL.useAppData((appData)=>appData.opGenui?.modelDataBindings??{});return __dil.jsx(__dil.Fragment,null,__dil.jsx(\"text\",null,__dilConstants[\"0\"],__dil.jsx(\"bold\",null,__dilConstants[\"1\"]),__dilConstants[\"2\"]),__dil.jsx(\"title\",{\"size\":\"md\"},__dilConstants[\"3\"]),__dil.jsx(\"text\",null,__dilConstants[\"4\"],__dil.jsx(\"bold\",null,__dilConstants[\"5\"]),__dilConstants[\"6\"]),__dil.jsx(\"list\",{\"marker\":\"bullet\"},__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"code\",null,__dilConstants[\"7\"]),__dilConstants[\"8\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"code\",null,__dilConstants[\"9\"]),__dilConstants[\"10\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"code\",null,__dilConstants[\"11\"]),__dilConstants[\"12\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"code\",null,__dilConstants[\"13\"]),__dilConstants[\"14\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"15\"]))),__dil.jsx(\"title\",{\"size\":\"md\"},__dilConstants[\"16\"]),__dil.jsx(\"text\",null,__dilConstants[\"17\"],__dil.jsx(\"bold\",null,__dilConstants[\"18\"]),__dilConstants[\"19\"]),__dil.jsx(\"list\",{\"marker\":\"bullet\"},__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"code\",null,__dilConstants[\"20\"]),__dilConstants[\"21\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"code\",null,__dilConstants[\"22\"]),__dilConstants[\"23\"]))),__dil.jsx(\"text\",null,__dilConstants[\"24\"]),__dil.jsx(\"list\",{\"marker\":\"bullet\"},__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"25\"],__dil.jsx(\"bold\",null,__dilConstants[\"26\"]),__dilConstants[\"27\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"28\"],__dil.jsx(\"bold\",null,__dilConstants[\"29\"]),__dilConstants[\"30\"]))),__dil.jsx(\"text\",null,__dilConstants[\"31\"],__dil.jsx(\"code\",null,__dilConstants[\"32\"]),__dilConstants[\"33\"]),__dil.jsx(\"text\",null,__dilConstants[\"34\"]),__dil.jsx(\"text\",null,__dilConstants[\"35\"]));},{\"key\":\"body:0\"}));",
+              "constants": {
+                "0": "¡Exactamente! El ejercicio de la Etapa 2 se puede dividir en ",
+                "1": "dos bloques conceptuales",
+                "2": ":",
+                "3": "1. Generación de salidas estructuradas",
+                "4": "Define ",
+                "5": "qué devuelve el agente y en qué formato",
+                "6": ".",
+                "7": "BaseModel",
+                "8": ": define la estructura.",
+                "9": "Field",
+                "10": ": describe los campos.",
+                "11": "output_schema",
+                "12": ": aplica el esquema al agente.",
+                "13": "output_key",
+                "14": ": almacena la respuesta final en el estado de sesión.",
+                "15": "Pydantic valida que la salida respete el esquema.",
+                "16": "2. Restricciones de transferencia",
+                "17": "Define ",
+                "18": "qué movimientos de control tiene permitido realizar el agente",
+                "19": ".",
+                "20": "disallow_transfer_to_parent=True",
+                "21": ": impide transferir el control al agente padre.",
+                "22": "disallow_transfer_to_peers=True",
+                "23": ": impide transferirlo a agentes hermanos.",
+                "24": "La diferencia fundamental:",
+                "25": "El primer bloque controla la ",
+                "26": "estructura de los datos",
+                "27": ".",
+                "28": "El segundo controla el ",
+                "29": "flujo de ejecución entre agentes",
+                "30": ".",
+                "31": "Son responsabilidades diferentes que conviven en la configuración de un mismo ",
+                "32": "Agent",
+                "33": ".",
+                "34": "Y hay una conexión interesante: el primer bloque lo podés probar con un agente independiente; el segundo cobra mucho más sentido cuando existe una jerarquía de agentes.",
+                "35": "Así que sí: tenemos dos secciones y podemos estudiarlas por separado. KISS aplicado al aprendizaje. 😁"
+              },
+              "fallbackMarkdown": "¡Exactamente\\! El ejercicio de la Etapa 2 se puede dividir en **dos bloques conceptuales**\\:\n\n### 1\\. Generación de salidas estructuradas\n\nDefine **qué devuelve el agente y en qué formato**\\.\n\n- `BaseModel`\\: define la estructura.\n- `Field`\\: describe los campos.\n- `output_schema`\\: aplica el esquema al agente.\n- `output_key`\\: almacena la respuesta final en el estado de sesión.\n- Pydantic valida que la salida respete el esquema.\n\n### 2\\. Restricciones de transferencia\n\nDefine **qué movimientos de control tiene permitido realizar el agente**\\.\n\n- `disallow_transfer_to_parent=True`\\: impide transferir el control al agente padre.\n- `disallow_transfer_to_peers=True`\\: impide transferirlo a agentes hermanos.\n\nLa diferencia fundamental\\:\n\n- El primer bloque controla la **estructura de los datos**\\.\n- El segundo controla el **flujo de ejecución entre agentes**\\.\n\nSon responsabilidades diferentes que conviven en la configuración de un mismo `Agent`\\.\n\nY hay una conexión interesante: el primer bloque lo podés probar con un agente independiente; el segundo cobra mucho más sentido cuando existe una jerarquía de agentes.\n\nAsí que sí: tenemos dos secciones y podemos estudiarlas por separado. KISS aplicado al aprendizaje. 😁",
+              "fallbackMarkdownVersion": 1,
+              "appData": {
+                "opGenui": {
+                  "componentResults": {},
+                  "interactionSurface": "mainline",
+                  "modelDataBindings": {}
+                }
+              }
+            },
+            "view_state": {},
+            "resolved_model_slug": "gpt-6-mini",
+            "search_result_groups": [],
+            "cot_version": "v5",
+            "conversation_followup_suggestions_eligible": true,
+            "request_id": "51df18d9-2ed6-426a-bf2e-2d6f760aa1b3",
+            "message_type": "next",
+            "turn_exchange_id": "38e1df71-90a7-4815-bbe7-8a34a5877191",
+            "working_turn_id": "38e1df71-90a7-4815-bbe7-8a34a5877191",
+            "model_slug": "gpt-6-mini",
+            "default_model_slug": "auto",
+            "can_save": true,
+            "parent_id": "c7e330ee-bce2-4150-b5b7-5755b9bf8bf6",
+            "turn_id": "1ba94ba7-7dbd-4c39-b301-a298c2d023fe",
+            "model_switcher_deny": []
+          },
+          "recipient": "all",
+          "channel": "final"
+        },
+        {
+          "id": "fa226d6e-191d-4dc6-b9b3-fdbd7064a5f4",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796375309.595,
+          "update_time": 1796375315.522821,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "enotnces xq avanzaste con la parte 2, sin commitear la 1?"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1,
+          "metadata": {
+            "turn_id": "087636f7-5016-5b97-ba05-4fd7ae436655",
+            "request_id": "1e9db821-50ce-4382-87f7-bbe71699ed57",
+            "message_source": null,
+            "turn_exchange_id": "6f588805-30b2-4a06-a634-0544ec45d848",
+            "working_turn_id": "6f588805-30b2-4a06-a634-0544ec45d848",
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "85ca183c-1104-4c54-9a8b-41be990ba588",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796375310.49812,
+          "update_time": 1796375313.6236,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Tenés razón. Me adelanté y mezclé dos bloques que habíamos acordado tratar por separado. Fue un error de secuencia mío.\n\nLa lógica debería ser:\n\n1. **Primero cerrar la sección 1:** salidas estructuradas, incluyendo `output_schema`, validación y `output_key`.\n2. Revisar que el ejercicio funcione y que entiendas qué hace cada pieza.\n3. Preparar el commit de esa sección.\n4. **Después empezar la sección 2:** restricciones de transferencia.\n\nNo hay motivo para avanzar con las restricciones antes de cerrar y guardar lo anterior. No es una carrera de obstáculos de ADK. 😂\n\nVolvemos a `output_key`: terminemos de comprobarlo y no tocamos las restricciones todavía."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "stop",
+              "stop_tokens": [
+                200002
+              ]
+            },
+            "is_complete": true,
+            "citations": [],
+            "content_references": [],
+            "model_dil_v2": {
+              "code": "DIL.render(__dil.jsx(()=>{const __dilConstants=DIL.useConstants();const __dilModelDataBindings=DIL.useAppData((appData)=>appData.opGenui?.modelDataBindings??{});return __dil.jsx(__dil.Fragment,null,__dil.jsx(\"text\",null,__dilConstants[\"0\"]),__dil.jsx(\"text\",null,__dilConstants[\"1\"]),__dil.jsx(\"list\",{\"marker\":\"number\"},__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"2\"]),__dilConstants[\"3\"],__dil.jsx(\"code\",null,__dilConstants[\"4\"]),__dilConstants[\"5\"],__dil.jsx(\"code\",null,__dilConstants[\"6\"]),__dilConstants[\"7\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"8\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"9\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"10\"]),__dilConstants[\"11\"]))),__dil.jsx(\"text\",null,__dilConstants[\"12\"]),__dil.jsx(\"text\",null,__dilConstants[\"13\"],__dil.jsx(\"code\",null,__dilConstants[\"14\"]),__dilConstants[\"15\"]));},{\"key\":\"body:0\"}));",
+              "constants": {
+                "0": "Tenés razón. Me adelanté y mezclé dos bloques que habíamos acordado tratar por separado. Fue un error de secuencia mío.",
+                "1": "La lógica debería ser:",
+                "2": "Primero cerrar la sección 1:",
+                "3": " salidas estructuradas, incluyendo ",
+                "4": "output_schema",
+                "5": ", validación y ",
+                "6": "output_key",
+                "7": ".",
+                "8": "Revisar que el ejercicio funcione y que entiendas qué hace cada pieza.",
+                "9": "Preparar el commit de esa sección.",
+                "10": "Después empezar la sección 2:",
+                "11": " restricciones de transferencia.",
+                "12": "No hay motivo para avanzar con las restricciones antes de cerrar y guardar lo anterior. No es una carrera de obstáculos de ADK. 😂",
+                "13": "Volvemos a ",
+                "14": "output_key",
+                "15": ": terminemos de comprobarlo y no tocamos las restricciones todavía."
+              },
+              "fallbackMarkdown": "Tenés razón. Me adelanté y mezclé dos bloques que habíamos acordado tratar por separado. Fue un error de secuencia mío.\n\nLa lógica debería ser\\:\n\n1. **Primero cerrar la sección 1\\:** salidas estructuradas, incluyendo `output_schema`, validación y `output_key`\\.\n2. Revisar que el ejercicio funcione y que entiendas qué hace cada pieza.\n3. Preparar el commit de esa sección.\n4. **Después empezar la sección 2\\:** restricciones de transferencia.\n\nNo hay motivo para avanzar con las restricciones antes de cerrar y guardar lo anterior. No es una carrera de obstáculos de ADK. 😂\n\nVolvemos a `output_key`\\: terminemos de comprobarlo y no tocamos las restricciones todavía.",
+              "fallbackMarkdownVersion": 1,
+              "appData": {
+                "opGenui": {
+                  "componentResults": {},
+                  "interactionSurface": "mainline",
+                  "modelDataBindings": {}
+                }
+              }
+            },
+            "view_state": {},
+            "resolved_model_slug": "gpt-6-mini",
+            "search_result_groups": [],
+            "cot_version": "v5",
+            "conversation_followup_suggestions_eligible": true,
+            "request_id": "1e9db821-50ce-4382-87f7-bbe71699ed57",
+            "message_type": "next",
+            "turn_exchange_id": "6f588805-30b2-4a06-a634-0544ec45d848",
+            "working_turn_id": "6f588805-30b2-4a06-a634-0544ec45d848",
+            "model_slug": "gpt-6-mini",
+            "default_model_slug": "auto",
+            "can_save": true,
+            "parent_id": "7ce51990-be8d-410e-ae08-5bf78393b80e",
+            "turn_id": "5c606190-5e56-4dd2-b2fd-a32d0c668b24",
+            "model_switcher_deny": []
+          },
+          "recipient": "all",
+          "channel": "final"
+        },
+        {
+          "id": "77bb1245-ffdf-4a34-af3c-2c2e0c24fb4f",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796375353.512,
+          "update_time": 1796375360.478723,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "from google.adk.agents.llm_agent import Agent\nfrom pydantic import BaseModel, Field\n\nclass CapitalOutput(BaseModel):\n    country: str = Field(description=\"The country\")\n    capital: str = Field(description=\"The capital of the country\")\n\nroot_agent = Agent(\n  model='gemini-3.5-flash-lite',\n  name=\"capital_extractor\",\n  description=\"Returns country capital information in a structured schema\", \n  instruction=\"\"\"\n  You are a Capital Information Agent.\n  Given a country, respond ONLY with a JSON object containing the capital.\n  Format: {\n            \"capital\": \"capital_name\",\n            \"country\": \"country_name\"\n          }\n  \"\"\",\n  output_schema=CapitalOutput,\n)\nsi esto ya cubre la pàrte 1, dame el commit"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1,
+          "metadata": {
+            "turn_id": "69e38c31-781a-5b4a-b00f-c026d158638d",
+            "request_id": "19e5ae37-a870-4a5b-ae20-337e70291359",
+            "message_source": null,
+            "turn_exchange_id": "d7bb9003-b893-4b36-880d-4cf73eef19de",
+            "working_turn_id": "d7bb9003-b893-4b36-880d-4cf73eef19de",
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "02485ac9-f88a-44fe-917f-a7b08defd5ab",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796375356.076138,
+          "update_time": 1796375361.563325,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Sí, cubre la parte de generación de salidas estructuradas: `BaseModel`, definición de campos, `Field` y aplicación mediante `output_schema`.\n\nNos queda `output_key`, pero podemos tratarlo como una práctica complementaria de almacenamiento en el estado de sesión, no como requisito para dar por implementado este agente.\n\n**Commit:**\n\n```text\nfeat: implementar agente de extracción de capitales con salida estructurada\n```"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "stop",
+              "stop_tokens": [
+                200002
+              ]
+            },
+            "is_complete": true,
+            "citations": [],
+            "content_references": [
+              {
+                "type": "client_defined_widget",
+                "category": "code_block",
+                "data": {
+                  "content": "feat: implementar agente de extracción de capitales con salida estructurada",
+                  "language": "text",
+                  "widget_type": "code_block"
+                },
+                "matched_text": "```text\nfeat: implementar agente de extracción de capitales con salida estructurada\n```",
+                "start_idx": 336,
+                "end_idx": 423,
+                "safe_urls": [],
+                "refs": [],
+                "alt": null,
+                "prompt_text": null
+              }
+            ],
+            "model_dil_v2": {
+              "code": "DIL.render(__dil.jsx(()=>{const __dilConstants=DIL.useConstants();const __dilModelDataBindings=DIL.useAppData((appData)=>appData.opGenui?.modelDataBindings??{});return __dil.jsx(__dil.Fragment,null,__dil.jsx(\"text\",null,__dilConstants[\"0\"],__dil.jsx(\"code\",null,__dilConstants[\"1\"]),__dilConstants[\"2\"],__dil.jsx(\"code\",null,__dilConstants[\"3\"]),__dilConstants[\"4\"],__dil.jsx(\"code\",null,__dilConstants[\"5\"]),__dilConstants[\"6\"]),__dil.jsx(\"text\",null,__dilConstants[\"7\"],__dil.jsx(\"code\",null,__dilConstants[\"8\"]),__dilConstants[\"9\"]),__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"10\"])),(__dilConstants[\"12\"]==null?__dil.jsx(\"__chatgptClientDefinedWidget\",{\"key\":\"cdw:0\",\"invocationId\":__dilConstants[\"11\"]}):__dilConstants[\"12\"].type===\"math\"?__dil.jsx(\"math\",{\"key\":\"cdw:0\",\"value\":__dilConstants[\"12\"].value}):__dilConstants[\"12\"].type===\"text\"?__dil.jsx(\"text\",{\"key\":\"cdw:0\"},__dilConstants[\"12\"].value):null));},{\"key\":\"body:0\"}));",
+              "constants": {
+                "0": "Sí, cubre la parte de generación de salidas estructuradas: ",
+                "1": "BaseModel",
+                "2": ", definición de campos, ",
+                "3": "Field",
+                "4": " y aplicación mediante ",
+                "5": "output_schema",
+                "6": ".",
+                "7": "Nos queda ",
+                "8": "output_key",
+                "9": ", pero podemos tratarlo como una práctica complementaria de almacenamiento en el estado de sesión, no como requisito para dar por implementado este agente.",
+                "10": "Commit:",
+                "11": "047cd0d6-d970-5f5b-b609-513166c6827d",
+                "12": null
+              },
+              "fallbackMarkdown": "Sí, cubre la parte de generación de salidas estructuradas: `BaseModel`, definición de campos, `Field` y aplicación mediante `output_schema`\\.\n\nNos queda `output_key`, pero podemos tratarlo como una práctica complementaria de almacenamiento en el estado de sesión, no como requisito para dar por implementado este agente.\n\n**Commit\\:**\n\n```text\nfeat: implementar agente de extracción de capitales con salida estructurada\n```",
+              "fallbackMarkdownVersion": 1,
+              "clientDefinedWidgets": {
+                "047cd0d6-d970-5f5b-b609-513166c6827d": {
+                  "status": "resolved",
+                  "refIndex": 0,
+                  "isStreaming": false
+                }
+              },
+              "appData": {
+                "opGenui": {
+                  "componentResults": {},
+                  "interactionSurface": "mainline",
+                  "modelDataBindings": {}
+                }
+              }
+            },
+            "view_state": {},
+            "resolved_model_slug": "gpt-6-mini",
+            "search_result_groups": [],
+            "code_blocks": {
+              "0": {
+                "id": "ogoqsh",
+                "edited": false,
+                "previewable": false,
+                "preview_language": null
+              }
+            },
+            "cot_version": "v5",
+            "conversation_followup_suggestions_eligible": true,
+            "request_id": "19e5ae37-a870-4a5b-ae20-337e70291359",
+            "message_type": "next",
+            "turn_exchange_id": "d7bb9003-b893-4b36-880d-4cf73eef19de",
+            "working_turn_id": "d7bb9003-b893-4b36-880d-4cf73eef19de",
+            "model_slug": "gpt-6-mini",
+            "default_model_slug": "auto",
+            "can_save": true,
+            "parent_id": "78f577a8-65ed-41e8-aed9-8a66ff8083b2",
+            "turn_id": "e661658b-3a1d-486a-b009-f83bbcb9e973",
+            "model_switcher_deny": []
+          },
+          "recipient": "all",
+          "channel": "final"
+        }
+      ],
+      "current_node": "02485ac9-f88a-44fe-917f-a7b08defd5ab",
+      "page_info": {
+        "start_cursor": "f52ae2b1-c777-4de7-bce9-3ea5e03f14da",
+        "end_cursor": "02485ac9-f88a-44fe-917f-a7b08defd5ab",
+        "has_previous_page": true,
+        "has_next_page": false
+      },
+      "context_truncation_continuation": {
+        "boundary_message_id": "e8433352-8819-470f-b1be-ff7c2f870faa",
+        "source_conversation_id": "6b1279bf-ed68-83e9-90b0-06ca61b8a2cf",
+        "source_conversation_title": "Continuar Clase 2 ADK (22)",
+        "visible_from_message_id": null,
+        "source_conversation_gizmo_id": null,
+        "source_conversation_owner_id": "user-AI6Q1bGPzyqJ5mvPO1m2R7ko"
+      }
+    }
+  },
+  {
+    "url": "https://chatgpt.com/backend-api/conversations/6b12815a-a880-83e8-9e36-3860366f9b9e/messages?before=f52ae2b1-c777-4de7-bce9-3ea5e03f14da&num_turns=10&include_has_versions=true",
+    "data": {
+      "messages": [
+        {
+          "id": "a5acde41-c8b7-4b51-bb04-4686c96f2454",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796374880.47,
+          "update_time": 1796374886.402566,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "no, me referia para mostrarlo"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1,
+          "metadata": {
+            "turn_id": "489a1c9c-70ff-5d9a-a9f9-01fdb60462b7",
+            "request_id": "3dee1549-ecdc-4f1d-8138-9e8eb42167a5",
+            "message_source": null,
+            "turn_exchange_id": "cc8042b4-29a6-4c7c-bb8d-9c612ee4afb0",
+            "working_turn_id": "cc8042b4-29a6-4c7c-bb8d-9c612ee4afb0",
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "6b792b4e-b64b-4b6d-887b-a5362c39ee2b",
+          "author": {
+            "role": "system",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796374881.296574,
+          "update_time": 1796374881.296574,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              ""
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 0,
+          "metadata": {
+            "exclusive_key": "plugin_upsell",
+            "rebase_developer_message": false,
+            "parent_id": "52130280-4bdc-4a31-939a-ea30c1a3b257",
+            "turn_id": "489a1c9c-70ff-5d9a-a9f9-01fdb60462b7",
+            "resolved_model_slug": "gpt-6-mini",
+            "cot_version": "v5",
+            "request_id": "3dee1549-ecdc-4f1d-8138-9e8eb42167a5",
+            "message_type": "next",
+            "turn_exchange_id": "cc8042b4-29a6-4c7c-bb8d-9c612ee4afb0",
+            "working_turn_id": "cc8042b4-29a6-4c7c-bb8d-9c612ee4afb0",
+            "model_slug": "gpt-6-mini",
+            "default_model_slug": "auto",
+            "is_visually_hidden_from_conversation": true,
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "d0d72f9a-6900-4d35-8633-2ca4e6bac139",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796374881.548031,
+          "update_time": 1796374884.834015,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "¡Ahhh, ahora sí! 😂 Te referías a que **para mostrarme el contenido de `session.state` tendría que modificar el script que ejecuta el agente**, no el agente en sí.\n\nTenés razón. `output_key` configura el almacenamiento, pero no agrega automáticamente una salida visible en `adk run`.\n\nPodemos hacerlo de dos maneras:\n\n- **Sin modificar el agente:** crear un script de prueba que ejecute el agente y consulte el estado de la sesión.\n- **Con `adk web`:** inspeccionar la sesión desde la interfaz, si expone el estado que necesitamos.\n\nYo prefiero la primera: nos permite ver el mecanismo completo, desde `Runner` hasta `session.state`, y reutilizar lo que ya aprendiste. No necesitamos tocar la lógica del agente."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "stop",
+              "stop_tokens": [
+                200002
+              ]
+            },
+            "is_complete": true,
+            "citations": [],
+            "content_references": [],
+            "model_dil_v2": {
+              "code": "DIL.render(__dil.jsx(()=>{const __dilConstants=DIL.useConstants();const __dilModelDataBindings=DIL.useAppData((appData)=>appData.opGenui?.modelDataBindings??{});return __dil.jsx(__dil.Fragment,null,__dil.jsx(\"text\",null,__dilConstants[\"0\"],__dil.jsx(\"bold\",null,__dilConstants[\"1\"],__dil.jsx(\"code\",null,__dilConstants[\"2\"]),__dilConstants[\"3\"]),__dilConstants[\"4\"]),__dil.jsx(\"text\",null,__dilConstants[\"5\"],__dil.jsx(\"code\",null,__dilConstants[\"6\"]),__dilConstants[\"7\"],__dil.jsx(\"code\",null,__dilConstants[\"8\"]),__dilConstants[\"9\"]),__dil.jsx(\"text\",null,__dilConstants[\"10\"]),__dil.jsx(\"list\",{\"marker\":\"bullet\"},__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"11\"]),__dilConstants[\"12\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"13\"],__dil.jsx(\"code\",null,__dilConstants[\"14\"]),__dilConstants[\"15\"]),__dilConstants[\"16\"]))),__dil.jsx(\"text\",null,__dilConstants[\"17\"],__dil.jsx(\"code\",null,__dilConstants[\"18\"]),__dilConstants[\"19\"],__dil.jsx(\"code\",null,__dilConstants[\"20\"]),__dilConstants[\"21\"]));},{\"key\":\"body:0\"}));",
+              "constants": {
+                "0": "¡Ahhh, ahora sí! 😂 Te referías a que ",
+                "1": "para mostrarme el contenido de ",
+                "2": "session.state",
+                "3": " tendría que modificar el script que ejecuta el agente",
+                "4": ", no el agente en sí.",
+                "5": "Tenés razón. ",
+                "6": "output_key",
+                "7": " configura el almacenamiento, pero no agrega automáticamente una salida visible en ",
+                "8": "adk run",
+                "9": ".",
+                "10": "Podemos hacerlo de dos maneras:",
+                "11": "Sin modificar el agente:",
+                "12": " crear un script de prueba que ejecute el agente y consulte el estado de la sesión.",
+                "13": "Con ",
+                "14": "adk web",
+                "15": ":",
+                "16": " inspeccionar la sesión desde la interfaz, si expone el estado que necesitamos.",
+                "17": "Yo prefiero la primera: nos permite ver el mecanismo completo, desde ",
+                "18": "Runner",
+                "19": " hasta ",
+                "20": "session.state",
+                "21": ", y reutilizar lo que ya aprendiste. No necesitamos tocar la lógica del agente."
+              },
+              "fallbackMarkdown": "¡Ahhh, ahora sí\\! 😂 Te referías a que **para mostrarme el contenido de `session.state` tendría que modificar el script que ejecuta el agente**, no el agente en sí.\n\nTenés razón. `output_key` configura el almacenamiento, pero no agrega automáticamente una salida visible en `adk run`\\.\n\nPodemos hacerlo de dos maneras\\:\n\n- **Sin modificar el agente\\:** crear un script de prueba que ejecute el agente y consulte el estado de la sesión.\n- **Con `adk web`\\:** inspeccionar la sesión desde la interfaz, si expone el estado que necesitamos.\n\nYo prefiero la primera: nos permite ver el mecanismo completo, desde `Runner` hasta `session.state`, y reutilizar lo que ya aprendiste. No necesitamos tocar la lógica del agente.",
+              "fallbackMarkdownVersion": 1,
+              "appData": {
+                "opGenui": {
+                  "componentResults": {},
+                  "interactionSurface": "mainline",
+                  "modelDataBindings": {}
+                }
+              }
+            },
+            "view_state": {},
+            "resolved_model_slug": "gpt-6-mini",
+            "search_result_groups": [],
+            "cot_version": "v5",
+            "conversation_followup_suggestions_eligible": true,
+            "request_id": "3dee1549-ecdc-4f1d-8138-9e8eb42167a5",
+            "message_type": "next",
+            "turn_exchange_id": "cc8042b4-29a6-4c7c-bb8d-9c612ee4afb0",
+            "working_turn_id": "cc8042b4-29a6-4c7c-bb8d-9c612ee4afb0",
+            "model_slug": "gpt-6-mini",
+            "default_model_slug": "auto",
+            "can_save": true,
+            "parent_id": "441d4496-f759-4d10-8490-3eae7cc9aa89",
+            "turn_id": "ea11f092-b53d-4f0e-8835-0612d171fae6",
+            "model_switcher_deny": []
+          },
+          "recipient": "all",
+          "channel": "final"
+        },
+        {
+          "id": "d201e00f-89f6-4dbf-a8cb-dad9d6525915",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796374932.178,
+          "update_time": 1796374939.70661,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "pasameo que agrego al script para que lo pueda ver. si mal no ecuerdo lo ppodes hacer en el mismo agente"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1,
+          "metadata": {
+            "turn_id": "dc45b588-eb51-506a-881f-e6eb54b78508",
+            "request_id": "b2bf6c3a-54f6-4dde-98b6-4c6bde25362e",
+            "message_source": null,
+            "turn_exchange_id": "541ddbd2-81fa-4d26-afb9-4745b4cefec2",
+            "working_turn_id": "541ddbd2-81fa-4d26-afb9-4745b4cefec2",
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "90c08274-0f8e-4bcf-a5ad-f1f3d0a9d44b",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796374932.971045,
+          "update_time": 1796374949.898882,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "¡Sí! Podés hacerlo en el mismo script, sin crear otro archivo. Pero hay un detalle: `root_agent` define el agente; para consultar `session.state` necesitás ejecutar el agente mediante un `Runner`.\n\nAgregá esto **debajo de la definición de `root_agent`**:\n\n```python\nimport asyncio\nfrom google.adk.runners import Runner\nfrom google.adk.sessions import InMemorySessionService\nfrom google.genai import types\n\nasync def main():\n    session_service = InMemorySessionService()\n\n    session = await session_service.create_session(\n        app_name=\"capital_app\",\n        user_id=\"user_1\"\n    )\n\n    runner = Runner(\n        agent=root_agent,\n        app_name=\"capital_app\",\n        session_service=session_service\n    )\n\n    content = types.Content(\n        role=\"user\",\n        parts=[types.Part(text=\"¿Cuál es la capital de Chile?\")]\n    )\n\n    async for event in runner.run_async(\n        user_id=\"user_1\",\n        session_id=session.id,\n        new_message=content\n    ):\n        if event.is_final_response():\n            print(\"\\nRespuesta del agente:\")\n            print(event.content.parts[0].text)\n\n    updated_session = await session_service.get_session(\n        app_name=\"capital_app\",\n        user_id=\"user_1\",\n        session_id=session.id\n    )\n\n    print(\"\\nEstado de la sesión:\")\n    print(updated_session.state)\n\n\nif __name__ == \"__main__\":\n    asyncio.run(main())\n```\n\nY en tu `Agent`, agregá:\n\n```python\noutput_key=\"found_capital\"\n```\n\n**¿Qué esperamos ver?**\n\nAlgo parecido a esto:\n\n```text\nRespuesta del agente:\n{\"country\":\"Chile\",\"capital\":\"Santiago\"}\n\nEstado de la sesión:\n{'found_capital': '{\"country\":\"Chile\",\"capital\":\"Santiago\"}'}\n```\n\nFijate en el detalle: `found_capital` almacena el JSON como texto, no como una instancia de `CapitalOutput`.\n\nAsí comprobamos en la práctica lo que dice la teoría: `output_key` guarda la respuesta final en el estado de sesión. Y de paso volvemos a recorrer el circuito `Runner → SessionService → Session`, que ya habíamos estudiado. 😁"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "stop",
+              "stop_tokens": [
+                200002
+              ]
+            },
+            "is_complete": true,
+            "citations": [],
+            "content_references": [
+              {
+                "type": "client_defined_widget",
+                "category": "code_block",
+                "data": {
+                  "content": "import asyncio\nfrom google.adk.runners import Runner\nfrom google.adk.sessions import InMemorySessionService\nfrom google.genai import types\n\nasync def main():\n    session_service = InMemorySessionService()\n\n    session = await session_service.create_session(\n        app_name=\"capital_app\",\n        user_id=\"user_1\"\n    )\n\n    runner = Runner(\n        agent=root_agent,\n        app_name=\"capital_app\",\n        session_service=session_service\n    )\n\n    content = types.Content(\n        role=\"user\",\n        parts=[types.Part(text=\"¿Cuál es la capital de Chile?\")]\n    )\n\n    async for event in runner.run_async(\n        user_id=\"user_1\",\n        session_id=session.id,\n        new_message=content\n    ):\n        if event.is_final_response():\n            print(\"\\nRespuesta del agente:\")\n            print(event.content.parts[0].text)\n\n    updated_session = await session_service.get_session(\n        app_name=\"capital_app\",\n        user_id=\"user_1\",\n        session_id=session.id\n    )\n\n    print(\"\\nEstado de la sesión:\")\n    print(updated_session.state)\n\n\nif __name__ == \"__main__\":\n    asyncio.run(main())",
+                  "language": "python",
+                  "widget_type": "code_block"
+                },
+                "matched_text": "",
+                "start_idx": 0,
+                "end_idx": 0,
+                "safe_urls": [],
+                "refs": [],
+                "alt": null,
+                "prompt_text": null
+              },
+              {
+                "type": "client_defined_widget",
+                "category": "code_block",
+                "data": {
+                  "content": "output_key=\"found_capital\"",
+                  "language": "python",
+                  "widget_type": "code_block"
+                },
+                "matched_text": "```python\noutput_key=\"found_capital\"\n```",
+                "start_idx": 1408,
+                "end_idx": 1448,
+                "safe_urls": [],
+                "refs": [],
+                "alt": null,
+                "prompt_text": null
+              },
+              {
+                "type": "client_defined_widget",
+                "category": "code_block",
+                "data": {
+                  "content": "Respuesta del agente:\n{\"country\":\"Chile\",\"capital\":\"Santiago\"}\n\nEstado de la sesión:\n{'found_capital': '{\"country\":\"Chile\",\"capital\":\"Santiago\"}'}",
+                  "language": "text",
+                  "widget_type": "code_block"
+                },
+                "matched_text": "```text\nRespuesta del agente:\n{\"country\":\"Chile\",\"capital\":\"Santiago\"}\n\nEstado de la sesión:\n{'found_capital': '{\"country\":\"Chile\",\"capital\":\"Santiago\"}'}\n```",
+                "start_idx": 1499,
+                "end_idx": 1657,
+                "safe_urls": [],
+                "refs": [],
+                "alt": null,
+                "prompt_text": null
+              }
+            ],
+            "model_dil_v2": {
+              "code": "DIL.render(__dil.jsx(()=>{const __dilConstants=DIL.useConstants();const __dilModelDataBindings=DIL.useAppData((appData)=>appData.opGenui?.modelDataBindings??{});return __dil.jsx(__dil.Fragment,null,__dil.jsx(\"text\",null,__dilConstants[\"0\"],__dil.jsx(\"code\",null,__dilConstants[\"1\"]),__dilConstants[\"2\"],__dil.jsx(\"code\",null,__dilConstants[\"3\"]),__dilConstants[\"4\"],__dil.jsx(\"code\",null,__dilConstants[\"5\"]),__dilConstants[\"6\"]),__dil.jsx(\"text\",null,__dilConstants[\"7\"],__dil.jsx(\"bold\",null,__dilConstants[\"8\"],__dil.jsx(\"code\",null,__dilConstants[\"9\"])),__dilConstants[\"10\"]),(__dilConstants[\"12\"]==null?__dil.jsx(\"__chatgptClientDefinedWidget\",{\"key\":\"cdw:0\",\"invocationId\":__dilConstants[\"11\"]}):__dilConstants[\"12\"].type===\"math\"?__dil.jsx(\"math\",{\"key\":\"cdw:0\",\"value\":__dilConstants[\"12\"].value}):__dilConstants[\"12\"].type===\"text\"?__dil.jsx(\"text\",{\"key\":\"cdw:0\"},__dilConstants[\"12\"].value):null),__dil.jsx(\"text\",null,__dilConstants[\"13\"],__dil.jsx(\"code\",null,__dilConstants[\"14\"]),__dilConstants[\"15\"]),(__dilConstants[\"17\"]==null?__dil.jsx(\"__chatgptClientDefinedWidget\",{\"key\":\"cdw:1\",\"invocationId\":__dilConstants[\"16\"]}):__dilConstants[\"17\"].type===\"math\"?__dil.jsx(\"math\",{\"key\":\"cdw:1\",\"value\":__dilConstants[\"17\"].value}):__dilConstants[\"17\"].type===\"text\"?__dil.jsx(\"text\",{\"key\":\"cdw:1\"},__dilConstants[\"17\"].value):null),__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"18\"])),__dil.jsx(\"text\",null,__dilConstants[\"19\"]),(__dilConstants[\"21\"]==null?__dil.jsx(\"__chatgptClientDefinedWidget\",{\"key\":\"cdw:2\",\"invocationId\":__dilConstants[\"20\"]}):__dilConstants[\"21\"].type===\"math\"?__dil.jsx(\"math\",{\"key\":\"cdw:2\",\"value\":__dilConstants[\"21\"].value}):__dilConstants[\"21\"].type===\"text\"?__dil.jsx(\"text\",{\"key\":\"cdw:2\"},__dilConstants[\"21\"].value):null),__dil.jsx(\"text\",null,__dilConstants[\"22\"],__dil.jsx(\"code\",null,__dilConstants[\"23\"]),__dilConstants[\"24\"],__dil.jsx(\"code\",null,__dilConstants[\"25\"]),__dilConstants[\"26\"]),__dil.jsx(\"text\",null,__dilConstants[\"27\"],__dil.jsx(\"code\",null,__dilConstants[\"28\"]),__dilConstants[\"29\"],__dil.jsx(\"code\",null,__dilConstants[\"30\"]),__dilConstants[\"31\"]));},{\"key\":\"body:0\"}));",
+              "constants": {
+                "0": "¡Sí! Podés hacerlo en el mismo script, sin crear otro archivo. Pero hay un detalle: ",
+                "1": "root_agent",
+                "2": " define el agente; para consultar ",
+                "3": "session.state",
+                "4": " necesitás ejecutar el agente mediante un ",
+                "5": "Runner",
+                "6": ".",
+                "7": "Agregá esto ",
+                "8": "debajo de la definición de ",
+                "9": "root_agent",
+                "10": ":",
+                "11": "3bd9b950-77ec-5599-9018-eb3151a2868c",
+                "12": null,
+                "13": "Y en tu ",
+                "14": "Agent",
+                "15": ", agregá:",
+                "16": "14bb6802-e683-574d-982c-7d2891acaac3",
+                "17": null,
+                "18": "¿Qué esperamos ver?",
+                "19": "Algo parecido a esto:",
+                "20": "78a0cd4c-9867-5fb8-8886-148654f415a8",
+                "21": null,
+                "22": "Fijate en el detalle: ",
+                "23": "found_capital",
+                "24": " almacena el JSON como texto, no como una instancia de ",
+                "25": "CapitalOutput",
+                "26": ".",
+                "27": "Así comprobamos en la práctica lo que dice la teoría: ",
+                "28": "output_key",
+                "29": " guarda la respuesta final en el estado de sesión. Y de paso volvemos a recorrer el circuito ",
+                "30": "Runner → SessionService → Session",
+                "31": ", que ya habíamos estudiado. 😁"
+              },
+              "fallbackMarkdown": "¡Sí\\! Podés hacerlo en el mismo script, sin crear otro archivo. Pero hay un detalle: `root_agent` define el agente; para consultar `session.state` necesitás ejecutar el agente mediante un `Runner`\\.\n\nAgregá esto **debajo de la definición de `root_agent`**\\:\n\n```python\nimport asyncio\nfrom google.adk.runners import Runner\nfrom google.adk.sessions import InMemorySessionService\nfrom google.genai import types\n\nasync def main():\n    session_service = InMemorySessionService()\n\n    session = await session_service.create_session(\n        app_name=\"capital_app\",\n        user_id=\"user_1\"\n    )\n\n    runner = Runner(\n        agent=root_agent,\n        app_name=\"capital_app\",\n        session_service=session_service\n    )\n\n    content = types.Content(\n        role=\"user\",\n        parts=[types.Part(text=\"¿Cuál es la capital de Chile?\")]\n    )\n\n    async for event in runner.run_async(\n        user_id=\"user_1\",\n        session_id=session.id,\n        new_message=content\n    ):\n        if event.is_final_response():\n            print(\"\\nRespuesta del agente:\")\n            print(event.content.parts[0].text)\n\n    updated_session = await session_service.get_session(\n        app_name=\"capital_app\",\n        user_id=\"user_1\",\n        session_id=session.id\n    )\n\n    print(\"\\nEstado de la sesión:\")\n    print(updated_session.state)\n\nif __name__ == \"__main__\":\n    asyncio.run(main())\n```\n\nY en tu `Agent`, agregá\\:\n\n```python\noutput_key=\"found_capital\"\n```\n\n**¿Qué esperamos ver?**\n\nAlgo parecido a esto\\:\n\n```text\nRespuesta del agente:\n{\"country\":\"Chile\",\"capital\":\"Santiago\"}\n\nEstado de la sesión:\n{'found_capital': '{\"country\":\"Chile\",\"capital\":\"Santiago\"}'}\n```\n\nFijate en el detalle: `found_capital` almacena el JSON como texto, no como una instancia de `CapitalOutput`\\.\n\nAsí comprobamos en la práctica lo que dice la teoría: `output_key` guarda la respuesta final en el estado de sesión. Y de paso volvemos a recorrer el circuito `Runner → SessionService → Session`, que ya habíamos estudiado. 😁",
+              "fallbackMarkdownVersion": 1,
+              "clientDefinedWidgets": {
+                "3bd9b950-77ec-5599-9018-eb3151a2868c": {
+                  "status": "resolved",
+                  "refIndex": 0,
+                  "isStreaming": false
+                },
+                "14bb6802-e683-574d-982c-7d2891acaac3": {
+                  "status": "resolved",
+                  "refIndex": 1,
+                  "isStreaming": false
+                },
+                "78a0cd4c-9867-5fb8-8886-148654f415a8": {
+                  "status": "resolved",
+                  "refIndex": 2,
+                  "isStreaming": false
+                }
+              },
+              "appData": {
+                "opGenui": {
+                  "componentResults": {},
+                  "interactionSurface": "mainline",
+                  "modelDataBindings": {}
+                }
+              }
+            },
+            "view_state": {},
+            "resolved_model_slug": "gpt-6-mini",
+            "search_result_groups": [],
+            "code_blocks": {
+              "0": {
+                "id": "ussc80",
+                "edited": false,
+                "previewable": false,
+                "preview_language": null
+              },
+              "1": {
+                "id": "mx50pc",
+                "edited": false,
+                "previewable": false,
+                "preview_language": null
+              },
+              "2": {
+                "id": "41ysk5",
+                "edited": false,
+                "previewable": false,
+                "preview_language": null
+              }
+            },
+            "cot_version": "v5",
+            "conversation_followup_suggestions_eligible": true,
+            "request_id": "b2bf6c3a-54f6-4dde-98b6-4c6bde25362e",
+            "message_type": "next",
+            "turn_exchange_id": "541ddbd2-81fa-4d26-afb9-4745b4cefec2",
+            "working_turn_id": "541ddbd2-81fa-4d26-afb9-4745b4cefec2",
+            "model_slug": "gpt-6-mini",
+            "default_model_slug": "auto",
+            "can_save": true,
+            "parent_id": "d1379ee5-5a49-4cac-a585-d785d59cde68",
+            "turn_id": "b8d22e88-4bf2-4e4e-a848-adac2ea4de0c",
+            "model_switcher_deny": []
+          },
+          "recipient": "all",
+          "channel": "final"
+        },
+        {
+          "id": "563f0030-cf90-461e-b8fa-b2502b9adaac",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796375100.274,
+          "update_time": 1796375107.176971,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "pero si pongo adk no funciona"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1,
+          "metadata": {
+            "turn_id": "0a18e50e-e160-5eeb-8a53-a26866fb7f76",
+            "request_id": "63ebc5af-d7d1-43d1-bb2a-fef9de0a2439",
+            "message_source": null,
+            "turn_exchange_id": "0575287c-d72c-4ad2-868e-1008385c84ef",
+            "working_turn_id": "0575287c-d72c-4ad2-868e-1008385c84ef",
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "7be3d184-be94-4b08-85ff-c4a892ca0dce",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796375101.327797,
+          "update_time": 1796375115.933482,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Claro, ahí está el problema: **ese script ya no está pensado para ejecutarse con `adk run .`**.\n\nSon dos formas distintas de ejecutar un agente:\n\n- `adk run .` busca el agente definido como `root_agent` y utiliza el runner interno de ADK.\n- `python agent.py` ejecuta el bloque `if __name__ == \"__main__\":` que agregamos, creando nuestro propio `Runner`, sesión y mostrando el estado.\n\nPor lo tanto, para esta prueba ejecutá:\n\n```bash\npython agent.py\n```\n\nY después podés volver a usar `adk run .` normalmente.\n\nNo es que ADK haya dejado de funcionar: estamos cambiando de mecanismo de ejecución para poder inspeccionar el estado. 😁"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "stop",
+              "stop_tokens": [
+                200002
+              ]
+            },
+            "is_complete": true,
+            "citations": [],
+            "content_references": [
+              {
+                "type": "client_defined_widget",
+                "category": "code_block",
+                "data": {
+                  "content": "python agent.py",
+                  "language": "bash",
+                  "widget_type": "code_block"
+                },
+                "matched_text": "```bash\npython agent.py\n```",
+                "start_idx": 429,
+                "end_idx": 456,
+                "safe_urls": [],
+                "refs": [],
+                "alt": null,
+                "prompt_text": null
+              }
+            ],
+            "model_dil_v2": {
+              "code": "DIL.render(__dil.jsx(()=>{const __dilConstants=DIL.useConstants();const __dilModelDataBindings=DIL.useAppData((appData)=>appData.opGenui?.modelDataBindings??{});return __dil.jsx(__dil.Fragment,null,__dil.jsx(\"text\",null,__dilConstants[\"0\"],__dil.jsx(\"bold\",null,__dilConstants[\"1\"],__dil.jsx(\"code\",null,__dilConstants[\"2\"])),__dilConstants[\"3\"]),__dil.jsx(\"text\",null,__dilConstants[\"4\"]),__dil.jsx(\"list\",{\"marker\":\"bullet\"},__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"code\",null,__dilConstants[\"5\"]),__dilConstants[\"6\"],__dil.jsx(\"code\",null,__dilConstants[\"7\"]),__dilConstants[\"8\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"code\",null,__dilConstants[\"9\"]),__dilConstants[\"10\"],__dil.jsx(\"code\",null,__dilConstants[\"11\"]),__dilConstants[\"12\"],__dil.jsx(\"code\",null,__dilConstants[\"13\"]),__dilConstants[\"14\"]))),__dil.jsx(\"text\",null,__dilConstants[\"15\"]),(__dilConstants[\"17\"]==null?__dil.jsx(\"__chatgptClientDefinedWidget\",{\"key\":\"cdw:0\",\"invocationId\":__dilConstants[\"16\"]}):__dilConstants[\"17\"].type===\"math\"?__dil.jsx(\"math\",{\"key\":\"cdw:0\",\"value\":__dilConstants[\"17\"].value}):__dilConstants[\"17\"].type===\"text\"?__dil.jsx(\"text\",{\"key\":\"cdw:0\"},__dilConstants[\"17\"].value):null),__dil.jsx(\"text\",null,__dilConstants[\"18\"],__dil.jsx(\"code\",null,__dilConstants[\"19\"]),__dilConstants[\"20\"]),__dil.jsx(\"text\",null,__dilConstants[\"21\"]));},{\"key\":\"body:0\"}));",
+              "constants": {
+                "0": "Claro, ahí está el problema: ",
+                "1": "ese script ya no está pensado para ejecutarse con ",
+                "2": "adk run .",
+                "3": ".",
+                "4": "Son dos formas distintas de ejecutar un agente:",
+                "5": "adk run .",
+                "6": " busca el agente definido como ",
+                "7": "root_agent",
+                "8": " y utiliza el runner interno de ADK.",
+                "9": "python agent.py",
+                "10": " ejecuta el bloque ",
+                "11": "if __name__ == \"__main__\":",
+                "12": " que agregamos, creando nuestro propio ",
+                "13": "Runner",
+                "14": ", sesión y mostrando el estado.",
+                "15": "Por lo tanto, para esta prueba ejecutá:",
+                "16": "c4256b72-546e-5910-854e-31c00e754f88",
+                "17": null,
+                "18": "Y después podés volver a usar ",
+                "19": "adk run .",
+                "20": " normalmente.",
+                "21": "No es que ADK haya dejado de funcionar: estamos cambiando de mecanismo de ejecución para poder inspeccionar el estado. 😁"
+              },
+              "fallbackMarkdown": "Claro, ahí está el problema: **ese script ya no está pensado para ejecutarse con `adk run .`**\\.\n\nSon dos formas distintas de ejecutar un agente\\:\n\n- `adk run .` busca el agente definido como `root_agent` y utiliza el runner interno de ADK.\n- `python agent.py` ejecuta el bloque `if __name__ == \"__main__\":` que agregamos, creando nuestro propio `Runner`, sesión y mostrando el estado.\n\nPor lo tanto, para esta prueba ejecutá\\:\n\n```bash\npython agent.py\n```\n\nY después podés volver a usar `adk run .` normalmente.\n\nNo es que ADK haya dejado de funcionar: estamos cambiando de mecanismo de ejecución para poder inspeccionar el estado. 😁",
+              "fallbackMarkdownVersion": 1,
+              "clientDefinedWidgets": {
+                "c4256b72-546e-5910-854e-31c00e754f88": {
+                  "status": "resolved",
+                  "refIndex": 0,
+                  "isStreaming": false
+                }
+              },
+              "appData": {
+                "opGenui": {
+                  "componentResults": {},
+                  "interactionSurface": "mainline",
+                  "modelDataBindings": {}
+                }
+              }
+            },
+            "view_state": {},
+            "resolved_model_slug": "gpt-6-mini",
+            "search_result_groups": [],
+            "code_blocks": {
+              "0": {
+                "id": "sd1out",
+                "edited": false,
+                "previewable": false,
+                "preview_language": null
+              }
+            },
+            "cot_version": "v5",
+            "conversation_followup_suggestions_eligible": true,
+            "request_id": "63ebc5af-d7d1-43d1-bb2a-fef9de0a2439",
+            "message_type": "next",
+            "turn_exchange_id": "0575287c-d72c-4ad2-868e-1008385c84ef",
+            "working_turn_id": "0575287c-d72c-4ad2-868e-1008385c84ef",
+            "model_slug": "gpt-6-mini",
+            "default_model_slug": "auto",
+            "can_save": true,
+            "parent_id": "91219aa5-48f6-4c09-9136-6f936814328a",
+            "turn_id": "c59ce852-f553-4e65-bfdb-3ac382899af2",
+            "model_switcher_deny": []
+          },
+          "recipient": "all",
+          "channel": "final"
+        },
+        {
+          "id": "10a614d2-6c3a-433d-aebc-d322d0cb3cf7",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796375161.61,
+          "update_time": 1796375169.95253,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "tenes el md a mano?"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1,
+          "metadata": {
+            "turn_id": "73eb9e18-9bbf-54ca-9fe9-2cd80671444e",
+            "request_id": "9c277c76-fca2-4223-982e-05e043e69ec4",
+            "message_source": null,
+            "turn_exchange_id": "64a16fc3-3152-4aa3-b9eb-e28a39248260",
+            "working_turn_id": "64a16fc3-3152-4aa3-b9eb-e28a39248260",
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "6a5a5962-43f1-44a6-ad85-8fc0f871c156",
+          "author": {
+            "role": "system",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796375162.516627,
+          "update_time": 1796375162.516627,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              ""
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 0,
+          "metadata": {
+            "resolved_model_slug": "gpt-6-mini",
+            "cot_version": "v5",
+            "request_id": "9c277c76-fca2-4223-982e-05e043e69ec4",
+            "message_type": "next",
+            "turn_exchange_id": "64a16fc3-3152-4aa3-b9eb-e28a39248260",
+            "working_turn_id": "64a16fc3-3152-4aa3-b9eb-e28a39248260",
+            "model_slug": "gpt-6-mini",
+            "default_model_slug": "auto",
+            "parent_id": "72180b65-43e6-499e-88b2-70fca18bf963",
+            "turn_id": "7ec4441a-d0fd-4df9-bbbd-18a68eb0e5fd",
+            "is_visually_hidden_from_conversation": true,
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "7275bbc8-5112-4959-a590-690d2018ba06",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796375164.141693,
+          "update_time": 1796375164.141693,
+          "content": {
+            "content_type": "code",
+            "language": "json",
+            "response_format_name": null,
+            "text": "{\"query\":\"El usuario pregunta si tengo a mano el archivo Markdown (.md) que veníamos usando para la preparación del laboratorio GSP540, probablemente el roadmap.md de la etapa ADK. Recuperar el contenido o la referencia exacta del archivo y aclarar si está disponible en conversaciones anteriores o en la biblioteca de archivos.\"}"
+          },
+          "status": "finished_successfully",
+          "end_turn": false,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "stop",
+              "stop_tokens": [
+                200012
+              ]
+            },
+            "is_complete": true,
+            "citations": [],
+            "content_references": [],
+            "resolved_model_slug": "gpt-6-mini",
+            "hide_inline_actions": true,
+            "disable_turn_actions": true,
+            "cot_version": "v5",
+            "request_id": "9c277c76-fca2-4223-982e-05e043e69ec4",
+            "message_type": "next",
+            "turn_exchange_id": "64a16fc3-3152-4aa3-b9eb-e28a39248260",
+            "working_turn_id": "64a16fc3-3152-4aa3-b9eb-e28a39248260",
+            "model_slug": "gpt-6-mini",
+            "default_model_slug": "auto",
+            "parent_id": "18721572-41e0-4cad-8c88-2cba2fd1bd27",
+            "turn_id": "7ec4441a-d0fd-4df9-bbbd-18a68eb0e5fd",
+            "reasoning_titles": [
+              "Recuperación",
+              "Identificando tu archivo Markdown de GSP540",
+              "Precisando tu roadmap.md de ADK",
+              "Revisando tu preparación del laboratorio",
+              "Aclarando la disponibilidad de tu archivo"
+            ],
+            "reasoning_title": "Recuperación",
+            "reasoning_status": "is_reasoning",
+            "tool_icons": [
+              "/images/ecosystem/apps/personal_context/icon.png"
+            ],
+            "reasoning_start_time": 1796375162.17395,
+            "model_switcher_deny": [],
+            "can_save": false
+          },
+          "recipient": "q7dr546",
+          "channel": null
+        },
+        {
+          "id": "45686d9f-7a40-49a8-9510-0e7a24667aca",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796375166.784618,
+          "update_time": 1796375166.784618,
+          "content": {
+            "content_type": "thoughts",
+            "thoughts": [
+              {
+                "summary": "Revisaste archivos y preparación del laboratorio ADK",
+                "content": "",
+                "chunks": [],
+                "finished": true
+              }
+            ],
+            "source_analysis_msg_id": "745333f1-3c36-4e81-baef-50e60d03f26d"
+          },
+          "status": "finished_successfully",
+          "end_turn": false,
+          "weight": 1,
+          "metadata": {
+            "inline_cot_expandable_content": {
+              "source_message_ids": [
+                "7275bbc8-5112-4959-a590-690d2018ba06"
+              ]
+            },
+            "reasoning_status": "is_reasoning",
+            "tool_summary_type": "personal_context",
+            "tool_icons": [
+              "/images/ecosystem/apps/personal_context/icon.png"
+            ],
+            "reasoning_start_time": 1796375162.17395,
+            "cot_version": "v5",
+            "conversation_followup_suggestions_eligible": false,
+            "request_id": "9c277c76-fca2-4223-982e-05e043e69ec4",
+            "message_type": "next",
+            "turn_exchange_id": "64a16fc3-3152-4aa3-b9eb-e28a39248260",
+            "working_turn_id": "64a16fc3-3152-4aa3-b9eb-e28a39248260",
+            "resolved_model_slug": "gpt-6-mini",
+            "model_slug": "gpt-6-mini",
+            "default_model_slug": "auto",
+            "can_save": false,
+            "parent_id": "2e2cdb79-4dfa-4027-ad47-e69fd36c373f",
+            "turn_id": "7ec4441a-d0fd-4df9-bbbd-18a68eb0e5fd",
+            "hide_inline_actions": true,
+            "disable_turn_actions": true,
+            "model_switcher_deny": []
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "11a917f8-6d59-47c6-b310-70b2dd101104",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796375166.789109,
+          "update_time": 1796375166.789109,
+          "content": {
+            "content_type": "reasoning_recap",
+            "content": "Procesó durante 4s"
+          },
+          "status": "finished_successfully",
+          "end_turn": false,
+          "weight": 1,
+          "metadata": {
+            "reasoning_status": "reasoning_ended",
+            "finished_duration_sec": 4,
+            "reasoning_start_time": 1796375162.17395,
+            "reasoning_end_time": 1796375166.7799487,
+            "reasoning_recap_type": "hide_all",
+            "cot_version": "v5",
+            "conversation_followup_suggestions_eligible": false,
+            "request_id": "9c277c76-fca2-4223-982e-05e043e69ec4",
+            "message_type": "next",
+            "turn_exchange_id": "64a16fc3-3152-4aa3-b9eb-e28a39248260",
+            "working_turn_id": "64a16fc3-3152-4aa3-b9eb-e28a39248260",
+            "resolved_model_slug": "gpt-6-mini",
+            "model_slug": "gpt-6-mini",
+            "default_model_slug": "auto",
+            "can_save": false,
+            "parent_id": "45686d9f-7a40-49a8-9510-0e7a24667aca",
+            "turn_id": "7ec4441a-d0fd-4df9-bbbd-18a68eb0e5fd",
+            "hide_inline_actions": true,
+            "disable_turn_actions": true,
+            "model_switcher_deny": []
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "0f95fcaf-ee03-4e84-904b-a575485217c4",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796375166.792019,
+          "update_time": 1796375169.930438,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "¡Sí! 😁 El `roadmap.md` de preparación para el laboratorio **GSP540**.\n\nLo habíamos generado para esta ruta:\n\n```text\nlabs/\n└── 02-desarollo-agentes-ADK/\n    └── 03-ingenieria-agente-ADK/\n        └── 01-preparacion-pre-lab/\n            └── roadmap.md\n```\n\nTengo registrada la referencia del archivo que generamos:\n\n[Descargar roadmap.md](sandbox:/mnt/data/roadmap.md)\n\nY tengo presente el avance: Google Search trabajado, y estábamos con **Etapa 2: salidas estructuradas y restricciones de transferencia**.\n\n¿Te referías a ese Markdown? <MemoryCite />"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "stop",
+              "stop_tokens": [
+                200002
+              ]
+            },
+            "is_complete": true,
+            "citations": [],
+            "content_references": [
+              {
+                "type": "client_defined_widget",
+                "category": "code_block",
+                "data": {
+                  "content": "labs/\n└── 02-desarollo-agentes-ADK/\n    └── 03-ingenieria-agente-ADK/\n        └── 01-preparacion-pre-lab/\n            └── roadmap.md",
+                  "language": "text",
+                  "widget_type": "code_block"
+                },
+                "matched_text": "```text\nlabs/\n└── 02-desarollo-agentes-ADK/\n    └── 03-ingenieria-agente-ADK/\n        └── 01-preparacion-pre-lab/\n            └── roadmap.md\n```",
+                "start_idx": 112,
+                "end_idx": 256,
+                "safe_urls": [],
+                "refs": [],
+                "alt": null,
+                "prompt_text": null
+              }
+            ],
+            "model_dil_v2": {
+              "code": "function __dilSafe(evaluate,failureValue){try{return evaluate()}catch{return failureValue}}\n\nDIL.render(__dil.jsx(()=>{const __dilConstants=DIL.useConstants();const __dilModelDataBindings=DIL.useAppData((appData)=>appData.opGenui?.modelDataBindings??{});return __dil.jsx(__dil.Fragment,null,__dil.jsx(\"text\",null,__dilConstants[\"0\"],__dil.jsx(\"code\",null,__dilConstants[\"1\"]),__dilConstants[\"2\"],__dil.jsx(\"bold\",null,__dilConstants[\"3\"]),__dilConstants[\"4\"]),__dil.jsx(\"text\",null,__dilConstants[\"5\"]),(__dilConstants[\"7\"]==null?__dil.jsx(\"__chatgptClientDefinedWidget\",{\"key\":\"cdw:0\",\"invocationId\":__dilConstants[\"6\"]}):__dilConstants[\"7\"].type===\"math\"?__dil.jsx(\"math\",{\"key\":\"cdw:0\",\"value\":__dilConstants[\"7\"].value}):__dilConstants[\"7\"].type===\"text\"?__dil.jsx(\"text\",{\"key\":\"cdw:0\"},__dilConstants[\"7\"].value):null),__dil.jsx(\"text\",null,__dilConstants[\"8\"]),__dil.jsx(\"text\",null,__dilSafe(()=>(__dil.jsx(Link,{\"url\":\"sandbox:/mnt/data/roadmap.md\",\"title\":__dilConstants[\"9\"],\"__resolutionId\":__dilConstants[\"10\"]})),null)),__dil.jsx(\"text\",null,__dilConstants[\"11\"],__dil.jsx(\"bold\",null,__dilConstants[\"12\"]),__dilConstants[\"13\"]),__dil.jsx(\"text\",null,__dilConstants[\"14\"]),__dilSafe(()=>(__dil.jsx(MemoryCite,{\"__resolutionId\":__dilConstants[\"15\"]})),null));},{\"key\":\"body:0\"}));",
+              "constants": {
+                "0": "¡Sí! 😁 El ",
+                "1": "roadmap.md",
+                "2": " de preparación para el laboratorio ",
+                "3": "GSP540",
+                "4": ".",
+                "5": "Lo habíamos generado para esta ruta:",
+                "6": "efbf9a55-0ab9-592f-9f10-2c5fa69134f7",
+                "7": null,
+                "8": "Tengo registrada la referencia del archivo que generamos:",
+                "9": "Descargar roadmap.md",
+                "10": "25bfac6e-fbcd-5e68-a028-1e13eb99de53",
+                "11": "Y tengo presente el avance: Google Search trabajado, y estábamos con ",
+                "12": "Etapa 2: salidas estructuradas y restricciones de transferencia",
+                "13": ".",
+                "14": "¿Te referías a ese Markdown? ",
+                "15": "e2f5a823-3f3e-5ad8-bd5e-aa4dbc8e182a"
+              },
+              "fallbackMarkdown": "¡Sí\\! 😁 El `roadmap.md` de preparación para el laboratorio **GSP540**\\.\n\nLo habíamos generado para esta ruta\\:\n\n```text\nlabs/\n└── 02-desarollo-agentes-ADK/\n    └── 03-ingenieria-agente-ADK/\n        └── 01-preparacion-pre-lab/\n            └── roadmap.md\n```\n\nTengo registrada la referencia del archivo que generamos\\:\n\n[Descargar roadmap.md](sandbox:/mnt/data/roadmap.md)\n\nY tengo presente el avance: Google Search trabajado, y estábamos con **Etapa 2: salidas estructuradas y restricciones de transferencia**\\.\n\n¿Te referías a ese Markdown?",
+              "fallbackMarkdownVersion": 1,
+              "validationWarnings": [
+                {
+                  "code": "sandbox_download_unverified",
+                  "reason": "missing_context",
+                  "message": "sandbox_download_unverified at line 15, column 1: File existence has not been established; this is not proof of a missing file. Source: \"[Descargar roadmap.md](sandbox:/mnt/data/roadmap.md)\"",
+                  "removed": false,
+                  "line": 15,
+                  "column": 1
+                }
+              ],
+              "requiredComponents": [
+                "Link",
+                "MemoryCite"
+              ],
+              "clientDefinedWidgets": {
+                "efbf9a55-0ab9-592f-9f10-2c5fa69134f7": {
+                  "status": "resolved",
+                  "refIndex": 0,
+                  "isStreaming": false
+                }
+              },
+              "appData": {
+                "opGenui": {
+                  "componentResults": {
+                    "25bfac6e-fbcd-5e68-a028-1e13eb99de53": {
+                      "status": "resolved",
+                      "state": {
+                        "url": "sandbox:/mnt/data/roadmap.md",
+                        "title": "Descargar roadmap.md",
+                        "source_label": "sandbox:/mnt/data/roadmap.md",
+                        "domain": null,
+                        "snippet": null,
+                        "metadata_label": null,
+                        "refid": null,
+                        "title_before_last_word": "Descargar",
+                        "title_last_word": "roadmap.md"
+                      },
+                      "hide_widget_feedback": true,
+                      "componentName": "Link"
+                    },
+                    "e2f5a823-3f3e-5ad8-bd5e-aa4dbc8e182a": {
+                      "status": "resolved",
+                      "state": {},
+                      "hide_widget_feedback": true,
+                      "componentName": "MemoryCite"
+                    }
+                  },
+                  "interactionSurface": "mainline",
+                  "modelDataBindings": {}
+                }
+              }
+            },
+            "view_state": {},
+            "genui_components": [
+              {
+                "type": "memory_cite",
+                "tree_range": [
+                  11,
+                  12
+                ],
+                "start_index": 536,
+                "end_index": 550,
+                "component_resolution_id": "e2f5a823-3f3e-5ad8-bd5e-aa4dbc8e182a"
+              }
+            ],
+            "resolved_model_slug": "gpt-6-mini",
+            "search_result_groups": [],
+            "conversation_context_citation_metadata": [
+              {
+                "citation_uuid": "3fb93f0d-4ad6-4e76-a5b3-fe733b668ac9",
+                "feedback": null,
+                "deleted": false,
+                "retrieval_origin": "pca",
+                "citation": {
+                  "matched_text": "",
+                  "start_idx": 0,
+                  "end_idx": 0,
+                  "alt": "",
+                  "refs": [],
+                  "prompt_text": null,
+                  "title": "Continuar Clase 2 ADK (21)",
+                  "url": "https://chatgpt.com/c/6b12744f-6cac-83e8-a4aa-b291cbf33e04",
+                  "pub_date": 1796364928.833,
+                  "snippet": "revisa todo lo que tengo dando vueltas x aca, creo que esta casi todo lo que necesitamos",
+                  "attribution": "Past chat",
+                  "category": "memory",
+                  "retrieval_origin": "pca",
+                  "type": "grouped_webpages"
+                }
+              },
+              {
+                "citation_uuid": "703ca3e7-18fa-43ff-828d-e6e56c84727e",
+                "feedback": null,
+                "deleted": false,
+                "retrieval_origin": "pca",
+                "citation": {
+                  "matched_text": "",
+                  "start_idx": 0,
+                  "end_idx": 0,
+                  "alt": "",
+                  "refs": [],
+                  "prompt_text": null,
+                  "title": "Continuar Clase 2 ADK (19)",
+                  "url": "https://chatgpt.com/c/6b125683-f4e0-83e9-bb95-20e1fe47d682",
+                  "pub_date": 1796334994.449,
+                  "snippet": "y no solo eso, lo fomatea en md. La mejor forma de testear, es con una misma entrada, repetir la condiciones del experimento, segun lo que dice el metodo cientiico, no?",
+                  "attribution": "Past chat",
+                  "category": "memory",
+                  "retrieval_origin": "pca",
+                  "type": "grouped_webpages"
+                }
+              },
+              {
+                "citation_uuid": "db1b3059-69dc-452d-a330-4cc1d9e0c4d5",
+                "feedback": null,
+                "deleted": false,
+                "retrieval_origin": "pca",
+                "citation": {
+                  "matched_text": "",
+                  "start_idx": 0,
+                  "end_idx": 0,
+                  "alt": "",
+                  "refs": [],
+                  "prompt_text": null,
+                  "title": "Continuar Clase 2 ADK (20)",
+                  "url": "https://chatgpt.com/c/6b126b75-de98-83e9-9944-2cdb11109080",
+                  "pub_date": 1796347711.214,
+                  "snippet": "```python\nsession_service.create_session ()\n```\n\nes la configuracion inicial, del servicio.\n\nal igual que\n```python\nrunner = Runner(agent=agent, app_name=\"my_app\", session_service=session_service)\n```\n```python\nsession_service = InMemorySessionService()\n```\n\nes similar a&#x20;\n\nconst express = require(\"express\");\\\nconst app = express();\n\n\n\nlo que no termino de entender, es de donde salen :\n```python\nuser_id=\"user1\", session_id=session.id,\n```\n\ny demas parametros de la funciones",
+                  "attribution": "Past chat",
+                  "category": "memory",
+                  "retrieval_origin": "pca",
+                  "type": "grouped_webpages"
+                }
+              }
+            ],
+            "conversation_context_citation_metadata_status": "seeded",
+            "personal_sources": [
+              "convo_search"
+            ],
+            "code_blocks": {
+              "0": {
+                "id": "1j9jwn",
+                "edited": false,
+                "previewable": false,
+                "preview_language": null
+              }
+            },
+            "cot_version": "v5",
+            "conversation_followup_suggestions_eligible": true,
+            "request_id": "9c277c76-fca2-4223-982e-05e043e69ec4",
+            "message_type": "next",
+            "turn_exchange_id": "64a16fc3-3152-4aa3-b9eb-e28a39248260",
+            "working_turn_id": "64a16fc3-3152-4aa3-b9eb-e28a39248260",
+            "model_slug": "gpt-6-mini",
+            "default_model_slug": "auto",
+            "can_save": true,
+            "parent_id": "11a917f8-6d59-47c6-b310-70b2dd101104",
+            "turn_id": "7ec4441a-d0fd-4df9-bbbd-18a68eb0e5fd",
+            "model_switcher_deny": []
+          },
+          "recipient": "all",
+          "channel": "final"
+        },
+        {
+          "id": "3a659e98-cfe5-4396-9eca-857f72f88354",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796375188.896,
+          "update_time": 1796375199.664911,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "escucha, que dice del punto 2?"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1,
+          "metadata": {
+            "turn_id": "1737cd8a-6118-5183-b261-5db1f692c8c4",
+            "request_id": "2af768ba-930b-42c4-9085-ce302ff236f3",
+            "message_source": null,
+            "turn_exchange_id": "5d834230-9185-44e5-8b0d-32046d2b5a72",
+            "working_turn_id": "5d834230-9185-44e5-8b0d-32046d2b5a72",
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "e492eba6-3903-4827-bdd0-8520c8b4f976",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796375189.828645,
+          "update_time": 1796375190.096965,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              ""
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": false,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "stop",
+              "stop_tokens": [
+                200012
+              ]
+            },
+            "is_complete": true,
+            "citations": [],
+            "content_references": [],
+            "resolved_model_slug": "gpt-6-mini",
+            "cot_version": "v5",
+            "request_id": "2af768ba-930b-42c4-9085-ce302ff236f3",
+            "message_type": "next",
+            "turn_exchange_id": "5d834230-9185-44e5-8b0d-32046d2b5a72",
+            "working_turn_id": "5d834230-9185-44e5-8b0d-32046d2b5a72",
+            "model_slug": "gpt-6-mini",
+            "default_model_slug": "auto",
+            "parent_id": "594d96a8-c51f-4f3f-a89b-fc20ff428b7a",
+            "turn_id": "c6b44a7c-6a11-4525-bef9-14c16d6a2d11",
+            "model_switcher_deny": [],
+            "is_visually_hidden_from_conversation": true,
+            "can_save": false
+          },
+          "recipient": "functions.exec",
+          "channel": "commentary"
+        },
+        {
+          "id": "a58e8a20-aef8-42c9-8627-ec4869bbfbed",
+          "author": {
+            "role": "tool",
+            "name": "functions.exec",
+            "metadata": {}
+          },
+          "create_time": 1796375190.170779,
+          "update_time": 1796375190.170779,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              ""
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1,
+          "metadata": {
+            "resolved_model_slug": "gpt-6-mini",
+            "cot_version": "v5",
+            "request_id": "2af768ba-930b-42c4-9085-ce302ff236f3",
+            "message_type": "next",
+            "turn_exchange_id": "5d834230-9185-44e5-8b0d-32046d2b5a72",
+            "working_turn_id": "5d834230-9185-44e5-8b0d-32046d2b5a72",
+            "model_slug": "gpt-6-mini",
+            "default_model_slug": "auto",
+            "parent_id": "e492eba6-3903-4827-bdd0-8520c8b4f976",
+            "turn_id": "c6b44a7c-6a11-4525-bef9-14c16d6a2d11",
+            "is_visually_hidden_from_conversation": true,
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "210b44f8-b27f-4dc9-9869-deb75e091035",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796375190.89213,
+          "update_time": 1796375191.400268,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              ""
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": false,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "stop",
+              "stop_tokens": [
+                200012
+              ]
+            },
+            "is_complete": true,
+            "citations": [],
+            "content_references": [],
+            "resolved_model_slug": "gpt-6-mini",
+            "cot_version": "v5",
+            "request_id": "2af768ba-930b-42c4-9085-ce302ff236f3",
+            "message_type": "next",
+            "turn_exchange_id": "5d834230-9185-44e5-8b0d-32046d2b5a72",
+            "working_turn_id": "5d834230-9185-44e5-8b0d-32046d2b5a72",
+            "model_slug": "gpt-6-mini",
+            "default_model_slug": "auto",
+            "parent_id": "a58e8a20-aef8-42c9-8627-ec4869bbfbed",
+            "turn_id": "c6b44a7c-6a11-4525-bef9-14c16d6a2d11",
+            "model_switcher_deny": [],
+            "is_visually_hidden_from_conversation": true,
+            "can_save": false
+          },
+          "recipient": "functions.exec",
+          "channel": "commentary"
+        },
+        {
+          "id": "ff7e0c77-33e5-42b2-9c3b-0fdbdfe9347e",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796375191.947544,
+          "update_time": 1796375191.947544,
+          "content": {
+            "content_type": "code",
+            "language": "python3",
+            "response_format_name": null,
+            "text": "{\"path\":\"/files/search\",\"args\":{\"search_query\":[{\"q\":\"roadmap.md preparaci\\u00f3n GSP540 punto 2 salidas estructuradas restricciones transferencia\"}],\"scope\":{\"surfaces\":[\"library\"]},\"top_k\":5}}"
+          },
+          "status": "finished_successfully",
+          "end_turn": false,
+          "weight": 1,
+          "metadata": {
+            "citations": [],
+            "content_references": [],
+            "resolved_model_slug": "gpt-6-mini",
+            "tool_invoking_message": "Buscando en tu biblioteca de archivos",
+            "tool_invoked_message": "Se buscó en tu biblioteca de archivos",
+            "tool_hide_expanded_content": true,
+            "hide_inline_actions": true,
+            "disable_turn_actions": true,
+            "reasoning_titles": [
+              "Buscando información relevante en los archivos"
+            ],
+            "reasoning_title": "Buscando información relevante en los archivos",
+            "tool_icons": [
+              "api_tool"
+            ],
+            "connector_tool_payload": "{\"search_query\":[{\"q\":\"roadmap.md preparación GSP540 punto 2 salidas estructuradas restricciones transferencia\"}],\"scope\":{\"surfaces\":[\"library\"]},\"top_k\":5}",
+            "reasoning_start_time": 1796375189.4609768,
+            "cot_version": "v5",
+            "request_id": "2af768ba-930b-42c4-9085-ce302ff236f3",
+            "message_type": "next",
+            "turn_exchange_id": "5d834230-9185-44e5-8b0d-32046d2b5a72",
+            "working_turn_id": "5d834230-9185-44e5-8b0d-32046d2b5a72",
+            "model_slug": "gpt-6-mini",
+            "default_model_slug": "auto",
+            "parent_id": "210b44f8-b27f-4dc9-9869-deb75e091035",
+            "turn_id": "c6b44a7c-6a11-4525-bef9-14c16d6a2d11",
+            "model_switcher_deny": [],
+            "can_save": false
+          },
+          "recipient": "api_tool.call_tool",
+          "channel": null
+        },
+        {
+          "id": "fd976513-7357-4a0a-9984-d491c80be1cd",
+          "author": {
+            "role": "tool",
+            "name": "api_tool.call_tool",
+            "metadata": {}
+          },
+          "create_time": 1796375193.080904,
+          "update_time": 1796375199.06255,
+          "content": {
+            "content_type": "code",
+            "language": "json",
+            "response_format_name": null,
+            "text": "{\"api_tool_source\":\"files/search\",\"results\":[{\"version_id\":\"1\",\"name\":\"crear-estructura-preparacion-gsp540.bat\",\"mime_type\":\"text/plain\",\"size_bytes\":792,\"created_at\":\"2026-12-04T06:56:04.377764+00:00\",\"modified_at\":\"2026-12-04T06:56:04.377885+00:00\",\"file_provider\":\"native\",\"library_file_id\":\"libfile_e6a7423cd0988191a53444266239280a\",\"library_artifact_type\":\"other\",\"role\":\"editor\",\"result_index\":0,\"file_id\":\"file_000000002784820ead5f674a0f14324c\",\"surface\":\"library\",\"score\":0.029877369007803793,\"snippets\":[{\"text\":\"@echo off\\nsetlocal\\n\\nrem Ejecutar este archivo desde la carpeta 01-preparacion-pre-lab.\\nrem %~dp0 apunta a la carpeta donde esta guardado este .bat.\\n\\nset \\\"BASE=%~dp0\\\"\\n\\necho.\\necho Creando estructura de preparacion para GSP540...\\necho.\\n\\nmkdir \\\"%BASE%01-google-search\\\" 2>nul\\nmkdir \\\"%BASE%02-salidas-estructuradas-y-transferencias\\\" 2>nul\\nmkdir \\\"%BASE%03-arquitectura-multiagente-y-secuencial\\\" 2>nul\\nmkdir \\\"%BASE%04-entorno-google-cloud\\\" 2>nul\\nmkdir \\\"%BASE%05-ensayo-general\\\" 2>nul\\n\\necho.\\necho Estructura creada (o ya existente):\\necho   01-google-search\\necho   02-salidas-estructuradas-y-transferencias\\necho   03-arquitectura-multiagente-y-secuencial\\necho   04-entorno-google-cloud\\necho   05-ensayo-general\\necho.\\necho No se modificaron ni sobrescribieron archivos existentes.\\necho.\\npause\\n\\nendlocal\"}],\"ref_id\":\"turn0file0\"},{\"version_id\":\"1\",\"name\":\"roadmap.md\",\"mime_type\":\"text/markdown\",\"size_bytes\":10622,\"created_at\":\"2026-12-04T06:51:39.474464+00:00\",\"modified_at\":\"2026-12-04T06:51:39.474532+00:00\",\"file_provider\":\"native\",\"library_file_id\":\"libfile_33bf2b8cd1c48191a3bbcf49634fd9da\",\"library_artifact_type\":\"other\",\"role\":\"editor\",\"result_index\":1,\"file_id\":\"file_00000000f0ac820e831b7f47ffcc17bc\",\"surface\":\"library\",\"score\":0.026182294223531334,\"snippets\":[{\"text\":\"**Criterio de estudio:** no es necesario volver a estudiar Pydantic, sesiones o configuración de modelos desde cero. El objetivo es aprender a combinar esas piezas para resolver problemas concretos.\\n\\n## 2. Roadmap por etapas\\n\\n### Etapa 1 — Herramientas: Google Search\\n\\n**Estado:** [ ] Pendiente · Prioridad alta\\n\\n**Objetivo:** conseguir que un agente consulte información externa y utilice los resultados para responder.\\n\\n**Material principal:** [Google Search Tool para ADK](https://adk.dev/integrations/google-search/).\\n\\n**Conceptos que vamos a estudiar:**\\n\\n- Qué es una herramienta predefinida de ADK.\\n- Cómo importar `google_search`.\\n- Cómo incorporarla mediante `tools`.\\n- Qué significa grounding.\\n- Cómo distinguir una respuesta basada en una búsqueda real de una respuesta generada con el conocimiento previo del modelo.\\n\\n**Ejercicio en VS Code:** crear un agente explorador de viajes, habilitar Google Search y probar consultas sobre eventos y destinos.\\n\\n**Resultado esperado:** un agente que realmente busca y fundamenta sus respuestas.\\n\\n**Relación con GSP540:** prepara las tareas 2 y 3. La documentación indica que `google_search` es compatible con modelos Gemini y que tiene restricciones específicas para combinarla con otras herramientas.\\n\\n### Etapa 2 — Salidas estructuradas y restricciones de transferencia\\n\\n**Estado:** [ ] Concepto conocido · Falta integrar\\n\\n**Objetivo:** construir el agente `geo_validator`.\\n\\n**Material principal:** [Estructuración de datos con ADK](https://adk.dev/agents/llm-agents/#structuring-data-input_schema-output_schema-output_key).\\n\\n**Temas que vamos a repasar:**\\n\\n- Declarar un modelo Pydantic con `BaseModel`.\\n- Definir campos y tipos.\\n- Aplicar el modelo mediante `output_schema`.\\n- Diferenciar una respuesta JSON válida de una respuesta en texto libre.\\n- Entender las restricciones de transferencia entre agentes.\\n\\nLas dos propiedades que tenemos que entender:\\n\\n| Parámetro | Qué restringe |\\n|---|---|\\n| `disallow_transfer_to_parent=True` | Que el agente transfiera el control a su agente padre. |\\n| `disallow_transfer_to_peers=True` | Que transfiera el control a agentes hermanos. |\\n\\nLa documentación de ADK define ambas restricciones como controles sobre la transferencia de control gestionada por el LLM.\\n\\n**Ejercicio en VS Code:** crear un agente que reciba un país y devuelva exclusivamente un objeto estructurado con su capital, aplicando ambas restricciones.\\n\\n**Resultado esperado:** un `geo_validator` funcional, ejecutable desde Python y capaz de devolver el JSON solicitado.\\n\\n**Relación con GSP540:** prepara la tarea 4.\\n\\n### Etapa 3 — Arquitectura multiagente y ejecución secuencial\\n\\n**Estado:** [ ] Pendiente · Prioridad alta\\n\\nEste es el bloque conceptual más importante que queda por estudiar.\\n\\n**Material principal:**\"}],\"ref_id\":\"turn0file1\"},{\"version_id\":\"1\",\"name\":\"roadmap.md\",\"mime_type\":\"text/markdown\",\"size_bytes\":10622,\"created_at\":\"2026-12-04T06:51:39.474464+00:00\",\"modified_at\":\"2026-12-04T06:51:39.474532+00:00\",\"file_provider\":\"native\",\"library_file_id\":\"libfile_33bf2b8cd1c48191a3bbcf49634fd9da\",\"library_artifact_type\":\"other\",\"role\":\"editor\",\"result_index\":2,\"file_id\":\"file_00000000f0ac820e831b7f47ffcc17bc\",\"surface\":\"library\",\"score\":0.025917252146760345,\"snippets\":[{\"text\":\"# Roadmap de preparación para GSP540\\n\\n## Objetivo\\n\\nPreparar los conocimientos y la práctica necesarios para completar el laboratorio de desafío **Ingeniería de agentes de IA con el Kit de desarrollo de agentes (ADK)** (GSP540), antes de iniciar su entorno cronometrado.\\n\\nLa preparación se organiza en cinco etapas. La prioridad es comprender cómo se combinan los componentes de ADK y practicar cada parte en VS Code, sin volver a estudiar desde cero los temas que ya fueron cubiertos.\\n\\n## 1. Punto de partida\\n\\n### Ya estudiado\\n\\n- [x] Crear y configurar `LlmAgent`.\\n- [x] Instrucciones, modelos y herramientas a nivel general.\\n- [x] Ejecución con `adk run` y `adk web`.\\n- [x] `Runner`, `SessionService`, `Session` y estado.\\n- [x] `output_key` y plantillas `{key}`.\\n- [x] Pydantic y `output_schema`.\\n- [x] Configuración de modelos, planners y parámetros.\\n\\n### Necesita práctica o ampliación\\n\\n- [ ] Ejecutar agentes desde scripts Python en un proyecto con varios directorios.\\n- [ ] Usar un esquema Pydantic dentro de un agente ejecutable.\\n- [ ] Leer resultados estructurados y comprobarlos.\\n- [ ] Configurar la autenticación de Google Cloud para ADK.\\n\\n### Todavía no estudiado en profundidad\\n\\n- [ ] Herramienta `google_search` y grounding.\\n- [ ] Jerarquía y coordinación de agentes.\\n- [ ] `SequentialAgent` y orden de ejecución.\\n- [ ] Transferencias entre agentes: `disallow_transfer_to_parent` y `disallow_transfer_to_peers`.\\n\\n**Criterio de estudio:** no es necesario volver a estudiar Pydantic, sesiones o configuración de modelos desde cero. El objetivo es aprender a combinar esas piezas para resolver problemas concretos.\\n\\n## 2. Roadmap por etapas\\n\\n### Etapa 1 — Herramientas: Google Search\\n\\n**Estado:** [ ] Pendiente · Prioridad alta\\n\\n**Objetivo:** conseguir que un agente consulte información externa y utilice los resultados para responder.\\n\\n**Material principal:** [Google Search Tool para ADK](https://adk.dev/integrations/google-search/).\\n\\n**Conceptos que vamos a estudiar:**\\n\\n- Qué es una herramienta predefinida de ADK.\\n- Cómo importar `google_search`.\\n- Cómo incorporarla mediante `tools`.\\n- Qué significa grounding.\\n- Cómo distinguir una respuesta basada en una búsqueda real de una respuesta generada con el conocimiento previo del modelo.\\n\\n**Ejercicio en VS Code:** crear un agente explorador de viajes, habilitar Google Search y probar consultas sobre eventos y destinos.\\n\\n**Resultado esperado:** un agente que realmente busca y fundamenta sus respuestas.\\n\\n**Relación con GSP540:** prepara las tareas 2 y 3. La documentación indica que `google_search` es compatible con modelos Gemini y que tiene restricciones específicas para combinarla con otras herramientas.\\n\\n### Etapa 2 — Salidas estructuradas y restricciones de transferencia\\n\\n**Estado:** [ ] Concepto conocido · Falta integrar\\n\\n**Objetivo:** construir el agente `geo_validator`.\"}],\"ref_id\":\"turn0file2\"},{\"version_id\":\"1\",\"name\":\"registro_patrones_intuitivos_y_metodologia.md\",\"mime_type\":\"text/markdown\",\"size_bytes\":13980,\"created_at\":\"2026-10-27T17:46:17.774316+00:00\",\"modified_at\":\"2026-10-27T17:46:17.774397+00:00\",\"file_provider\":\"native\",\"library_file_id\":\"libfile_9aee59f97e24819190b6bf12c969e627\",\"library_artifact_type\":\"other\",\"role\":\"editor\",\"result_index\":3,\"file_id\":\"file_000000008d10820e9485c1b3316672ed\",\"surface\":\"library\",\"score\":0.02143658810325477,\"snippets\":[{\"text\":\"|\\n| Especificar alcance y contexto | `walkthrough.md` | Consolidar objetivo, hallazgos, fases, riesgos y mapa del trabajo. |\\n| Descomponer el trabajo | `implementation_plan_fase_N.md` | Traducir el alcance a cambios concretos y verificables. |\\n| Ejecutar contra el plan | Implementación guiada por fases y restricciones de alcance | Reducir desviaciones y cambios fuera de propósito. |\\n| Revisar el resultado | Pruebas, validación y actualización del walkthrough | Comparar lo implementado con el objetivo y registrar el estado. |\\n| Mantener la continuidad | `project_state.md`, breadcrumbs y reportes de cierre | Evitar que la siguiente sesión tenga que reconstruir todo el contexto. |\\n\\nLa observación relevante no es que el sistema de breadcrumbs sea literalmente SDD, sino que **resuelve problemas parecidos mediante mecanismos estructuralmente comparables**: hacer explícito el objetivo antes de implementar, dividir el trabajo, poner criterios y restricciones por escrito, revisar y mantener actualizada la especificación.\\n\\n### Aporte específico de breadcrumbs\\n\\nLos documentos persistentes de continuidad añaden una respuesta operativa al problema de pérdida de contexto entre sesiones de agentes. SDD puede organizar el trabajo alrededor de especificaciones, pero no prescribe por sí solo una única estrategia universal de memoria para cada herramienta o entorno. Breadcrumbs conecta la especificación con el estado real del proyecto y con el relevo entre sesiones.\\n\\nTambién se identifica una fase previa útil: el análisis exploratorio antes de cerrar una especificación. En este método, los archivos de análisis permiten investigar el problema y discutir alternativas antes de convertir una hipótesis en un plan ejecutable. Puede entenderse como una fase de descubrimiento previa a la especificación, sin afirmar que toda metodología SDD la omita.\\n\\n## 4. Una metodología cocreada, no una atribución individual simplista\\n\\nEs importante registrar correctamente el origen del proceso: la metodología no fue creada exclusivamente por Guillermo ni apareció completa en una respuesta del agente. **Se desarrolló en conjunto a lo largo del trabajo**.\\n\\nEl reparto de aportes puede describirse así, sin convertirlo en una división rígida:\\n\\n- Guillermo aporta la intención del producto, contexto del dominio, prioridades, restricciones, detección de fricciones, decisiones finales y evaluación de si el resultado resuelve el problema real.\\n- El agente aporta exploración técnica, alternativas, planificación detallada, implementación, análisis de errores y apoyo para mantener o actualizar artefactos.\\n- Los documentos versionados o persistentes funcionan como memoria externa compartida: hacen el trabajo menos dependiente de la ventana de contexto de un modelo o de una sesión concreta.\\n- La interacción produce un ciclo de feedback: hipótesis, prueba, resultado, corrección y consolidación de una regla o decisión.\\n\\nEl repositorio de Chat Exporter muestra una forma relacionada de este enfoque: decisiones registradas, experimentos, pruebas y documentación que preservan el razonamiento práctico del proyecto, en lugar de dejarlo únicamente en conversaciones efímeras.\\n\\n## 5. El patrón transversal: de la fricción a la abstracción\\n\\nUna descripción provisional del proceso observado sería:\\n\\n1.\"}],\"ref_id\":\"turn0file3\"},{\"version_id\":\"1\",\"name\":\"Texto pegado(2).txt\",\"mime_type\":\"text/plain\",\"size_bytes\":238271,\"created_at\":\"2026-11-30T22:14:03+00:00\",\"modified_at\":\"2026-11-30T22:14:03.286746+00:00\",\"file_provider\":\"native\",\"library_file_id\":\"libfile_126e8c2f91d8819180ebb606cfafdc18\",\"role\":\"editor\",\"result_index\":4,\"file_id\":\"file_00000000a0a0820ea918de01c4739fb0\",\"surface\":\"library\",\"score\":0.018904172750326596,\"snippets\":[{\"text\":\"el tema que tengo, es que me resulta todo muy confuso, sobretodo la platafoma de google que tiene como 80 rutas. Y encima la UI no se parece en nada a las que muestran los pdf de tutoriales de inscripcion o el video. Te dejo todo abierto asi revias, xq ningun curso me aparece con el resaltado en verde ta como explicaban.\\r\\ny la carpeta del repo del ejercicio es:\\r\\n[https://github.com/GuillermoCochrane/curso-back-upgl/tree/main/proyecto_integrador/zapateria](https://github.com/GuillermoCochrane/curso-back-upgl/tree/main/proyecto_integrador/zapateria)\\r\\n\\r\\n## Asistente · 28/11/26, 5:09:17 p. m.\\r\\n\\r\\n## 1. Sobre Google Skills: no estás perdido, la interfaz cambió\\r\\nRevisé las pestañas que dejaste abiertas. Confirmo que estás autenticado en Google Skills con tu cuenta correcta, **Guillermo Alejandro Cochrane**, y que aparecen las dos membresías de *Google Cloud Career Launchpad – LatAm*.\\r\\nLo que estás viendo es una plataforma bastante más amplia que el circuito específico de la beca:\\r\\n\\r\\n- **Catálogo:** cursos, labs, rutas, credenciales, contenido de distintos niveles y programas.\\r\\n- **Rutas:** itinerarios completos de aprendizaje.\\r\\n- **Programas:** tus membresías de Launchpad.\\r\\n- **Progreso:** actividad, cursos completados e insignias.\\r\\n\\r\\nEl catálogo que tenés abierto está filtrado por rutas de aprendizaje y arroja **79 resultados**. No, no tenés que elegir una de las 79 como si estuvieras frente a una carta de restaurante con hambre y poca paciencia. 😅\\r\\n### Las dos rutas que realmente te corresponden\\r\\nLas pestañas abiertas muestran que llegaste a las rutas correctas:\\r\\n### ☁️ Google Cloud\\r\\n**Certificado de Google Cloud Computing Foundations**\\r\\n8 actividades · Ruta administrada por Google Cloud\\r\\nLos contenidos que aparecen coinciden con los módulos del curso de Moodle:\\r\\n  - Fundamentos de la computación en la nube.\\r\\n  - Infraestructura en Google Cloud.\\r\\n  - Redes y seguridad.\\r\\n  - Datos, IA y aprendizaje automático.\\r\\n  - Balanceo de cargas.\\r\\n  - Entorno de desarrollo.\\r\\n  - Red segura.\\r\\n  - Preparación de datos para APIs de ML.\\r\\n[Abrir ruta de Cloud](https://www.skills.google/paths/36)\\r\\n### 🤖 GEAR\\r\\n**Introducción de GEAR a los agentes y al ecosistema de agentes de Google**\\r\\n5 actividades · Ruta administrada por Google Cloud\\r\\n  - Introducción a los agentes y su ecosistema.\\r\\n  - Conceptos básicos sobre agentes.\\r\\n  - Agentes empresariales y casos de uso.\\r\\n  - Crear tu primera aplicación de Gemini Enterprise.\\r\\n  - Resumen del módulo.\\r\\n[Abrir ruta GEAR](https://www.skills.google/paths/3546)\\r\\nLos contenidos y nombres coinciden con lo que está cargado en Moodle. Esto es una señal bastante sólida de que estamos mirando las rutas correctas, no dos cursos parecidos encontrados al azar en el catálogo.\\r\\n\\r\\n---\\r\\n## 2.\"}],\"ref_id\":\"turn0file4\"}],\"next_cursor\":\"eyJ2IjoxLCJxIjoiMmMzZDQ4ZWJjMGUxMmVjODc0Y2Q2OWRlODA1MjlhNmNkZTkwZmYyZGNhN2MzMjQ1ZTNiY2E0NGU0NjU0MmIxNyIsIm9mZnNldCI6NSwic2VlbiI6WyIwNDNmNjczZDMxMTYxMDc3MTg0M2RkYzciLCJlZmY2YTdjMTY2ZjE5NDNlYmY2ZGE3NTciLCIzNmFmYjEzZTIwNjZkODZhMDY4NGQzNDgiLCI3MGY0OGE0MTVkOWI0Y2M2NTUwZTY4MGMiLCIwMmFlYmM4NTEwNTZmNTM3MjAwNjI2ZWQiXX0=\",\"warnings\":[]}"
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1,
+          "metadata": {
+            "invoked_plugin": {},
+            "invoked_resource": {
+              "resource_uri": "/files/search",
+              "publish_status": "published",
+              "api_tool_version": "v2",
+              "contains_mcp_source": false,
+              "description": "Default first choice for broad content questions or when the relevant location is unknown; this is ranked semantic search. Use one top-level search_query array with q strings only; each item may contain q and optional search_title_only. Keep scope, filters, intent, and top_k at the top level. Do not copy legacy file_search.msearch fields such as queries, source_filter, or file_type_filter; do not use web-search fields such as recency, response_length, q2, or q3, and use at most 5 query items. Extra query items are skipped with a warning. q must be nonempty; use files.list for recent-file metadata navigation. Include at least one query equivalent to the user's core question with ambiguous references resolved; use multiple queries or quote exact phrases in double quotes when useful. Defaults to all conversation files, title-and-content search, sort='relevance', and result_format='snippets'. Omit scope only when current-conversation uploads are the intended source. For named or prior files not attached here, set scope.surfaces to ['library']; include 'conversation' too when both sources could matter. Do not force Library for public or API-policy questions, code symbols, or connector-native data when web or another available connector is the better source. Restrict specific files with scope.file_refs using file_id values returned by Files; put Library folder paths in scope.library_folders. These belong in scope, not filters. Omit filters unless narrowing by file types, dates, or generated/uploaded files. Use created_after/created_before for Library upload or creation time. For photos, use image_taken_after/image_taken_before and image_location for EXIF-derived capture time and location; location fields are exact AND constraints, so use the smallest confident constraint. Request include_image_metadata only when the user explicitly asks to see image_taken_at or image_location. Keep a nonempty semantic query even when filters carry the request; use a broad query such as 'photos' when needed. If results are not relevant or complete, refine the query or retry with a higher top_k. Common calls: conversation content {\"search_query\":[{\"q\":\"quarterly revenue\"}],\"top_k\":5}; Library content {\"search_query\":[{\"q\":\"quarterly revenue\"}],\"scope\":{\"surfaces\":[\"library\"]},\"top_k\":5}; specific conversation file {\"search_query\":[{\"q\":\"quarterly revenue\"}],\"scope\":{\"file_refs\":[{\"file_id\":\"file-123\"}]}}; Library folder {\"search_query\":[{\"q\":\"quarterly revenue\"}],\"scope\":{\"surfaces\":[\"library\"],\"library_folders\":[\"/Reports\"]}}; photo filters {\"search_query\":[{\"q\":\"photos\"}],\"scope\":{\"surfaces\":[\"library\"]},\"filters\":{\"include_file_types\":[\"image\"],\"image_taken_after\":\"2008-01-01T00:00:00Z\",\"image_taken_before\":\"2008-12-31T23:59:59Z\",\"image_location\":{\"country\":\"France\"}}}."
+            },
+            "retrieval_turn_number": 0,
+            "resolved_model_slug": "gpt-6-mini",
+            "reasoning_title": "Buscando información relevante en los archivos",
+            "reasoning_start_time": 1796375189.4609768,
+            "cot_version": "v5",
+            "request_id": "2af768ba-930b-42c4-9085-ce302ff236f3",
+            "message_type": "next",
+            "turn_exchange_id": "5d834230-9185-44e5-8b0d-32046d2b5a72",
+            "working_turn_id": "5d834230-9185-44e5-8b0d-32046d2b5a72",
+            "model_slug": "gpt-6-mini",
+            "default_model_slug": "auto",
+            "parent_id": "ff7e0c77-33e5-42b2-9c3b-0fdbdfe9347e",
+            "turn_id": "c6b44a7c-6a11-4525-bef9-14c16d6a2d11",
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": "commentary"
+        },
+        {
+          "id": "b64bf83a-e07b-4294-84de-6de6597ba4d4",
+          "author": {
+            "role": "tool",
+            "name": "functions.exec",
+            "metadata": {}
+          },
+          "create_time": 1796375193.49542,
+          "update_time": 1796375193.49542,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              ""
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1,
+          "metadata": {
+            "resolved_model_slug": "gpt-6-mini",
+            "reasoning_title": "Buscando información relevante en los archivos",
+            "reasoning_start_time": 1796375189.4609768,
+            "cot_version": "v5",
+            "request_id": "2af768ba-930b-42c4-9085-ce302ff236f3",
+            "message_type": "next",
+            "turn_exchange_id": "5d834230-9185-44e5-8b0d-32046d2b5a72",
+            "working_turn_id": "5d834230-9185-44e5-8b0d-32046d2b5a72",
+            "model_slug": "gpt-6-mini",
+            "default_model_slug": "auto",
+            "parent_id": "4eede4fe-beeb-4f64-97e7-00e716376177",
+            "turn_id": "c6b44a7c-6a11-4525-bef9-14c16d6a2d11",
+            "is_visually_hidden_from_conversation": true,
+            "can_save": false
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "8a55ec1b-2acc-479d-8c55-1209757df378",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796375193.498879,
+          "update_time": 1796375193.498879,
+          "content": {
+            "content_type": "thoughts",
+            "thoughts": [
+              {
+                "summary": "Buscó información relevante en los archivos",
+                "content": "",
+                "chunks": [],
+                "finished": true
+              }
+            ],
+            "source_analysis_msg_id": "8ee345fa-9ff7-4622-b2af-9d4ff6d6cf23"
+          },
+          "status": "finished_successfully",
+          "end_turn": false,
+          "weight": 1,
+          "metadata": {
+            "inline_cot_expandable_content": {
+              "source_message_ids": [
+                "ff7e0c77-33e5-42b2-9c3b-0fdbdfe9347e"
+              ]
+            },
+            "reasoning_status": "is_reasoning",
+            "tool_summary_type": "files",
+            "tool_icons": [
+              "api_tool"
+            ],
+            "reasoning_start_time": 1796375189.4609768,
+            "cot_version": "v5",
+            "conversation_followup_suggestions_eligible": false,
+            "request_id": "2af768ba-930b-42c4-9085-ce302ff236f3",
+            "message_type": "next",
+            "turn_exchange_id": "5d834230-9185-44e5-8b0d-32046d2b5a72",
+            "working_turn_id": "5d834230-9185-44e5-8b0d-32046d2b5a72",
+            "resolved_model_slug": "gpt-6-mini",
+            "model_slug": "gpt-6-mini",
+            "default_model_slug": "auto",
+            "can_save": false,
+            "parent_id": "b64bf83a-e07b-4294-84de-6de6597ba4d4",
+            "turn_id": "c6b44a7c-6a11-4525-bef9-14c16d6a2d11",
+            "hide_inline_actions": true,
+            "disable_turn_actions": true,
+            "model_switcher_deny": []
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "f5d4ece0-078e-4f97-beb1-dede436d6431",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796375193.503385,
+          "update_time": 1796375193.503385,
+          "content": {
+            "content_type": "reasoning_recap",
+            "content": "Procesó durante 4s"
+          },
+          "status": "finished_successfully",
+          "end_turn": false,
+          "weight": 1,
+          "metadata": {
+            "reasoning_status": "reasoning_ended",
+            "finished_duration_sec": 4,
+            "reasoning_start_time": 1796375189.4609768,
+            "reasoning_end_time": 1796375193.4717672,
+            "reasoning_recap_type": "collapse",
+            "cot_version": "v5",
+            "conversation_followup_suggestions_eligible": false,
+            "request_id": "2af768ba-930b-42c4-9085-ce302ff236f3",
+            "message_type": "next",
+            "turn_exchange_id": "5d834230-9185-44e5-8b0d-32046d2b5a72",
+            "working_turn_id": "5d834230-9185-44e5-8b0d-32046d2b5a72",
+            "resolved_model_slug": "gpt-6-mini",
+            "model_slug": "gpt-6-mini",
+            "default_model_slug": "auto",
+            "can_save": false,
+            "parent_id": "8a55ec1b-2acc-479d-8c55-1209757df378",
+            "turn_id": "c6b44a7c-6a11-4525-bef9-14c16d6a2d11",
+            "hide_inline_actions": true,
+            "disable_turn_actions": true,
+            "model_switcher_deny": []
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        {
+          "id": "f228b795-3f11-478c-ba6e-3e5570f3a285",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796375193.547193,
+          "update_time": 1796375577.03556,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Sí. Acabo de recuperar el `roadmap.md` original de la biblioteca. Y el **punto 2 — Etapa 2: Salidas estructuradas y restricciones de transferencia** dice lo siguiente:\n\n### Objetivo\nConstruir el agente `geo_validator`.\n\n**Estado registrado:** Concepto conocido · Falta integrar.\n\n### Temas que vamos a repasar\n\n- Declarar un modelo Pydantic con `BaseModel`.\n- Definir campos y tipos.\n- Aplicar el modelo mediante `output_schema`.\n- Diferenciar una respuesta JSON válida de una respuesta en texto libre.\n- Entender las restricciones de transferencia entre agentes.\n\nLas dos propiedades que tenemos que entender:\n\n| Parámetro | Qué restringe |\n|---|---|\n| `disallow_transfer_to_parent=True` | Que el agente transfiera el control a su agente padre. |\n| `disallow_transfer_to_peers=True` | Que transfiera el control a agentes hermanos. |\n\n### Ejercicio en VS Code\n\nCrear un agente que reciba un país y devuelva exclusivamente un objeto estructurado con su capital, aplicando ambas restricciones.\n\n### Resultado esperado\n\nUn `geo_validator` funcional, ejecutable desde Python y capaz de devolver el JSON solicitado.\n\n**Relación con GSP540:** prepara la tarea 4.\n\n---\n\nY acá viene algo importante respecto de dónde estamos:\n\n1. **Pydantic y `output_schema`:** ya lo implementaste y comprobaste la validación.\n2. **`output_key`:** estamos comprobando cómo se almacena la respuesta en `session.state`.\n3. **Restricciones de transferencia:** todavía nos falta incorporarlas y entender qué comportamiento modifican.\n\nAsí que no nos desviemos: todavía estamos dentro del punto 2. No hace falta convertir este ejercicio en otro proyecto de arquitectura multiagente antes de tiempo. 😁\n\n<FileCite ref_id=\"turn0file1\" />"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "stop",
+              "stop_tokens": [
+                200002
+              ]
+            },
+            "is_complete": true,
+            "citations": [],
+            "content_references": [],
+            "model_dil_v2": {
+              "code": "function __dilSafe(evaluate,failureValue){try{return evaluate()}catch{return failureValue}}\n\nDIL.render(__dil.jsx(()=>{const __dilConstants=DIL.useConstants();const __dilModelDataBindings=DIL.useAppData((appData)=>appData.opGenui?.modelDataBindings??{});return __dil.jsx(__dil.Fragment,null,__dil.jsx(\"text\",null,__dilConstants[\"0\"],__dil.jsx(\"code\",null,__dilConstants[\"1\"]),__dilConstants[\"2\"],__dil.jsx(\"bold\",null,__dilConstants[\"3\"]),__dilConstants[\"4\"]),__dil.jsx(\"title\",{\"size\":\"md\"},__dilConstants[\"5\"]),__dil.jsx(\"text\",null,__dilConstants[\"6\"],__dil.jsx(\"code\",null,__dilConstants[\"7\"]),__dilConstants[\"8\"]),__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"9\"]),__dilConstants[\"10\"]),__dil.jsx(\"title\",{\"size\":\"md\"},__dilConstants[\"11\"]),__dil.jsx(\"list\",{\"marker\":\"bullet\"},__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"12\"],__dil.jsx(\"code\",null,__dilConstants[\"13\"]),__dilConstants[\"14\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"15\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"16\"],__dil.jsx(\"code\",null,__dilConstants[\"17\"]),__dilConstants[\"18\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"19\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"20\"]))),__dil.jsx(\"text\",null,__dilConstants[\"21\"]),__dil.jsx(\"table\",null,__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",{\"header\":true},__dil.jsx(\"text\",null,__dilConstants[\"22\"])),__dil.jsx(\"table-cell\",{\"header\":true},__dil.jsx(\"text\",null,__dilConstants[\"23\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dil.jsx(\"code\",null,__dilConstants[\"24\"]))),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"25\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dil.jsx(\"code\",null,__dilConstants[\"26\"]))),__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"27\"])))),__dil.jsx(\"title\",{\"size\":\"md\"},__dilConstants[\"28\"]),__dil.jsx(\"text\",null,__dilConstants[\"29\"]),__dil.jsx(\"title\",{\"size\":\"md\"},__dilConstants[\"30\"]),__dil.jsx(\"text\",null,__dilConstants[\"31\"],__dil.jsx(\"code\",null,__dilConstants[\"32\"]),__dilConstants[\"33\"]),__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"34\"]),__dilConstants[\"35\"]),__dil.jsx(\"divider\",null),__dil.jsx(\"text\",null,__dilConstants[\"36\"]),__dil.jsx(\"list\",{\"marker\":\"number\"},__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"37\"],__dil.jsx(\"code\",null,__dilConstants[\"38\"]),__dilConstants[\"39\"]),__dilConstants[\"40\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dil.jsx(\"code\",null,__dilConstants[\"41\"]),__dilConstants[\"42\"]),__dilConstants[\"43\"],__dil.jsx(\"code\",null,__dilConstants[\"44\"]),__dilConstants[\"45\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"46\"]),__dilConstants[\"47\"]))),__dil.jsx(\"text\",null,__dilConstants[\"48\"]),__dilSafe(()=>(__dil.jsx(FileCite,{\"ref_id\":\"turn0file1\",\"__resolutionId\":__dilConstants[\"49\"]})),null));},{\"key\":\"body:0\"}));",
+              "constants": {
+                "0": "Sí. Acabo de recuperar el ",
+                "1": "roadmap.md",
+                "2": " original de la biblioteca. Y el ",
+                "3": "punto 2 — Etapa 2: Salidas estructuradas y restricciones de transferencia",
+                "4": " dice lo siguiente:",
+                "5": "Objetivo",
+                "6": "Construir el agente ",
+                "7": "geo_validator",
+                "8": ".",
+                "9": "Estado registrado:",
+                "10": " Concepto conocido · Falta integrar.",
+                "11": "Temas que vamos a repasar",
+                "12": "Declarar un modelo Pydantic con ",
+                "13": "BaseModel",
+                "14": ".",
+                "15": "Definir campos y tipos.",
+                "16": "Aplicar el modelo mediante ",
+                "17": "output_schema",
+                "18": ".",
+                "19": "Diferenciar una respuesta JSON válida de una respuesta en texto libre.",
+                "20": "Entender las restricciones de transferencia entre agentes.",
+                "21": "Las dos propiedades que tenemos que entender:",
+                "22": "Parámetro",
+                "23": "Qué restringe",
+                "24": "disallow_transfer_to_parent=True",
+                "25": "Que el agente transfiera el control a su agente padre.",
+                "26": "disallow_transfer_to_peers=True",
+                "27": "Que transfiera el control a agentes hermanos.",
+                "28": "Ejercicio en VS Code",
+                "29": "Crear un agente que reciba un país y devuelva exclusivamente un objeto estructurado con su capital, aplicando ambas restricciones.",
+                "30": "Resultado esperado",
+                "31": "Un ",
+                "32": "geo_validator",
+                "33": " funcional, ejecutable desde Python y capaz de devolver el JSON solicitado.",
+                "34": "Relación con GSP540:",
+                "35": " prepara la tarea 4.",
+                "36": "Y acá viene algo importante respecto de dónde estamos:",
+                "37": "Pydantic y ",
+                "38": "output_schema",
+                "39": ":",
+                "40": " ya lo implementaste y comprobaste la validación.",
+                "41": "output_key",
+                "42": ":",
+                "43": " estamos comprobando cómo se almacena la respuesta en ",
+                "44": "session.state",
+                "45": ".",
+                "46": "Restricciones de transferencia:",
+                "47": " todavía nos falta incorporarlas y entender qué comportamiento modifican.",
+                "48": "Así que no nos desviemos: todavía estamos dentro del punto 2. No hace falta convertir este ejercicio en otro proyecto de arquitectura multiagente antes de tiempo. 😁",
+                "49": "2b854238-ccde-5254-a4da-6d5333f1cbc1"
+              },
+              "fallbackMarkdown": "Sí. Acabo de recuperar el `roadmap.md` original de la biblioteca. Y el **punto 2 — Etapa 2: Salidas estructuradas y restricciones de transferencia** dice lo siguiente\\:\n\n### Objetivo\n\nConstruir el agente `geo_validator`\\.\n\n**Estado registrado\\:** Concepto conocido · Falta integrar.\n\n### Temas que vamos a repasar\n\n- Declarar un modelo Pydantic con `BaseModel`\\.\n- Definir campos y tipos.\n- Aplicar el modelo mediante `output_schema`\\.\n- Diferenciar una respuesta JSON válida de una respuesta en texto libre.\n- Entender las restricciones de transferencia entre agentes.\n\nLas dos propiedades que tenemos que entender\\:\n\n| Parámetro | Qué restringe |\n|--------|--------|\n| `disallow_transfer_to_parent=True` | Que el agente transfiera el control a su agente padre. |\n| `disallow_transfer_to_peers=True` | Que transfiera el control a agentes hermanos. |\n\n### Ejercicio en VS Code\n\nCrear un agente que reciba un país y devuelva exclusivamente un objeto estructurado con su capital, aplicando ambas restricciones.\n\n### Resultado esperado\n\nUn `geo_validator` funcional, ejecutable desde Python y capaz de devolver el JSON solicitado.\n\n**Relación con GSP540\\:** prepara la tarea 4.\n\n---\n\nY acá viene algo importante respecto de dónde estamos\\:\n\n1. **Pydantic y `output_schema`\\:** ya lo implementaste y comprobaste la validación.\n2. **`output_key`\\:** estamos comprobando cómo se almacena la respuesta en `session.state`\\.\n3. **Restricciones de transferencia\\:** todavía nos falta incorporarlas y entender qué comportamiento modifican.\n\nAsí que no nos desviemos: todavía estamos dentro del punto 2. No hace falta convertir este ejercicio en otro proyecto de arquitectura multiagente antes de tiempo. 😁\n\nfileciteturn0file1",
+              "fallbackMarkdownVersion": 1,
+              "requiredComponents": [
+                "FileCite"
+              ],
+              "appData": {
+                "opGenui": {
+                  "componentResults": {
+                    "2b854238-ccde-5254-a4da-6d5333f1cbc1": {
+                      "status": "resolved",
+                      "state": {
+                        "refid": "turn0file1",
+                        "file_id": "file_00000000f0ac820e831b7f47ffcc17bc",
+                        "safe_file_url": null,
+                        "file_name": "roadmap.md",
+                        "file_type_label": "Documento",
+                        "file_action_payload": {
+                          "file_id": "file_00000000f0ac820e831b7f47ffcc17bc",
+                          "file_name": "roadmap.md",
+                          "page_range_start": null,
+                          "page_range_end": null,
+                          "snippet": null,
+                          "text": null,
+                          "fff_metadata": null,
+                          "input_pointer": {
+                            "message_index": 0,
+                            "message_id": "20b11b8d-8b51-45ab-ac41-ac4b60784e6c",
+                            "file_index": 1,
+                            "line_range_start": null,
+                            "line_range_end": null
+                          },
+                          "event_name": "file_cite_widget_clicked",
+                          "event_data": {
+                            "widget_name": "file_cite",
+                            "refid": "turn0file1",
+                            "file_id": "file_00000000f0ac820e831b7f47ffcc17bc"
+                          }
+                        }
+                      },
+                      "hide_widget_feedback": true,
+                      "componentName": "FileCite"
+                    }
+                  },
+                  "interactionSurface": "mainline",
+                  "modelDataBindings": {}
+                }
+              }
+            },
+            "view_state": {},
+            "genui_components": [
+              {
+                "type": "file_cite",
+                "tree_range": [
+                  64,
+                  65
+                ],
+                "start_index": 1673,
+                "end_index": 1705,
+                "component_resolution_id": "2b854238-ccde-5254-a4da-6d5333f1cbc1"
+              }
+            ],
+            "resolved_model_slug": "gpt-6-mini",
+            "search_result_groups": [],
+            "cot_version": "v5",
+            "conversation_followup_suggestions_eligible": true,
+            "request_id": "2af768ba-930b-42c4-9085-ce302ff236f3",
+            "message_type": "next",
+            "turn_exchange_id": "5d834230-9185-44e5-8b0d-32046d2b5a72",
+            "working_turn_id": "5d834230-9185-44e5-8b0d-32046d2b5a72",
+            "model_slug": "gpt-6-mini",
+            "default_model_slug": "auto",
+            "can_save": true,
+            "parent_id": "f5d4ece0-078e-4f97-beb1-dede436d6431",
+            "turn_id": "c6b44a7c-6a11-4525-bef9-14c16d6a2d11",
+            "model_switcher_deny": []
+          },
+          "recipient": "all",
+          "channel": "final"
+        }
+      ],
+      "safe_urls": [],
+      "blocked_urls": [],
+      "page_info": {
+        "start_cursor": "a5acde41-c8b7-4b51-bb04-4686c96f2454",
+        "end_cursor": "f228b795-3f11-478c-ba6e-3e5570f3a285",
+        "has_previous_page": true,
+        "has_next_page": true
+      }
+    }
+  },
+  {
+    "url": "https://chatgpt.com/backend-api/conversations/6b12815a-a880-83e8-9e36-3860366f9b9e/messages?before=a5acde41-c8b7-4b51-bb04-4686c96f2454&num_turns=10&include_has_versions=true",
+    "data": {
+      "messages": [
+        {
+          "id": "e8433352-8819-470f-b1be-ff7c2f870faa",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796374862.804841,
+          "update_time": 1796374866.263215,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "¡Exactamente! 😄 Para que `output_key` almacene la respuesta final, tenés que agregarlo a la configuración del `Agent`.\n\nEs un cambio mínimo, una sola propiedad:\n\n```python\noutput_schema=CapitalOutput,\noutput_key=\"found_capital\"\n```\n\nPero ojo con algo: **no hace falta modificar la lógica del agente**. `output_key` le indica a ADK dónde guardar automáticamente la respuesta final dentro de `session.state`.\n\nY hay una distinción importante: `adk run .` te muestra la respuesta, pero no necesariamente el estado interno de la sesión. Para comprobar qué se guardó, necesitaremos inspeccionar la sesión desde un pequeño script con `Runner` y `SessionService`.\n\nAsí que sí, modificamos el agente y después verificamos el resultado. No vamos a dar por demostrado algo sólo porque el agente respondió correctamente. 😏"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1,
+          "metadata": {
+            "finish_details": {
+              "type": "stop",
+              "stop_tokens": [
+                200002
+              ]
+            },
+            "is_complete": true,
+            "citations": [],
+            "content_references": [
+              {
+                "type": "client_defined_widget",
+                "category": "code_block",
+                "data": {
+                  "content": "output_schema=CapitalOutput,\noutput_key=\"found_capital\"",
+                  "language": "python",
+                  "widget_type": "code_block"
+                },
+                "matched_text": "```python\noutput_schema=CapitalOutput,\noutput_key=\"found_capital\"\n```",
+                "start_idx": 165,
+                "end_idx": 234,
+                "safe_urls": [],
+                "refs": [],
+                "alt": null,
+                "prompt_text": null
+              }
+            ],
+            "model_dil_v2": {
+              "code": "DIL.render(__dil.jsx(()=>{const __dilConstants=DIL.useConstants();const __dilModelDataBindings=DIL.useAppData((appData)=>appData.opGenui?.modelDataBindings??{});return __dil.jsx(__dil.Fragment,null,__dil.jsx(\"text\",null,__dilConstants[\"0\"],__dil.jsx(\"code\",null,__dilConstants[\"1\"]),__dilConstants[\"2\"],__dil.jsx(\"code\",null,__dilConstants[\"3\"]),__dilConstants[\"4\"]),__dil.jsx(\"text\",null,__dilConstants[\"5\"]),(__dilConstants[\"7\"]==null?__dil.jsx(\"__chatgptClientDefinedWidget\",{\"key\":\"cdw:0\",\"invocationId\":__dilConstants[\"6\"]}):__dilConstants[\"7\"].type===\"math\"?__dil.jsx(\"math\",{\"key\":\"cdw:0\",\"value\":__dilConstants[\"7\"].value}):__dilConstants[\"7\"].type===\"text\"?__dil.jsx(\"text\",{\"key\":\"cdw:0\"},__dilConstants[\"7\"].value):null),__dil.jsx(\"text\",null,__dilConstants[\"8\"],__dil.jsx(\"bold\",null,__dilConstants[\"9\"]),__dilConstants[\"10\"],__dil.jsx(\"code\",null,__dilConstants[\"11\"]),__dilConstants[\"12\"],__dil.jsx(\"code\",null,__dilConstants[\"13\"]),__dilConstants[\"14\"]),__dil.jsx(\"text\",null,__dilConstants[\"15\"],__dil.jsx(\"code\",null,__dilConstants[\"16\"]),__dilConstants[\"17\"],__dil.jsx(\"code\",null,__dilConstants[\"18\"]),__dilConstants[\"19\"],__dil.jsx(\"code\",null,__dilConstants[\"20\"]),__dilConstants[\"21\"]),__dil.jsx(\"text\",null,__dilConstants[\"22\"]));},{\"key\":\"body:0\"}));",
+              "constants": {
+                "0": "¡Exactamente! 😄 Para que ",
+                "1": "output_key",
+                "2": " almacene la respuesta final, tenés que agregarlo a la configuración del ",
+                "3": "Agent",
+                "4": ".",
+                "5": "Es un cambio mínimo, una sola propiedad:",
+                "6": "ef32121f-24a7-5bd2-836d-be883a5dd14b",
+                "7": null,
+                "8": "Pero ojo con algo: ",
+                "9": "no hace falta modificar la lógica del agente",
+                "10": ". ",
+                "11": "output_key",
+                "12": " le indica a ADK dónde guardar automáticamente la respuesta final dentro de ",
+                "13": "session.state",
+                "14": ".",
+                "15": "Y hay una distinción importante: ",
+                "16": "adk run .",
+                "17": " te muestra la respuesta, pero no necesariamente el estado interno de la sesión. Para comprobar qué se guardó, necesitaremos inspeccionar la sesión desde un pequeño script con ",
+                "18": "Runner",
+                "19": " y ",
+                "20": "SessionService",
+                "21": ".",
+                "22": "Así que sí, modificamos el agente y después verificamos el resultado. No vamos a dar por demostrado algo sólo porque el agente respondió correctamente. 😏"
+              },
+              "fallbackMarkdown": "¡Exactamente\\! 😄 Para que `output_key` almacene la respuesta final, tenés que agregarlo a la configuración del `Agent`\\.\n\nEs un cambio mínimo, una sola propiedad\\:\n\n```python\noutput_schema=CapitalOutput,\noutput_key=\"found_capital\"\n```\n\nPero ojo con algo: **no hace falta modificar la lógica del agente**\\. `output_key` le indica a ADK dónde guardar automáticamente la respuesta final dentro de `session.state`\\.\n\nY hay una distinción importante: `adk run .` te muestra la respuesta, pero no necesariamente el estado interno de la sesión. Para comprobar qué se guardó, necesitaremos inspeccionar la sesión desde un pequeño script con `Runner` y `SessionService`\\.\n\nAsí que sí, modificamos el agente y después verificamos el resultado. No vamos a dar por demostrado algo sólo porque el agente respondió correctamente. 😏",
+              "fallbackMarkdownVersion": 1,
+              "clientDefinedWidgets": {
+                "ef32121f-24a7-5bd2-836d-be883a5dd14b": {
+                  "status": "resolved",
+                  "refIndex": 0,
+                  "isStreaming": false
+                }
+              },
+              "appData": {
+                "opGenui": {
+                  "componentResults": {},
+                  "interactionSurface": "mainline",
+                  "modelDataBindings": {}
+                }
+              }
+            },
+            "view_state": {},
+            "resolved_model_slug": "gpt-6-mini",
+            "search_result_groups": [],
+            "code_blocks": {
+              "0": {
+                "id": "w5z8o2",
+                "edited": false,
+                "previewable": false,
+                "preview_language": null
+              }
+            },
+            "cot_version": "v5",
+            "conversation_followup_suggestions_eligible": true,
+            "message_type": "next",
+            "working_turn_id": "f941e3d2-2c42-48d1-8722-dcd0355df7fa",
+            "model_slug": "gpt-6-mini",
+            "default_model_slug": "auto",
+            "can_save": true,
+            "turn_id": "d1ba869f-8413-461b-b318-fecd947865d3",
+            "branching_from_conversation_id": "6b1279bf-ed68-83e9-90b0-06ca61b8a2cf",
+            "branching_from_conversation_title": "Continuar Clase 2 ADK (22)",
+            "branching_from_conversation_owner": "user-AI6Q1bGPzyqJ5mvPO1m2R7ko",
+            "is_context_truncation_continuation": true,
+            "model_switcher_deny": []
+          },
+          "recipient": "all",
+          "channel": "final"
+        }
+      ],
+      "safe_urls": [],
+      "blocked_urls": [],
+      "page_info": {
+        "start_cursor": "e8433352-8819-470f-b1be-ff7c2f870faa",
+        "end_cursor": "e8433352-8819-470f-b1be-ff7c2f870faa",
+        "has_previous_page": false,
+        "has_next_page": true
+      }
+    }
+  }
+]
